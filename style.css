@@ -183,9 +183,9 @@ a:focus-visible,
 }
 
 .nav-brand img {
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
+    width: auto;
+    height: 40px;
+    border-radius: 0;
 }
 
 .nav-links {
@@ -1407,6 +1407,10 @@ a:focus-visible,
     .nav-brand {
         font-size: 0.95rem;
         order: 1;
+    }
+
+    .nav-brand img {
+        height: 32px;
     }
 
     .lang-wrap {
