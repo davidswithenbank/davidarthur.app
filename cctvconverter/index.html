@@ -5,18 +5,18 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>CCTV Converter - Chinese CCTV Video Converter for Windows | David Arthur Software</title>
-<meta content="Windows app to convert and view Chinese CCTV camera files (Xiongmai, Dahua, Hikvision and 20+ formats). Playing and converting are free; the optional CCTV Converter Pro adds privacy blur for faces and areas, a six-camera sync view, file integrity reports, motion highlights, motion search and a whole-day timeline. Built-in editor, 16-language interface. No ads, no accounts." name="description"/>
+<meta content="Windows app to convert and view Chinese CCTV camera files (Xiongmai, Dahua, Hikvision and 20+ formats). Playing is free, with 3 free conversions; the optional CCTV Converter Pro adds privacy blur for faces and areas, a six-camera sync view, file integrity reports, motion highlights, motion search and a whole-day timeline. Built-in editor, 16-language interface. No ads, no accounts." name="description"/>
 <meta content="CCTV converter, DVR converter, Xiongmai, Dahua, Hikvision, IMKH, .ps file player, CCTV footage, security camera, MP4 converter, H.264, timestamp overlay, privacy blur, CCTV editor, multi-camera viewer, motion detection, highlight extraction, GPU encoding, Windows utility, multilingual" name="keywords"/>
 <!-- Open Graph -->
 <meta content="CCTV Converter - Chinese CCTV Video Converter for Windows" property="og:title"/>
-<meta content="Convert and view Chinese CCTV camera files - Xiongmai .ps, Dahua, Hikvision and 20+ formats. Free to play and convert; the optional Pro upgrade adds redaction, a six-camera sync view and automatic motion highlights. No ads, no accounts." property="og:description"/>
+<meta content="Convert and view Chinese CCTV camera files - Xiongmai .ps, Dahua, Hikvision and 20+ formats. Free to play, with 3 free conversions; the optional Pro upgrade adds redaction, a six-camera sync view and automatic motion highlights. No ads, no accounts." property="og:description"/>
 <meta content="https://davidarthur.app/cctvconverter-icon.png" property="og:image"/>
 <meta content="https://davidarthur.app/cctvconverter/" property="og:url"/>
 <meta content="website" property="og:type"/>
 <meta content="David Arthur Software" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="CCTV Converter - Chinese CCTV Video Converter for Windows" name="twitter:title"/>
-<meta content="Convert and view Chinese CCTV camera files - Xiongmai, Dahua, Hikvision and 20+ formats. Parallel conversion, timestamp burn-in, 16-language UI. Free to play and convert, optional Pro. No ads, no accounts." name="twitter:description"/>
+<meta content="Convert and view Chinese CCTV camera files - Xiongmai, Dahua, Hikvision and 20+ formats. Parallel conversion, timestamp burn-in, 16-language UI. Free to play, 3 free conversions, optional Pro. No ads, no accounts." name="twitter:description"/>
 <meta content="https://davidarthur.app/cctvconverter-icon.png" name="twitter:image"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css" rel="stylesheet"/>
@@ -175,6 +175,8 @@
         .cs-row-text h3 { font-size: 1.45rem; margin: 0.6rem 0 0.5rem; }
         .cs-row-text p { color: var(--text-secondary); line-height: 1.65; margin: 0; }
         .cs-list { margin: 0.9rem 0 0; padding-left: 1.2rem; color: var(--text-secondary); line-height: 1.7; }
+        .cs-list-2 { columns: 2; column-gap: 2.4rem; } .cs-list-2 li { break-inside: avoid; margin-bottom: 0.35rem; }
+        @media (max-width: 700px) { .cs-list-2 { columns: 1; } }
         .cs-shot .desktop-frame img, .cs-row .desktop-frame img { height: auto; }
         .cs-narrow { max-width: 420px; justify-self: center; }
         .cs-plain { width: 100%; height: auto; display: block; border-radius: 12px; box-shadow: 0 16px 48px rgba(0,0,0,0.4); }
@@ -213,13 +215,13 @@
 <img alt="CCTV Converter" class="hero-icon" src="/cctvconverter-icon.png"/>
 <h1 class="hero" style="padding:0; margin:0;">CCTV Converter</h1>
 <p class="subtitle cs-lead" data-i18n-html="cctv.sell.1" style="margin-top:0.5rem;">Open, fix and share your CCTV footage &mdash; on your own PC.</p>
-<p class="tagline" data-i18n-html="cctv.sell.2" style="margin-top:1rem;">Play the files your DVR saves, turn them into MP4 in seconds, then trim, brighten, zoom in, hide faces and line up every camera. Playing, converting and everyday editing are free; CCTV Converter Pro adds the advanced tools.</p>
+<p class="tagline" data-i18n-html="cctv.sell.2" style="margin-top:1rem;">Play the files your DVR saves, turn them into MP4 in seconds, then trim, brighten, zoom in, hide faces and line up every camera. Playing is free, with 3 free conversions; CCTV Converter Pro adds unlimited converting and the advanced tools.</p>
 <div class="cs-cta">
 <div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
 <a class="btn btn-secondary" href="#tour" data-i18n-html="cctv.sell.3">See it in action &darr;</a>
 <a class="btn btn-secondary" href="#pro" data-i18n-html="cctv.sell.4">Prices</a>
 </div>
-<span class="tagline-badge" data-i18n-html="cctv.home.2" style="margin-top:1.2rem;">Free to play and convert • Optional Pro • No ads • No accounts • Works offline • 16 languages</span>
+<span class="tagline-badge" data-i18n-html="cctv.home.2" style="margin-top:1.2rem;">Free to play • 3 free conversions • Optional Pro • No ads • No accounts • Works offline • 16 languages</span>
 <div class="cs-shot"><div class="desktop-frame"><img alt="CCTV Converter's editor: a night-time pool camera with looks, brightness and contrast controls, a filmstrip and the trim range" src="img/v23-editor.webp" width="1366" height="676" fetchpriority="high"/></div></div>
 </section>
 <!-- Trust Badges -->
@@ -232,14 +234,22 @@
 <div class="trust-badge"><span class="trust-icon">🌐</span><span data-i18n-html="cctv.home.9">16 languages</span></div>
 </div>
 </section>
+<!-- New in 2.4 (4 Dec 2026, CCTV 2.4.0 live in the Store): the Store trailer v3-b + What's new -->
+<section class="section" id="new" style="padding-top:1.5rem;">
+<h2 class="section-title" data-i18n-html="cctv.v24.1">New in Version 2.4</h2>
+<div style="max-width:900px; margin:0 auto; padding:0 12px;"><div class="desktop-frame"><video controls preload="none" playsinline poster="video/cctv-converter-trailer.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block;"><source src="video/cctv-converter-trailer.mp4" type="video/mp4"/><track kind="captions" src="video/cctv-converter-trailer.en.vtt" srclang="en" label="English" default=""/></video></div>
+<p data-i18n-html="cctv.v24.4" style="color:var(--text-muted); font-size:0.85rem; margin:0.6rem 0 0; text-align:center;">The video is in English. Its camera scenes are AI-generated; the app is real.</p></div>
+<div style="max-width:900px; margin:1.6rem auto 0; padding:0 12px;"><ul class="cs-list cs-list-2" data-i18n-html="cctv.v24.2" style="margin-top:0;"><li>Find people and vehicles: ticks only the recordings where someone or a vehicle appears (Pro)</li><li>Blur every person or every vehicle, not only faces (Pro)</li><li>Read the date and time shown on the picture to correct a recording's times (Pro)</li><li>Bookmarks with notes, included in the handover package with a still of each</li><li>Motion highlights can be sped up and show the date and time</li><li>A Brighten button for watching dark footage</li><li>Raw camera files (.264, .265, .h264) now show a thumbnail, their length and frame rate in the list, and play smoothly after converting</li><li>A more compact window leaves more room for your list of recordings</li><li>The Pro window updates the moment a card or PayPal payment goes through</li></ul>
+<p data-i18n-html="cctv.v24.3" style="margin-top:0.9rem; color:var(--text-secondary); text-align:center;">Playing is free, with 3 free conversions; Pro adds unlimited converting and the advanced tools.</p></div>
+</section>
 <!-- Everything in one app -->
 <section class="section" id="features" style="padding-top:1.5rem;">
 <h2 class="section-title" data-i18n-html="cctv.sell.10">Everything your footage needs, in one app</h2>
 <p class="section-subtitle" data-i18n-html="cctv.sell.11" style="max-width:720px; margin: 0 auto 2rem;">From a card full of files no player will open, to clear, edited clips you can send to anyone.</p>
 <div class="cs-grid">
 <div class="cs-card"><span class="cs-ico">🎞️</span><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.sell.20">Plays 20+ CCTV formats</h3><p data-i18n-html="cctv.sell.21">Xiongmai .ps, Dahua .dav, Hikvision, raw H.264 / H.265 and more &mdash; recognised from the file itself, not its name.</p></div>
-<div class="cs-card"><span class="cs-ico">⚡</span><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.sell.22">Fast, lossless conversion</h3><p data-i18n-html="cctv.sell.23">MP4 with no quality loss where possible, up to 16 files at once, GPU encoding on NVIDIA, Intel and AMD, and a watch folder that converts new files by itself.</p></div>
-<div class="cs-card"><span class="cs-ico">✂️</span><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.sell.24">A real video editor</h3><p data-i18n-html="cctv.sell.25">Trim, cut out the parts you don't need, crop and zoom in, rotate, change the speed from 0.5&times; to 8&times;, and burn in the date and time or a reference number.</p></div>
+<div class="cs-card cs-pro"><span class="cs-ico">⚡</span><span class="cs-tier cs-tier-pro" data-i18n="cctv.sell.pro">Pro</span><h3 data-i18n-html="cctv.sell.22">Fast, lossless conversion</h3><p data-i18n-html="cctv.sell.23">MP4 with no quality loss where possible. Your first 3 conversions are free; Pro converts without limit, up to 16 files at once, with GPU encoding on NVIDIA, Intel and AMD, and a watch folder that converts new files by itself.</p></div>
+<div class="cs-card cs-pro"><span class="cs-ico">✂️</span><span class="cs-tier cs-tier-pro" data-i18n="cctv.sell.pro">Pro</span><h3 data-i18n-html="cctv.sell.24">A real video editor</h3><p data-i18n-html="cctv.sell.25">Trim, cut out the parts you don't need, crop and zoom in, rotate, change the speed from 0.5&times; to 8&times;, and burn in the date and time or a reference number. Try every change free in the preview; saving the edited clip is Pro.</p></div>
 <div class="cs-card"><span class="cs-ico">🌙</span><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.sell.26">Fix dark, grainy footage</h3><p data-i18n-html="cctv.sell.27">One-tap looks &mdash; Night, Bright, Clarify, Vivid, B&amp;W &mdash; plus brightness, contrast, gamma, sharpness, noise reduction and deinterlace.</p></div>
 <div class="cs-card cs-pro"><span class="cs-ico">🙈</span><span class="cs-tier" data-i18n="cctv.sell.pro">Pro</span><h3 data-i18n-html="cctv.sell.28">Hide faces and areas</h3><p data-i18n-html="cctv.sell.29">Black out, pixelate or blur faces and any area you mark. Face detection runs on your PC, and tracking keeps the box on a moving area.</p></div>
 <div class="cs-card cs-pro"><span class="cs-ico">🎥</span><span class="cs-tier" data-i18n="cctv.sell.pro">Pro</span><h3 data-i18n-html="cctv.sell.30">Six cameras in sync</h3><p data-i18n-html="cctv.sell.31">Watch up to six cameras side by side, line them up to the second, snapshot every view and export one combined video.</p></div>
@@ -255,7 +265,7 @@
 <p class="section-subtitle" data-i18n-html="cctv.home.34" style="max-width:760px; margin: 0 auto 2.5rem;">From a card full of unplayable files to reviewed, edited, shareable footage — all on your own PC.</p>
 <div class="cs-row">
 <div class="cs-row-img cs-narrow"><img class="cs-plain" alt="The editor's Picture tab: six one-tap looks, brightness, contrast, saturation, sharpness, gamma, noise reduction and deinterlace" loading="lazy" src="img/v23-editor-picture.webp" width="440" height="516"/></div>
-<div class="cs-row-text"><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.sell.40">An editor made for CCTV</h3><p data-i18n-html="cctv.sell.41">Everything sits in five tabs &mdash; Clip, Privacy, Picture, Text &amp; audio and Output &mdash; with a filmstrip, frame-by-frame stepping and a live preview of every change.</p><ul class="cs-list" data-i18n-html="cctv.sell.42"><li>Keep several parts of a clip and drop the rest</li><li>Crop and zoom in on a doorway, a car or a face</li><li>Slow it down to 0.5&times; or speed through hours at 8&times;</li><li>Save your settings as a preset for next time</li></ul></div>
+<div class="cs-row-text"><span class="cs-tier cs-tier-pro" data-i18n="cctv.sell.pro">Pro</span><h3 data-i18n-html="cctv.sell.40">An editor made for CCTV</h3><p data-i18n-html="cctv.sell.41">Everything sits in five tabs &mdash; Clip, Privacy, Picture, Text &amp; audio and Output &mdash; with a filmstrip, frame-by-frame stepping and a live preview of every change. Try it free; saving the edited clip is Pro.</p><ul class="cs-list" data-i18n-html="cctv.sell.42"><li>Keep several parts of a clip and drop the rest</li><li>Crop and zoom in on a doorway, a car or a face</li><li>Slow it down to 0.5&times; or speed through hours at 8&times;</li><li>Save your settings as a preset for next time</li></ul></div>
 </div>
 <div class="cs-row cs-flip">
 <div class="cs-row-img"><img class="cs-plain" alt="The same face hidden three ways: black out, pixelate and blur" loading="lazy" src="img/privacy-redact-styles.webp" width="1400" height="615"/><img class="cs-plain cs-panel" alt="The editor's Privacy tab: Blur all faces, Detect faces, Hide areas manually, Track this area, box size and style" loading="lazy" src="img/v23-editor-privacy.webp" width="440" height="232" style="margin-top:0.8rem;"/></div>
@@ -267,7 +277,7 @@
 </div>
 <div class="cs-row cs-flip">
 <div class="cs-row-img"><div class="desktop-frame"><img alt="CCTV Converter main window: file browser, filters and live preview" loading="lazy" src="img/v23-browse.webp" width="1366" height="676"/></div></div>
-<div class="cs-row-text"><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.home.35">Browse, filter &amp; convert</h3><p data-i18n-html="cctv.home.36">Point it at your DVR's card, narrow down by date, time of day or filename, and batch-convert to MP4 — with instant preview, a thumbnail filmstrip and, after a motion scan, a motion heatmap along the seek bar.</p></div>
+<div class="cs-row-text"><span class="cs-tier" data-i18n="cctv.sell.free">Free</span><h3 data-i18n-html="cctv.home.35">Browse, filter &amp; convert</h3><p data-i18n-html="cctv.home.36">Point it at your DVR's card, narrow down by date, time of day or filename, with instant preview, a thumbnail filmstrip and, after a motion scan, a motion heatmap along the seek bar. Your first 3 conversions to MP4 are free; converting batches is Pro.</p></div>
 </div>
 </section>
 <!-- The Problem -->
@@ -308,8 +318,8 @@
 </section>
 <!-- New in 2.3: CCTV Converter Pro -->
 <section class="section" id="pro" style="padding-top: 1rem;">
-<h2 class="section-title" data-i18n-html="cctv.home.99">New in Version 2.3: CCTV Converter Pro</h2>
-<p class="section-subtitle" style="max-width:760px; margin: 0 auto 2rem;" data-i18n-html="cctv.home.100">Playing, converting and splitting your footage, saving plain clips and snapshots, and the picture adjustments stay free. CCTV Converter Pro is an optional upgrade that adds the advanced tools. Everything still runs on your own PC, and your footage is never uploaded.</p>
+<h2 class="section-title" data-i18n-html="cctv.home.99">CCTV Converter Pro</h2>
+<p class="section-subtitle" style="max-width:760px; margin: 0 auto 2rem;" data-i18n-html="cctv.home.100">Playing is free, with 3 free conversions; CCTV Converter Pro adds unlimited converting and the advanced tools. Everything still runs on your own PC, and your footage is never uploaded.</p>
 <div id="site-offer" class="site-offer" data-offer-product="cctv" hidden></div>
 <!-- offer-i18n-cctv: generated by _claude_tools/website_offers/cctv_sell/cctv_offer_i18n.py (CCTV Converter offer card wording; offers.js reads it on the language pages) -->
 <template id="offer-i18n">
@@ -415,11 +425,11 @@
 <div class="pricing-grid">
 <div class="price-card">
 <h3 data-i18n-html="cctv.home.101">Free</h3>
-<ul class="price-features" style="margin-bottom:0;" data-i18n-html="cctv.home.102"><li>Play and convert 20+ CCTV formats to MP4</li><li>Split, join and merge recordings</li><li>Save plain clips and snapshots</li><li>Picture adjustments, looks and noise reduction</li><li>Date/time burn-in, batch conversion and watch folder</li></ul>
+<ul class="price-features" style="margin-bottom:0;" data-i18n-html="cctv.home.102"><li>Play 20+ CCTV formats, browse, filter and preview</li><li>3 free conversions to MP4, one file at a time</li><li>Snapshots, frame stepping and bookmarks with notes</li><li>Try the editor and the picture looks in the preview</li><li>Brighten button for dark footage</li></ul>
 </div>
 <div class="price-card featured">
 <h3 data-i18n-html="cctv.home.103">Pro</h3>
-<ul class="price-features" style="margin-bottom:0;" data-i18n-html="cctv.home.104"><li>Hide faces and areas, with automatic tracking</li><li>Multi-camera view and synchronised composite export</li><li>File integrity reports and handover packages</li><li>GIF, email-size and phone/WhatsApp exports</li><li>Motion highlights and motion search</li><li>The whole-day timeline</li></ul>
+<ul class="price-features" style="margin-bottom:0;" data-i18n-html="cctv.home.104"><li>Unlimited converting: batches, up to 16 at once, and the watch folder</li><li>Saving edited clips, merging, joining and splitting</li><li>Find people and vehicles</li><li>Hide faces and areas, or blur every person or vehicle</li><li>Read the date and time on the picture</li><li>Multi-camera view and synchronised composite export</li><li>File integrity reports and handover packages</li><li>GIF, email-size and phone/WhatsApp exports</li><li>Motion highlights, motion search and the whole-day timeline</li></ul>
 </div>
 </div>
 <div class="pricing-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top:1.5rem;">
@@ -447,7 +457,7 @@
 <!-- Card / PayPal (Paddle): each price tile above has its own Buy now button (27 Nov 2026) -->
 <p class="cta-micro" style="max-width:760px; margin:0.8rem auto 0; text-align:center;" data-i18n-html="cctv.home.121">Payment is handled by Paddle, our online reseller. After paying you get a CCTV Converter code: in the app's Pro window click <em>Have a CCTV Converter code?</em> and enter it. One purchase works on up to 3 of your PCs. Card and PayPal payment isn't offered in every country; where it isn't, use the Microsoft Store.</p>
 <p style="max-width:760px; margin:1.5rem auto 0; color:var(--text-secondary); text-align:center; line-height:1.6;" data-i18n-html="cctv.home.115"><strong>How to buy:</strong> get CCTV Converter from the Microsoft Store, then choose <em>Tools › CCTV Converter Pro…</em> — or simply use a Pro feature and the Pro window opens. Pay through the Microsoft Store and Pro switches on as soon as the purchase goes through. Bought it before? Click <em>Already bought?</em> in the Pro window.</p>
-<p style="max-width:760px; margin:0.75rem auto 0; color:var(--text-muted); text-align:center; font-size:0.92rem;" data-i18n-html="cctv.home.116">Used CCTV Converter before version 2.3? As a thank-you, every Pro feature is free for you for a month from the first time you open 2.3.</p>
+<p style="max-width:760px; margin:0.75rem auto 0; color:var(--text-muted); text-align:center; font-size:0.92rem;" data-i18n-html="cctv.home.116">Used CCTV Converter before version 2.3? As a thank-you, every Pro feature is free for you for a month from the first time you open version 2.3 or later (until 31 March 2027 at the latest).</p>
 </section>
 <!-- Privacy Callout -->
 <section class="section" id="privacy-callout" style="padding-top: 0; padding-bottom: 0;">
