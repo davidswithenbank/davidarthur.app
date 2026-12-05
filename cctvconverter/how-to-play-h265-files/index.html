@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Play .265 / H.265 (HEVC) CCTV Files on Windows | David Arthur Software</title>
+<meta content="H.265 / HEVC CCTV footage won't play, or plays as a black screen? Here is why, and three ways to play .265 files or turn them into an MP4: CCTV Converter, VLC or ffmpeg." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-h265-files/">
+<meta property="og:title" content="How to play .265 / H.265 CCTV files on Windows"/>
+<meta property="og:description" content="Why H.265 CCTV footage won't play, and three ways to fix it."/>
+<meta property="og:image" content="https://davidarthur.app/og-image.png"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-h265-files/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why won't my H.265 CCTV footage play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Windows doesn't include an H.265 (HEVC) decoder as standard. Install Microsoft's HEVC Video Extensions from the Microsoft Store, or use a player with its own decoder such as VLC. A bare .265 file also has no MP4 wrapper, so it needs re-wrapping before most players will open it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I hear sound but see a black screen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The player can read the file but Windows can't decode H.265 pictures. Install HEVC Video Extensions, or use VLC."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert a .265 file to MP4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use CCTV Converter on Windows, or ffmpeg: ffmpeg -framerate 25 -i recording.265 -c copy -tag:v hvc1 recording.mp4 (change 25 to your camera's frame rate). The MP4 is still H.265."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will an H.265 MP4 play on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most phones from the last few years play H.265 MP4s. For older devices, make an H.264 copy."
+      }
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="/duovox/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">How to play .265 / H.265 CCTV files on Windows</h1>
+<p class="subtitle" style="margin-top:0.5rem;">Why newer cameras' footage shows a black screen, and how to fix it</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>Short answer:</strong> many newer cameras record in <strong>H.265</strong> (also called <strong>HEVC</strong>), which squeezes the same picture into about half the space of older H.264. Windows doesn't include an H.265 decoder as standard, so the file won't open, or you hear sound over a black screen. Add H.265 support to Windows, or use a player that has its own decoder. If the file ends in <code>.265</code> it is also a raw stream with no MP4 "wrapper", which needs re-wrapping before most players will open it.</p>
+
+<h2>Why won't my H.265 footage play?</h2>
+<p>There are two separate problems, and CCTV footage often has both:</p>
+<ul>
+<li><strong>The codec.</strong> To show H.265 pictures, Windows needs Microsoft's <strong>HEVC Video Extensions</strong>, an add-on from the Microsoft Store. Many PCs don't have it, so H.265 video plays as a black screen or not at all, even inside an ordinary MP4.</li>
+<li><strong>The file.</strong> A <code>.265</code> (or <code>.h265</code>, <code>.hevc</code>) file is a bare stream: just the compressed pictures, with no information about length or playing speed. Everyday players need that information.</li>
+</ul>
+
+<h2>Three ways to play it</h2>
+
+<div class="way">
+<h3>1. CCTV Converter</h3>
+<p>Our Windows app recognises raw <code>.265</code> files, even when they have been renamed, and re-wraps them as MP4 without re-encoding, so there is no quality loss. It also opens H.265 recordings inside Dahua <a href="/cctvconverter/how-to-play-dav-files/"><code>.dav</code></a> and Xiongmai <a href="/cctvconverter/how-to-play-ps-files/"><code>.ps</code></a> files.</p>
+<ol>
+<li>If your PC can't play H.265 yet, install <strong>HEVC Video Extensions</strong> from the Microsoft Store first (search for "HEVC"). Windows needs it to show H.265 pictures in any app that uses Windows' own video player, ours included.</li>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below) and open the folder or USB stick with your recordings.</li>
+<li>Click a file to play it, and convert it to MP4 to share it.</li>
+</ol>
+<p>Free to download. See <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
+<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
+</div>
+
+<div class="way">
+<h3>2. VLC media player <span class="way-tag" style="background:var(--border);">Free</span></h3>
+<p>VLC has its own H.265 decoder, so it doesn't need the Windows add-on, and it plays H.265 inside MP4, <code>.dav</code> and <code>.ps</code> files well. For a bare <code>.265</code> file that shows nothing:</p>
+<ol>
+<li>In VLC, go to <strong>Tools → Preferences</strong> and choose <strong>Show settings: All</strong> (bottom left).</li>
+<li>Open <strong>Input / Codecs → Demuxers</strong> and set <strong>Demux module</strong> to the <strong>H.265 / HEVC</strong> video demuxer.</li>
+<li>Save, then open the file again. Set it back to <strong>Automatic</strong> afterwards, or other videos may stop playing.</li>
+</ol>
+</div>
+
+<div class="way">
+<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
+<p>To re-wrap a bare <code>.265</code> stream as MP4 without re-encoding:</p>
+<pre><code>ffmpeg -framerate 25 -i recording.265 -c copy -tag:v hvc1 recording.mp4</code></pre>
+<p>Change <code>25</code> to your camera's frame rate. The result is still H.265, so it needs H.265 support to play. To make an H.264 copy that plays almost anywhere (slower, and re-encoded):</p>
+<pre><code>ffmpeg -framerate 25 -i recording.265 -c:v libx264 -crf 18 recording-h264.mp4</code></pre>
+</div>
+
+<h2>Common problems</h2>
+<p class="faq-q">I hear sound but the picture is black</p>
+<p>That is the codec problem above: the player can read the file but Windows can't decode H.265. Install HEVC Video Extensions, or use VLC.</p>
+<p class="faq-q">The video plays too fast or too slow</p>
+<p>Bare <code>.265</code> files often don't store their recording speed, so players guess. Use the camera's real frame rate. In CCTV Converter, open the file's <strong>⋯</strong> menu and set <strong>Recorded at</strong>.</p>
+<p class="faq-q">Will the MP4 play on my phone?</p>
+<p>Most phones from the last few years play H.265 MP4s. If an older phone or a website won't, make an H.264 copy (see the second ffmpeg command above).</p>
+<p class="faq-q">Should I switch my camera to H.264 instead?</p>
+<p>Only if you need recordings that play everywhere with no extra steps. H.265 can roughly double how many days of footage fit on the recorder's disk.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="/duovox/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
