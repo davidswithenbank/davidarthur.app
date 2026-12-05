@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Play .ps CCTV Files on Windows (Xiongmai, HiSilicon DVRs) | David Arthur Software</title>
+<meta content="CCTV .ps recordings from Xiongmai or HiSilicon DVRs won't open in Windows Media Player? Here is why, and three ways to play them or turn them into an MP4: CCTV Converter, VLC or ffmpeg." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-ps-files/">
+<meta property="og:title" content="How to play .ps CCTV files on Windows"/>
+<meta property="og:description" content="Why CCTV .ps files won't open, and three ways to play them or convert them to MP4."/>
+<meta property="og:image" content="https://davidarthur.app/og-image.png"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-ps-files/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why won't my CCTV .ps file play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A .ps file from a CCTV recorder is an MPEG program stream with the maker's own header added at the start. That header, and the unfamiliar .ps extension, stop Windows Media Player, the Films & TV app and phones from opening it. Open it in a player that can skip the header, or convert it to MP4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my .ps file damaged?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not. If a player that reads these files shows the picture, the recording is intact. A file of only a few kilobytes, or one that shows nothing in any player, may be incomplete."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I play a .ps CCTV file on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not reliably. Convert it to MP4 first; an MP4 plays on any phone and can be sent by email or messaging apps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert a .ps CCTV file to MP4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use CCTV Converter on Windows, or ffmpeg with: ffmpeg -f mpeg -i recording.ps -c copy recording.mp4. Both keep the original quality."
+      }
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="/duovox/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">How to play .ps CCTV files on Windows</h1>
+<p class="subtitle" style="margin-top:0.5rem;">For Xiongmai, HiSilicon and similar DVRs, and how to turn them into an MP4 you can share</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>Short answer:</strong> a <code>.ps</code> file from a CCTV recorder is an MPEG "program stream" (the same family as DVD video), usually with the maker's own header added at the start. That header is what stops Windows Media Player, the Films &amp; TV app and phones from opening it. The video inside is normally fine: open it in a player that can skip the header, or convert it to MP4 (a quick re-wrap that keeps the original quality).</p>
+
+<h2>Why won't my .ps file open?</h2>
+<p>Many budget DVRs and NVRs, especially those built on Xiongmai or HiSilicon boards and sold under dozens of brand names, save recordings as <code>.ps</code>. Inside is standard H.264 or H.265 video, but the file starts with a short header of the maker's own, and the extension <code>.ps</code> isn't one Windows knows as video. Everyday players give up straight away, even though nothing is wrong with the recording.</p>
+
+<h2>Three ways to play it</h2>
+
+<div class="way">
+<h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
+<p>Our Windows app was first built for exactly these files. It recognises them by looking inside, not just at the name, and also handles Dahua <a href="/cctvconverter/how-to-play-dav-files/"><code>.dav</code></a>, raw <a href="/cctvconverter/how-to-play-264-files/"><code>.264</code></a>/<code>.265</code> and 20+ other DVR formats.</p>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below).</li>
+<li>Open the folder or USB stick with your recordings. You can filter by date and time.</li>
+<li>Click a file to play it. To share it, convert it to MP4. Where possible this re-wraps the video without re-encoding, so there is no quality loss and it takes seconds.</li>
+</ol>
+<p>Free to download. See <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
+<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
+</div>
+
+<div class="way">
+<h3>2. VLC media player <span class="way-tag" style="background:var(--border);">Free</span></h3>
+<p>VLC can often play <code>.ps</code> files: drag the file onto the VLC window. If it doesn't, it may need the file renamed to end in <code>.mpg</code> (keep a copy of the original first). Seeking and the playing speed can be unreliable, and you still don't have a file you can send to someone.</p>
+</div>
+
+<div class="way">
+<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
+<p>If you are comfortable with a command prompt, ffmpeg can read the stream and re-wrap it as MP4 without re-encoding:</p>
+<pre><code>ffmpeg -f mpeg -i recording.ps -c copy recording.mp4</code></pre>
+<p>If the MP4 won't play, the audio may be in a format MP4 can't hold. Try again with <code>-an</code> before the output name to leave the sound out.</p>
+</div>
+
+<h2>Common problems</h2>
+<p class="faq-q">Is my file damaged?</p>
+<p>Usually not. If any of the players above shows the picture, the recording is intact. A file of only a few kilobytes, or one that shows nothing anywhere, may be incomplete, for example if the USB stick was removed during the backup.</p>
+<p class="faq-q">I have hundreds of files from one day</p>
+<p>DVRs often split each camera's recording into short files. CCTV Converter lets you filter the whole card by date and time of day so you only open the part you need.</p>
+<p class="faq-q">Can I play it on my phone?</p>
+<p>Not reliably. Convert it to MP4 first; an MP4 plays on any phone and can be sent by email or a messaging app.</p>
+<p class="faq-q">Can I share footage without showing people's faces?</p>
+<p>Yes. CCTV Converter's editor can blur faces, number plates or any moving area before you export.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="/duovox/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
