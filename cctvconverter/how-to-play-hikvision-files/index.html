@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Play Hikvision CCTV Files on Windows (and Convert to MP4) | David Arthur Software</title>
+<meta content="Why Hikvision .mp4 backups won’t play in Windows, and three ways to play them or turn them into a real MP4. Plus what to do with encrypted backups." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-hikvision-files/">
+<meta property="og:title" content="How to play Hikvision CCTV files on Windows"/>
+<meta property="og:description" content="Why the .mp4 from a Hikvision recorder won’t play, and how to fix it."/>
+<meta property="og:image" content="https://davidarthur.app/og-image.png"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-hikvision-files/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why won't my Hikvision .mp4 file play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many Hikvision recorders save backups with an .mp4 name, but inside they are an MPEG stream with Hikvision's own IMKH header, not a normal MP4, so Windows' players and phones refuse them. Open them in a player that reads the stream, such as CCTV Converter or Hikvision's own player, or re-wrap them as a real MP4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert a Hikvision file to a normal MP4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a tool that reads the stream inside and re-wraps it without re-encoding, such as CCTV Converter, or ffmpeg with: ffmpeg -f mpeg -i recording.mp4 -c copy recording-fixed.mp4"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I open an encrypted Hikvision backup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only with Hikvision's own player and the password set on the recorder. Third-party tools cannot decrypt them. If you can, export the footage again with encryption turned off."
+      }
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="/duovox/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">How to play Hikvision CCTV files on Windows</h1>
+<p class="subtitle" style="margin-top:0.5rem;">When the .mp4 from your Hikvision recorder won't play, or plays wrongly</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>Short answer:</strong> many Hikvision recorders save backups with an <code>.mp4</code> name, but inside they are not a normal MP4. They are an MPEG stream with Hikvision's own "IMKH" header at the start. That's why Windows' Media Player, the Films &amp; TV app and phones refuse them, or play them with no picture or the wrong length. Open them in a player that reads the stream, or convert them to a real MP4 (a quick re-wrap that keeps the original quality). If the backup is <strong>encrypted</strong>, only Hikvision's own player can open it.</p>
+
+<h2>Why won't my Hikvision file play?</h2>
+<p>An ordinary MP4 starts with a standard index that tells players where everything is. Hikvision files usually start with a short Hikvision header instead, followed by the video in an MPEG "program stream", the same family as DVD video. Everyday players see the <code>.mp4</code> name, look for the index, don't find it and give up. The recording itself is normally fine.</p>
+<p>Hikvision also makes recorders for many other brands, so your files may look like this even if your system doesn't say Hikvision on it.</p>
+
+<h2>Three ways to play it</h2>
+
+<div class="way">
+<h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
+<p>Our Windows app recognises Hikvision files by looking inside them, not at the name, and also handles Dahua <a href="/cctvconverter/how-to-play-dav-files/"><code>.dav</code></a>, Xiongmai <a href="/cctvconverter/how-to-play-ps-files/"><code>.ps</code></a>, raw <a href="/cctvconverter/how-to-play-264-files/"><code>.264</code></a>/<a href="/cctvconverter/how-to-play-h265-files/"><code>.265</code></a> and 20+ other DVR formats.</p>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below).</li>
+<li>Open the folder or USB stick with your recordings. You can filter by date and time.</li>
+<li>Click a file to play it. To share it, convert it to a real MP4. Where possible this re-wraps the video without re-encoding, so there is no quality loss and it takes seconds.</li>
+</ol>
+<p>It can't open encrypted Hikvision backups; see below. Free to download. See <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
+<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
+</div>
+
+<div class="way">
+<h3>2. Hikvision's own player <span class="way-tag" style="background:var(--border);">Free</span></h3>
+<p>Hikvision offers a free Windows player for its recordings on its website. It plays Hikvision files, including encrypted backups if you have the password set on the recorder. It is made for Hikvision footage, so it won't help with other brands' files.</p>
+</div>
+
+<div class="way">
+<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
+<p>If you are comfortable with a command prompt, ffmpeg can read the stream inside and re-wrap it as a real MP4 without re-encoding:</p>
+<pre><code>ffmpeg -f mpeg -i recording.mp4 -c copy recording-fixed.mp4</code></pre>
+<p>The <code>-f mpeg</code> tells ffmpeg to ignore the misleading <code>.mp4</code> name. If the new file won't play, the audio may be in a format MP4 can't hold: try again with <code>-an</code> before the output name to leave the sound out.</p>
+</div>
+
+<p>VLC can often play these files too, but seeking, the length shown and the playing speed may be wrong, and you still don't have a file you can send to someone.</p>
+
+<h2>Common problems</h2>
+<p class="faq-q">The backup is encrypted, or asks for a password</p>
+<p>Some Hikvision recorders encrypt the video. Only Hikvision's own player can open those files, and you need the password set on the recorder. No third-party tool, ours included, can decrypt them. If you can, export the footage again from the recorder with encryption turned off.</p>
+<p class="faq-q">The video plays but shows the wrong length, or won't let me skip ahead</p>
+<p>That is the missing MP4 index. Converting to a real MP4 (any of the ways above) fixes it.</p>
+<p class="faq-q">It plays with sound but no picture</p>
+<p>Newer Hikvision cameras often record in H.265. See <a href="/cctvconverter/how-to-play-h265-files/">how to play H.265 files</a>.</p>
+<p class="faq-q">How do I get the footage off the recorder?</p>
+<p>See <a href="/cctvconverter/convert-cctv-footage-to-mp4/">how to convert CCTV footage to MP4</a>, step 1, for exporting to a USB stick. To share a clip without showing bystanders, see <a href="/cctvconverter/blur-faces-in-cctv-footage/">how to blur faces and number plates</a>.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="/duovox/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
