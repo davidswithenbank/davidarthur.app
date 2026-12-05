@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Play .264 CCTV Files on Windows (and Convert to MP4) | David Arthur Software</title>
+<meta content="Your DVR's .264 file won't open in Windows Media Player? Here is why, and three ways to play it or turn it into an MP4 you can share: CCTV Converter, VLC or ffmpeg." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-264-files/">
+<meta property="og:title" content="How to play .264 CCTV files on Windows"/>
+<meta property="og:description" content="Why .264 files won't open, and three ways to play them or convert them to MP4."/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/video/cctv-converter-howto.jpg"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-264-files/"/>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "VideoObject",
+          "name": "How to play CCTV .264 files",
+          "description": "One-minute guide to opening a DVR's .264 recordings on Windows and converting them to MP4 with CCTV Converter.",
+          "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/cctv-converter-howto.jpg",
+          "contentUrl": "https://davidarthur.app/cctvconverter/video/cctv-converter-howto.mp4",
+          "uploadDate": "2026-12-04",
+          "duration": "PT1M3S"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {"@type":"Question","name":"Why won't my .264 file play?","acceptedAnswer":{"@type":"Answer","text":"A .264 file is a raw H.264 video stream with no container around it, so it has no index and often no timing. Windows Media Player, the Films & TV app and phones expect a container such as MP4, so they refuse it. The video inside is usually fine; it just needs a player that reads raw streams or a conversion to MP4."}},
+            {"@type":"Question","name":"Is my .264 file damaged?","acceptedAnswer":{"@type":"Answer","text":"Usually not. If a player that reads raw H.264 shows the picture, the recording is intact. A file of only a few kilobytes, or one that shows nothing in any player, may be incomplete."}},
+            {"@type":"Question","name":"Why does my .264 video play too fast or too slow?","acceptedAnswer":{"@type":"Answer","text":"Raw .264 files often do not store the speed they were recorded at, so players guess, usually 25 frames per second. Set the camera's real frame rate when you play or convert the file."}},
+            {"@type":"Question","name":"Can I play a .264 file on my phone?","acceptedAnswer":{"@type":"Answer","text":"Not reliably. Convert it to MP4 first; an MP4 plays on any phone and can be sent by email or messaging apps."}}
+          ]
+        }
+      ]
+    }
+    </script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="/duovox/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">How to play .264 CCTV files on Windows</h1>
+<p class="subtitle" style="margin-top:0.5rem;">…and turn them into an MP4 you can share</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>Short answer:</strong> a <code>.264</code> file is raw H.264 video straight from your DVR or camera, with no MP4 "wrapper" around it. Windows Media Player and phones can't open it, but the video inside is almost always fine. Open it in a player that reads raw H.264, or convert it to MP4 (a quick re-wrap that keeps the original quality).</p>
+
+<h2>Why won't my .264 file open?</h2>
+<p>Most CCTV recorders save video as a bare stream: just the compressed pictures, one after another. There is no container (like MP4) to say how long the video is, where each second starts or how fast it should play. Everyday players need that information, so they show an error or a black screen. Some recorders also add their own header to the start of the file, which confuses players even more.</p>
+
+<h2>Three ways to play it</h2>
+
+<div class="way">
+<h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
+<p>Our Windows app is built for exactly this. It recognises raw <code>.264</code> and <code>.265</code> files and 20+ other DVR formats (including Xiongmai <code>.ps</code> and Dahua <code>.dav</code>) by looking inside the file, not just at its name.</p>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below).</li>
+<li>Open the folder or USB stick with your recordings. You can filter by date and time.</li>
+<li>Click a file to play it. To share it, convert it to MP4. Where possible this re-wraps the video without re-encoding, so there is no quality loss and it takes seconds.</li>
+</ol>
+<div style="margin:1rem 0 0.4rem;"><video controls preload="none" playsinline poster="/cctvconverter/video/cctv-converter-howto.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); background:#000;"><source src="/cctvconverter/video/cctv-converter-howto.mp4?v=1" type="video/mp4"/><track kind="captions" src="/cctvconverter/video/cctv-converter-howto.en.vtt" srclang="en" label="English" default=""/></video></div>
+<p style="font-size:.9em; opacity:.8; margin-top:0;">One minute, in English with captions. The voice and the camera scenes are AI-generated; the app is real.</p>
+<p>Free to download. See <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
+<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
+</div>
+
+<div class="way">
+<h3>2. VLC media player <span class="way-tag" style="background:var(--border);">Free</span></h3>
+<p>VLC opens many <code>.264</code> files directly. If it shows nothing, tell it the file is raw H.264:</p>
+<ol>
+<li>In VLC, go to <strong>Tools → Preferences</strong> and choose <strong>Show settings: All</strong> (bottom left).</li>
+<li>Open <strong>Input / Codecs → Demuxers</strong> and set <strong>Demux module</strong> to <strong>H264 video demuxer</strong>.</li>
+<li>Save, then open the file again. Set it back to <strong>Automatic</strong> afterwards, or other videos may stop playing.</li>
+</ol>
+<p>Good for a quick look. Seeking can be unreliable, the speed may be wrong, and you still don't have a file you can send to someone.</p>
+</div>
+
+<div class="way">
+<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
+<p>If you are comfortable with a command prompt, ffmpeg can re-wrap the stream as MP4 without re-encoding:</p>
+<pre><code>ffmpeg -framerate 25 -i recording.264 -c copy recording.mp4</code></pre>
+<p>Change <code>25</code> to your camera's frame rate (check the DVR's settings). It may fail on files that start with a manufacturer's own header; CCTV Converter recognises and handles those for you.</p>
+</div>
+
+<h2>Common problems</h2>
+<p class="faq-q">The video plays too fast or too slow</p>
+<p>Raw <code>.264</code> files often don't store their recording speed, so players guess (usually 25 frames per second). Use the camera's real frame rate. In CCTV Converter, open the file's <strong>⋯</strong> menu and set <strong>Recorded at</strong>; the app works this out from the file names where it can.</p>
+<p class="faq-q">Is my file damaged?</p>
+<p>Usually not. If any of the players above shows the picture, the recording is intact. A file of only a few kilobytes, or one that shows nothing anywhere, may be incomplete.</p>
+<p class="faq-q">Can I play it on my phone?</p>
+<p>Not reliably. Convert it to MP4 first; an MP4 plays on any phone and can be sent by email or a messaging app.</p>
+<p class="faq-q">My Hikvision backup ends in <code>.crypt</code></p>
+<p>That is an encrypted backup. Only Hikvision's own player can open it; no third-party tool, ours included, can decrypt it.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="/duovox/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
