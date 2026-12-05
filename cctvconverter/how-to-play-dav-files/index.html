@@ -11,44 +11,57 @@
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-dav-files/">
 <meta property="og:title" content="How to play Dahua .dav files on Windows"/>
 <meta property="og:description" content="Why Dahua .dav files won't open, and three ways to play them or convert them to MP4."/>
-<meta property="og:image" content="https://davidarthur.app/og-image.png"/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/video/play-dav-files.jpg"/>
 <meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-dav-files/"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Why won't my .dav file play?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A .dav file is a Dahua recording. The video inside is normal H.264 or H.265, but it is wrapped in Dahua's own DHAV format, which Windows Media Player, the Films & TV app and phones don't understand. Open it in a player that reads DHAV, or convert it to MP4."
-      }
+      "@type": "VideoObject",
+      "name": "How to play Dahua .dav files on Windows",
+      "description": "A short guide to opening Dahua .dav recordings on Windows and converting them to MP4 with CCTV Converter.",
+      "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/play-dav-files.jpg",
+      "contentUrl": "https://davidarthur.app/cctvconverter/video/play-dav-files.mp4",
+      "uploadDate": "2026-12-05",
+      "duration": "PT56S"
     },
     {
-      "@type": "Question",
-      "name": "Is my .dav file damaged?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usually not. If a player that reads Dahua files shows the picture, the recording is intact. A file of only a few kilobytes, or one that shows nothing in any player, may be incomplete."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I play a .dav file on my phone?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not reliably. Convert it to MP4 first; an MP4 plays on any phone and can be sent by email or messaging apps."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I convert a .dav file to MP4?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Use CCTV Converter on Windows, Dahua's own player, or ffmpeg with: ffmpeg -f dhav -i recording.dav -c copy recording.mp4. All three keep the original quality."
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why won't my .dav file play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A .dav file is a Dahua recording. The video inside is normal H.264 or H.265, but it is wrapped in Dahua's own DHAV format, which Windows Media Player, the Films & TV app and phones don't understand. Open it in a player that reads DHAV, or convert it to MP4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my .dav file damaged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. If a player that reads Dahua files shows the picture, the recording is intact. A file of only a few kilobytes, or one that shows nothing in any player, may be incomplete."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play a .dav file on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not reliably. Convert it to MP4 first; an MP4 plays on any phone and can be sent by email or messaging apps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert a .dav file to MP4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use CCTV Converter on Windows, Dahua's own player, or ffmpeg with: ffmpeg -f dhav -i recording.dav -c copy recording.mp4. All three keep the original quality."
+          }
+        }
+      ]
     }
   ]
 }
@@ -111,6 +124,8 @@
 <li>Open the folder or USB stick with your recordings. You can filter by date and time.</li>
 <li>Click a file to play it. To share it, convert it to MP4. Where possible this re-wraps the video without re-encoding, so there is no quality loss and it takes seconds.</li>
 </ol>
+<div style="margin:1rem 0 0.4rem;"><video controls preload="none" playsinline poster="/cctvconverter/video/play-dav-files.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); background:#000;"><source src="/cctvconverter/video/play-dav-files.mp4?v=1" type="video/mp4"/><track kind="captions" src="/cctvconverter/video/play-dav-files.en.vtt" srclang="en" label="English" default=""/></video></div>
+<p style="font-size:.9em; opacity:.8; margin-top:0;">Under a minute, in English with captions. The voice and the camera scenes are AI-generated; the app is real.</p>
 <p>Free to download. See <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
 <div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
 </div>
@@ -137,7 +152,7 @@
 <p class="faq-q">My files end in <code>.264</code> or <code>.ps</code> instead</p>
 <p>Those come from other kinds of recorder. See <a href="/cctvconverter/how-to-play-264-files/">how to play .264 files</a>; CCTV Converter opens <a href="/cctvconverter/how-to-play-ps-files/"><code>.ps</code></a> files too.</p>
 <p class="faq-q">Can I share footage without showing people's faces?</p>
-<p>Yes. CCTV Converter's editor can blur faces, number plates or any moving area before you export.</p>
+<p>Yes. CCTV Converter's editor can blur faces, number plates or any moving area before you export. See <a href="/cctvconverter/blur-faces-in-cctv-footage/">how to blur faces and number plates in CCTV footage</a>.</p>
 
 <p style="margin-top:2.5rem;">Getting footage off the recorder and sharing it: <a href="/cctvconverter/convert-cctv-footage-to-mp4/">how to convert CCTV footage to MP4</a>.</p>
 <p style="margin-top:1rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>

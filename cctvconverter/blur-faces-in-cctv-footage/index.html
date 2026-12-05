@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Blur Faces and Number Plates in CCTV Footage | David Arthur Software</title>
+<meta content="How to hide faces, number plates and other details in CCTV footage before you share it: an easy way on Windows, free video editors and ffmpeg, plus a checklist." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/blur-faces-in-cctv-footage/">
+<meta property="og:title" content="How to blur faces and number plates in CCTV footage"/>
+<meta property="og:description" content="Hide bystanders before you share a CCTV clip, on your own PC."/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/video/blur-faces-plates.jpg"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/blur-faces-in-cctv-footage/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "name": "How to blur faces and number plates in CCTV footage",
+      "description": "A short guide to hiding faces and number plates in CCTV footage on your own PC with CCTV Converter.",
+      "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/blur-faces-plates.jpg",
+      "contentUrl": "https://davidarthur.app/cctvconverter/video/blur-faces-plates.mp4",
+      "uploadDate": "2026-12-05",
+      "duration": "PT52S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I blur faces in CCTV footage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the clip in a tool that can put a box over each face and make it follow the face as it moves, such as CCTV Converter's Privacy tab, choose blur, pixelate or a black box, export a new copy and play it back to check nothing is missed. Keep the original."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I blur a number plate in a video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Draw a box over the plate and track it so the box follows the car, then export. For a plate that does not move, ffmpeg can blur a fixed rectangle. Make the blur strong, as light blur can sometimes still be read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I blur CCTV footage before giving it to the police?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not: the police normally want the footage as recorded. Blurring is for sharing more widely, for example online. Ask the police if you are not sure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can blurring in a video be undone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not from the exported video, because the blurred pixels are written into the new file. A solid black box hides the most."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="/duovox/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">How to blur faces and number plates in CCTV footage</h1>
+<p class="subtitle" style="margin-top:0.5rem;">Before you post a clip online or send it round the neighbourhood</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>Short answer:</strong> convert the clip to MP4, then use a tool that can put a box over each face or number plate and make that box <em>follow it</em> as it moves. Choose blur, pixelate or a solid black box, export a new copy, and play it back to check that nothing slips through. Keep the original, unblurred footage: if the police need it, they will want it as recorded.</p>
+
+<h2>Why blur CCTV footage?</h2>
+<p>CCTV often catches people who have nothing to do with what happened: neighbours, passers-by, delivery drivers, children. Blurring them before you share a clip publicly protects their privacy and keeps the attention on what matters. In the UK, if your cameras record beyond your own property, data-protection law applies to how you use the footage; the Information Commissioner's Office (<a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>) has guidance for people with home CCTV.</p>
+<p><strong>Sending footage to the police or your insurer?</strong> Usually send it unblurred, and ask them if you're not sure. Blurring is for sharing more widely.</p>
+
+<h2>Three ways to do it</h2>
+
+<div class="way">
+<h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
+<p>Our Windows app opens the files straight from your DVR, so there is no separate conversion step, and it hides faces and areas on your own PC. Nothing is uploaded.</p>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below) and open your recordings.</li>
+<li>Open the clip in the editor and go to the <strong>Privacy</strong> tab. Click <strong>Detect faces</strong> to put a box on each face, then choose which ones to hide, or click <strong>Blur all faces</strong>. You can also blur every person or every vehicle in one go.</li>
+<li>For a number plate, a screen or a house number, turn on <strong>Hide areas manually</strong>, drag a box over it and click <strong>Track this area</strong> so the box follows it.</li>
+<li>Pick <strong>Blackout</strong>, <strong>pixelate</strong> or <strong>blur</strong>, then save the clip. Your original file is never changed.</li>
+</ol>
+<div style="margin:1rem 0 0.4rem;"><video controls preload="none" playsinline poster="/cctvconverter/video/blur-faces-plates.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); background:#000;"><source src="/cctvconverter/video/blur-faces-plates.mp4?v=1" type="video/mp4"/><track kind="captions" src="/cctvconverter/video/blur-faces-plates.en.vtt" srclang="en" label="English" default=""/></video></div>
+<p style="font-size:.9em; opacity:.8; margin-top:0;">Under a minute, in English with captions. The voice and the camera scenes are AI-generated; the app is real.</p>
+<p>Face detection only finds faces so you can hide them; it does not recognise or identify anyone. The privacy tools are part of CCTV Converter Pro: see <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
+<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
+</div>
+
+<div class="way">
+<h3>2. A video editor <span class="way-tag" style="background:var(--border);">Free</span></h3>
+<p>Free editors such as DaVinci Resolve and Shotcut can blur part of the picture. First <a href="/cctvconverter/convert-cctv-footage-to-mp4/">convert the footage to MP4</a>, because editors can't open most DVR formats. Then add a blur to an area and move it, or track it, to follow each face or plate. It works well, but it takes time to learn, and every person needs their own blur.</p>
+</div>
+
+<div class="way">
+<h3>3. ffmpeg, for an area that doesn't move <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
+<p>If the thing to hide stays in one place, such as a neighbour's window or a parked car's plate, ffmpeg can blur a fixed rectangle in an MP4:</p>
+<pre><code>ffmpeg -i clip.mp4 -filter_complex "[0:v]crop=200:100:600:400,boxblur=20[b];[0:v][b]overlay=600:400" -c:a copy clip-blurred.mp4</code></pre>
+<p>This blurs a box 200 pixels wide and 100 high, starting 600 pixels from the left and 400 from the top. Change the four numbers to fit your picture. It can't follow anything that moves.</p>
+</div>
+
+<p>Online "blur video" sites mean uploading the footage to someone else's server. CCTV shows people, homes and cars, so think carefully before you upload it.</p>
+
+<h2>Before you share: a checklist</h2>
+<ul>
+<li><strong>Play the whole blurred clip back.</strong> Automatic detection is a first pass, not a guarantee. Faces that turn away, are very small or are partly hidden can be missed for a few frames.</li>
+<li><strong>Make the boxes big enough.</strong> Cover the whole head, not just the face, and the whole plate.</li>
+<li><strong>Check the other details.</strong> House numbers, car makes, clothing and the on-screen date can identify people too. Hide what isn't needed.</li>
+<li><strong>Trim to the moment that matters.</strong> A shorter clip shows fewer people and is easier to check.</li>
+<li><strong>Keep the original.</strong> Blurring makes a new copy. Keep the unblurred recording safe in case it's needed as evidence.</li>
+</ul>
+
+<h2>Common questions</h2>
+<p class="faq-q">Can the blur be undone?</p>
+<p>Not from the exported video: the blurred pixels are written into the new file. A solid black box hides the most. Strong pixelation or blur is also safe for faces; light blur on a number plate can sometimes still be read, so make it strong.</p>
+<p class="faq-q">My footage won't open in the editor</p>
+<p>Most DVRs save their own formats. See <a href="/cctvconverter/how-to-play-dav-files/">.dav</a>, <a href="/cctvconverter/how-to-play-ps-files/">.ps</a>, <a href="/cctvconverter/how-to-play-264-files/">.264</a> and <a href="/cctvconverter/how-to-play-h265-files/">.265</a> files, or <a href="/cctvconverter/convert-cctv-footage-to-mp4/">how to convert CCTV footage to MP4</a>.</p>
+<p class="faq-q">Is it legal to post CCTV footage online?</p>
+<p>It depends on what it shows and where you are. This page isn't legal advice. In the UK, start with the ICO's guidance for home CCTV users, and if the footage is part of a police matter, ask the police before posting it.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="/duovox/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

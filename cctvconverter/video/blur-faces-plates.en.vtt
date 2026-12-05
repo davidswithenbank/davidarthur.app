@@ -1,0 +1,34 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:06.950
+Need to share CCTV footage, but hide the faces and number plates of people who weren't involved?
+
+2
+00:00:07.950 --> 00:00:12.530
+Open the clip in CCTV Converter and go to Privacy.
+
+3
+00:00:13.430 --> 00:00:18.260
+Press Blur all faces. It finds the faces and follows them as they move.
+
+4
+00:00:19.360 --> 00:00:24.420
+For a number plate, turn on Hide areas manually and drag a box over it.
+
+5
+00:00:25.320 --> 00:00:29.680
+Then press Track this area, and the box follows the plate through the clip.
+
+6
+00:00:30.680 --> 00:00:36.690
+Play it through and check: detection can miss a face, so draw a box over anything it missed.
+
+7
+00:00:38.990 --> 00:00:44.380
+Export, and the blur is part of the new video. Your original stays as it was.
+
+8
+00:00:45.780 --> 00:00:49.690
+CCTV Converter. Get it on the Microsoft Store.
+

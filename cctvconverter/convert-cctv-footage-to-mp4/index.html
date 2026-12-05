@@ -11,44 +11,57 @@
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/convert-cctv-footage-to-mp4/">
 <meta property="og:title" content="How to convert CCTV footage to MP4"/>
 <meta property="og:description" content="From your DVR to a video you can share, without losing quality."/>
-<meta property="og:image" content="https://davidarthur.app/og-image.png"/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/video/convert-cctv-to-mp4.jpg"/>
 <meta property="og:url" content="https://davidarthur.app/cctvconverter/convert-cctv-footage-to-mp4/"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How do I convert CCTV footage to MP4?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Export the recordings from your DVR or NVR to a USB stick, open them on a Windows PC with a tool that reads CCTV formats such as CCTV Converter, pick the part you need and save it as MP4. Most CCTV video can be re-wrapped as MP4 without re-encoding, so there is no quality loss."
-      }
+      "@type": "VideoObject",
+      "name": "How to convert CCTV footage to MP4",
+      "description": "A short guide to getting CCTV footage off a DVR and converting it to MP4 on Windows with CCTV Converter.",
+      "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/convert-cctv-to-mp4.jpg",
+      "contentUrl": "https://davidarthur.app/cctvconverter/video/convert-cctv-to-mp4.mp4",
+      "uploadDate": "2026-12-05",
+      "duration": "PT51S"
     },
     {
-      "@type": "Question",
-      "name": "Does converting CCTV footage to MP4 lose quality?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not if it is re-wrapped (stream copied) rather than re-encoded. The pictures are moved into the MP4 container unchanged."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is it safe to use an online video converter for CCTV footage?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It means uploading your footage to someone else's server. CCTV footage usually shows people, homes and cars, so check what the site does with your files, or convert on your own PC instead."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why does my converted MP4 show a black picture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The footage is probably H.265 (HEVC). Windows needs Microsoft's HEVC Video Extensions to show it, or use a player with its own decoder such as VLC."
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I convert CCTV footage to MP4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export the recordings from your DVR or NVR to a USB stick, open them on a Windows PC with a tool that reads CCTV formats such as CCTV Converter, pick the part you need and save it as MP4. Most CCTV video can be re-wrapped as MP4 without re-encoding, so there is no quality loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does converting CCTV footage to MP4 lose quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not if it is re-wrapped (stream copied) rather than re-encoded. The pictures are moved into the MP4 container unchanged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to use an online video converter for CCTV footage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means uploading your footage to someone else's server. CCTV footage usually shows people, homes and cars, so check what the site does with your files, or convert on your own PC instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my converted MP4 show a black picture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The footage is probably H.265 (HEVC). Windows needs Microsoft's HEVC Video Extensions to show it, or use a player with its own decoder such as VLC."
+          }
+        }
+      ]
     }
   ]
 }
@@ -114,8 +127,10 @@
 <ol>
 <li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below).</li>
 <li>Open the USB stick or folder. Narrow down the files by date, time of day or name; a motion scan can show where something happens.</li>
-<li>Play a file to check it's the right moment, then convert it to MP4. You can trim to the exact seconds, and blur faces or number plates before you export.</li>
+<li>Play a file to check it's the right moment, then convert it to MP4. You can trim to the exact seconds, and <a href="/cctvconverter/blur-faces-in-cctv-footage/">blur faces or number plates</a> before you export.</li>
 </ol>
+<div style="margin:1rem 0 0.4rem;"><video controls preload="none" playsinline poster="/cctvconverter/video/convert-cctv-to-mp4.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); background:#000;"><source src="/cctvconverter/video/convert-cctv-to-mp4.mp4?v=1" type="video/mp4"/><track kind="captions" src="/cctvconverter/video/convert-cctv-to-mp4.en.vtt" srclang="en" label="English" default=""/></video></div>
+<p style="font-size:.9em; opacity:.8; margin-top:0;">Under a minute, in English with captions. The voice and the camera scenes are AI-generated; the app is real.</p>
 <p>The MP4 goes to the output folder you choose; the originals are never changed. Free to download. See <a href="/cctvconverter/faq/">the FAQ</a> for what's free and what needs Pro.</p>
 <div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
 </div>
