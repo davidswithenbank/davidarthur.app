@@ -1537,5 +1537,17 @@
     "cctv.v24.9": "讀取畫面上的時間",
     "cctv.v24.10": "讀取 DVR 印在畫面上的日期與時間，並修正錄影的時間，可針對單一檔案或整個資料夾。錄影本身不會被更改，而且可以復原。",
     "cctv.v24.11": "附備註的書籤",
-    "cctv.v24.12": "在播放器中標記某個時刻並加上備註。書籤會連同每個時刻的靜態畫面一起放入移交套件。"
+    "cctv.v24.12": "在播放器中標記某個時刻並加上備註。書籤會連同每個時刻的靜態畫面一起放入移交套件。",
+  "cctv.help.113": "您的選用帳戶",
+  "cctv.help.114": "從 2.4.1 版起，您可以將 CCTV Converter 連結到一個免費的選用帳戶。使用本應用程式或購買 Pro 都不需要帳戶。如果您是以信用卡或 PayPal 購買 Pro，帳戶會很方便：您可以在線上查看您的方案、收據和 PC，並自行將 Pro 移轉到新 PC。",
+  "cctv.help.115": "<strong>新增您的電子郵件</strong>——開啟<em>设置</em>，前往<strong>我的账户（可选）</strong>，輸入您的電子郵件並按一下<strong>发送验证码到邮箱</strong>。輸入郵件中的 6 位數驗證碼，然後按一下<strong>添加我的邮箱</strong>。不需要密碼。",
+  "cctv.help.116": "<strong>您的帳戶頁面</strong>——按一下<strong>打开我的账户</strong>，即可在 account.duovox.net 登入。頁面會顯示已連結的 PC；如果您是以信用卡或 PayPal 購買 Pro，還會顯示您的方案、續訂日期和收據。同一個帳戶也適用於我們的 DuoVox 應用程式。",
+  "cctv.help.117": "<strong>將 Pro 移轉到另一部 PC</strong>——以相同方式連結新 PC，然後在帳戶頁面上按一下<strong>Move Pro here</strong>。以信用卡或 PayPal 購買的授權，每個授權每 30 天可移轉一次，或從中移除一部 PC 一次。只有與購買該授權的 PC 連結的帳戶才能執行此操作。Microsoft Store 的購買則是跟隨您的 Microsoft 帳戶（請參閱上方的<strong>已經購買？</strong>）。",
+  "cctv.help.118": "<strong>取消連結或刪除</strong>——设置中的<strong>取消关联此电脑</strong>只會將這部 PC 從帳戶中移除；Pro 和您的檔案不會改變。您可以在帳戶頁面上刪除整個帳戶。",
+  "cctv.faq.52": "我需要帳戶嗎？",
+  "cctv.faq.53": "不需要。沒有帳戶，CCTV Converter 也能完整使用。從 2.4.1 版起，您可以在<em>设置 › 我的账户</em>中新增您的電子郵件，以在線上查看您的 Pro 方案、收據和 PC，並將以信用卡或 PayPal 購買的授權移轉到另一部 PC。不需要密碼：我們會透過電子郵件傳送 6 位數驗證碼給您。",
+  "cctv.faq.54": "如何將 Pro 移轉到新 PC？",
+  "cctv.faq.55": "在 Microsoft Store 購買？請在新 PC 上使用相同的 Microsoft 帳戶登入 Store，然後在 Pro 視窗中按一下<strong>已經購買？</strong>。以信用卡或 PayPal 購買？一次購買最多可在您的 3 部 PC 上使用。如果 3 部都已在使用中，請將新 PC 連結到您的帳戶（<em>设置 › 我的账户</em>），然後在帳戶頁面上按一下<strong>Move Pro here</strong>，每個授權每 30 天可操作一次。<a href=\"/cctvconverter/help/#account\">查看步驟和簡短影片</a>。",
+  "cctv.faq.56": "如何刪除我的帳戶？",
+  "cctv.faq.57": "開啟帳戶頁面（<em>设置 › 我的账户 › 打开我的账户</em>），在那裡刪除帳戶；您需要使用我們透過電子郵件傳送給您的驗證碼來確認。您的 Pro 和付款紀錄不受影響。連續 12 個月未使用的帳戶會自動刪除。"
 }

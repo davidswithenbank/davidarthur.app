@@ -1537,5 +1537,17 @@
     "cctv.v24.9": "Ler a hora na imagem",
     "cctv.v24.10": "Lê a data e a hora que seu DVR imprime na imagem e corrige os horários de uma gravação, para um arquivo ou para a pasta inteira. As imagens em si não são alteradas, e isso pode ser desfeito.",
     "cctv.v24.11": "Marcadores com notas",
-    "cctv.v24.12": "Marque um momento no player e adicione uma nota. Os marcadores entram no pacote de entrega com uma imagem de cada momento."
+    "cctv.v24.12": "Marque um momento no player e adicione uma nota. Os marcadores entram no pacote de entrega com uma imagem de cada momento.",
+  "cctv.help.113": "Sua conta opcional",
+  "cctv.help.114": "A partir da versão 2.4.1, você pode vincular o CCTV Converter a uma conta gratuita e opcional. Você não precisa dela para usar o aplicativo nem para comprar o Pro. Ela é útil se você comprou o Pro com cartão ou PayPal: você pode ver online seu plano, seus recibos e seus PCs, e passar o Pro para um PC novo por conta própria.",
+  "cctv.help.115": "<strong>Adicionar seu e-mail</strong> — abra <em>Configurações</em>, vá até <strong>Minha conta (opcional)</strong>, digite seu e-mail e clique em <strong>Enviar um código por e-mail</strong>. Digite o código de 6 dígitos do e-mail e clique em <strong>Adicionar meu e-mail</strong>. Não há senha.",
+  "cctv.help.116": "<strong>A página da sua conta</strong> — clique em <strong>Abrir minha conta</strong> para entrar em account.duovox.net. Ela mostra os PCs vinculados à conta e, se você comprou o Pro com cartão ou PayPal, seu plano, a data de renovação e seus recibos. A mesma conta funciona no nosso aplicativo DuoVox.",
+  "cctv.help.117": "<strong>Passar o Pro para outro PC</strong> — vincule o PC novo da mesma forma e, na página da conta, clique em <strong>Move Pro here</strong>. Você pode passar uma licença de cartão ou PayPal para outro PC, ou remover um PC dela, uma vez a cada 30 dias por licença. Só a conta vinculada ao PC que comprou a licença pode fazer isso. Já as compras na Microsoft Store acompanham sua conta Microsoft (veja <strong>Já comprou?</strong> acima).",
+  "cctv.help.118": "<strong>Desvincular ou excluir</strong> — <strong>Desvincular este PC</strong>, em Configurações, remove apenas este PC da conta; o Pro e seus arquivos não são alterados. Você pode excluir a conta inteira na página da conta.",
+  "cctv.faq.52": "Preciso de uma conta?",
+  "cctv.faq.53": "Não. O CCTV Converter funciona completamente sem conta. A partir da versão 2.4.1, você pode adicionar seu e-mail em <em>Configurações › Minha conta</em> para ver online seu plano Pro, seus recibos e seus PCs e para passar uma licença de cartão ou PayPal para outro PC. Não há senha: enviamos um código de 6 dígitos para seu e-mail.",
+  "cctv.faq.54": "Como passo o Pro para um PC novo?",
+  "cctv.faq.55": "Comprou na Microsoft Store? No PC novo, entre na Store com a mesma conta Microsoft e clique em <strong>Já comprou?</strong> na janela Pro. Comprou com cartão ou PayPal? Uma compra funciona em até 3 dos seus PCs. Se os 3 estiverem em uso, vincule o PC novo à sua conta (<em>Configurações › Minha conta</em>) e clique em <strong>Move Pro here</strong> na página da conta, uma vez a cada 30 dias por licença. <a href=\"/cctvconverter/help/#account\">Veja os passos e um vídeo curto</a>.",
+  "cctv.faq.56": "Como excluo minha conta?",
+  "cctv.faq.57": "Abra a página da conta (<em>Configurações › Minha conta › Abrir minha conta</em>) e exclua-a lá; você confirma com um código que enviamos para seu e-mail. Seu Pro e seus registros de pagamento não são afetados. Uma conta que não for usada por 12 meses é excluída automaticamente."
 }

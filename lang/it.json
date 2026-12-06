@@ -1537,5 +1537,17 @@
     "cctv.v24.9": "Leggi l'ora sull'immagine",
     "cctv.v24.10": "Legge la data e l'ora che il tuo DVR stampa sull'immagine e corregge gli orari di una registrazione, per un singolo file o per l'intera cartella. Le riprese in sé non vengono modificate e l'operazione si può annullare.",
     "cctv.v24.11": "Segnalibri con note",
-    "cctv.v24.12": "Segna un momento nel lettore e aggiungi una nota. I segnalibri entrano nel pacchetto di consegna con un fotogramma di ogni momento."
+    "cctv.v24.12": "Segna un momento nel lettore e aggiungi una nota. I segnalibri entrano nel pacchetto di consegna con un fotogramma di ogni momento.",
+  "cctv.help.113": "Il tuo account facoltativo",
+  "cctv.help.114": "Dalla versione 2.4.1 puoi collegare CCTV Converter a un account gratuito e facoltativo. Non ti serve per usare l'app né per acquistare Pro. È utile se hai acquistato Pro con carta o PayPal: puoi vedere online il tuo piano, le ricevute e i PC, e spostare Pro su un nuovo PC da solo.",
+  "cctv.help.115": "<strong>Aggiungere la tua email</strong> — apri <em>Settings</em>, vai a <strong>My account (optional)</strong>, digita la tua email e fai clic su <strong>Email me a code</strong>. Digita il codice a 6 cifre ricevuto via email e fai clic su <strong>Add my email</strong>. Non c'è nessuna password.",
+  "cctv.help.116": "<strong>La pagina del tuo account</strong> — fai clic su <strong>Open my account</strong> per accedere su account.duovox.net. Mostra i PC collegati e, se hai acquistato Pro con carta o PayPal, il tuo piano, la data di rinnovo e le ricevute. Lo stesso account funziona anche per la nostra app DuoVox.",
+  "cctv.help.117": "<strong>Spostare Pro su un altro PC</strong> — collega il nuovo PC nello stesso modo, poi nella pagina dell'account fai clic su <strong>Move Pro here</strong>. Puoi spostare una licenza con carta o PayPal, o rimuovere un PC da essa, una volta ogni 30 giorni per ciascuna licenza. Può farlo solo l'account collegato al PC che ha acquistato la licenza. Gli acquisti nel Microsoft Store seguono invece il tuo account Microsoft (vedi <strong>Already bought?</strong> sopra).",
+  "cctv.help.118": "<strong>Scollegare o eliminare</strong> — <strong>Unlink this PC</strong> in Settings rimuove dall'account solo questo PC; Pro e i tuoi file non cambiano. Puoi eliminare l'intero account nella pagina dell'account.",
+  "cctv.faq.52": "Mi serve un account?",
+  "cctv.faq.53": "No. CCTV Converter funziona completamente senza. Dalla versione 2.4.1 puoi aggiungere la tua email in <em>Settings › My account</em> per vedere online il tuo piano Pro, le ricevute e i PC, e per spostare una licenza con carta o PayPal su un altro PC. Non c'è nessuna password: ti inviamo via email un codice a 6 cifre.",
+  "cctv.faq.54": "Come sposto Pro su un nuovo PC?",
+  "cctv.faq.55": "Hai acquistato nel Microsoft Store? Accedi allo Store sul nuovo PC con lo stesso account Microsoft e fai clic su <strong>Already bought?</strong> nella finestra Pro. Hai acquistato con carta o PayPal? Un acquisto funziona su un massimo di 3 dei tuoi PC. Se sono già in uso tutti e 3, collega il nuovo PC al tuo account (<em>Settings › My account</em>) e fai clic su <strong>Move Pro here</strong> nella pagina dell'account, una volta ogni 30 giorni per ciascuna licenza. <a href=\"/cctvconverter/help/#account\">Guarda i passaggi e un breve video</a>.",
+  "cctv.faq.56": "Come elimino il mio account?",
+  "cctv.faq.57": "Apri la pagina dell'account (<em>Settings › My account › Open my account</em>) ed eliminalo da lì; confermi con un codice che ti inviamo via email. Il tuo Pro e i tuoi dati di pagamento non vengono toccati. Un account non usato per 12 mesi viene eliminato automaticamente."
 }

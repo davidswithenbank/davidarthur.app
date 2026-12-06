@@ -1537,5 +1537,17 @@
     "cctv.v24.9": "Baca Waktu pada Gambar",
     "cctv.v24.10": "Membaca tanggal dan waktu yang dicetak DVR Anda pada gambar dan mengoreksi waktu rekaman, untuk satu file atau seluruh folder. Rekamannya sendiri tidak diubah, dan dapat dibatalkan.",
     "cctv.v24.11": "Penanda dengan Catatan",
-    "cctv.v24.12": "Tandai sebuah momen di pemutar dan tambahkan catatan. Penanda masuk ke paket serah terima beserta cuplikan setiap momen."
+    "cctv.v24.12": "Tandai sebuah momen di pemutar dan tambahkan catatan. Penanda masuk ke paket serah terima beserta cuplikan setiap momen.",
+  "cctv.help.113": "Akun opsional Anda",
+  "cctv.help.114": "Mulai versi 2.4.1, Anda dapat menautkan CCTV Converter ke akun gratis yang bersifat opsional. Anda tidak memerlukannya untuk memakai aplikasi atau membeli Pro. Akun ini berguna jika Anda membeli Pro dengan kartu atau PayPal: Anda dapat melihat paket, kuitansi, dan PC Anda secara online, serta memindahkan Pro ke PC baru sendiri.",
+  "cctv.help.115": "<strong>Menambahkan email Anda</strong> — buka <em>Pengaturan</em>, masuk ke <strong>Akun saya (opsional)</strong>, ketik email Anda lalu klik <strong>Kirim kode ke email saya</strong>. Ketik kode 6 digit dari email tersebut lalu klik <strong>Tambahkan email saya</strong>. Tidak ada kata sandi.",
+  "cctv.help.116": "<strong>Halaman akun Anda</strong> — klik <strong>Buka akun saya</strong> untuk masuk di account.duovox.net. Halaman ini menampilkan PC yang tertaut ke akun dan, jika Anda membeli Pro dengan kartu atau PayPal, paket Anda, tanggal perpanjangannya, dan kuitansi Anda. Akun yang sama juga berlaku untuk aplikasi DuoVox kami.",
+  "cctv.help.117": "<strong>Memindahkan Pro ke PC lain</strong> — tautkan PC baru dengan cara yang sama, lalu di halaman akun klik <strong>Move Pro here</strong>. Anda dapat memindahkan lisensi kartu atau PayPal, atau menghapus PC darinya, satu kali setiap 30 hari untuk setiap lisensi. Hanya akun yang tertaut ke PC yang membeli lisensi tersebut yang dapat melakukannya. Pembelian di Microsoft Store mengikuti akun Microsoft Anda (lihat <strong>Sudah membeli?</strong> di atas).",
+  "cctv.help.118": "<strong>Memutuskan tautan atau menghapus</strong> — <strong>Putuskan tautan PC ini</strong> di Pengaturan hanya menghapus PC ini dari akun; Pro dan file Anda tidak berubah. Anda dapat menghapus seluruh akun di halaman akun.",
+  "cctv.faq.52": "Apakah saya memerlukan akun?",
+  "cctv.faq.53": "Tidak. CCTV Converter berfungsi sepenuhnya tanpa akun. Mulai versi 2.4.1, Anda dapat menambahkan email Anda di <em>Pengaturan › Akun saya</em> untuk melihat paket Pro, kuitansi, dan PC Anda secara online, serta untuk memindahkan lisensi kartu atau PayPal ke PC lain. Tidak ada kata sandi: kami mengirimkan kode 6 digit ke email Anda.",
+  "cctv.faq.54": "Bagaimana cara memindahkan Pro ke PC baru?",
+  "cctv.faq.55": "Membeli di Microsoft Store? Masuk ke Store di PC baru dengan akun Microsoft yang sama lalu klik <strong>Sudah membeli?</strong> di jendela Pro. Membeli dengan kartu atau PayPal? Satu pembelian berlaku di hingga 3 PC Anda. Jika ketiganya sudah dipakai, tautkan PC baru ke akun Anda (<em>Pengaturan › Akun saya</em>) lalu klik <strong>Move Pro here</strong> di halaman akun, satu kali setiap 30 hari untuk setiap lisensi. <a href=\"/cctvconverter/help/#account\">Lihat langkah-langkahnya dan video singkat</a>.",
+  "cctv.faq.56": "Bagaimana cara menghapus akun saya?",
+  "cctv.faq.57": "Buka halaman akun (<em>Pengaturan › Akun saya › Buka akun saya</em>) lalu hapus di sana; Anda mengonfirmasi dengan kode yang kami kirim ke email Anda. Pro dan catatan pembayaran Anda tidak terpengaruh. Akun yang tidak digunakan selama 12 bulan akan dihapus secara otomatis."
 }

@@ -1537,5 +1537,17 @@
     "cctv.v24.9": "Đọc thời gian trên hình",
     "cctv.v24.10": "Đọc ngày giờ mà đầu ghi DVR của bạn in trên hình và chỉnh thời gian của bản ghi, cho một tệp hoặc cả thư mục. Bản thân cảnh quay không bị thay đổi, và có thể hoàn tác.",
     "cctv.v24.11": "Dấu trang kèm ghi chú",
-    "cctv.v24.12": "Đánh dấu một khoảnh khắc trong trình phát và thêm ghi chú. Dấu trang được đưa vào gói bàn giao cùng ảnh chụp của từng khoảnh khắc."
+    "cctv.v24.12": "Đánh dấu một khoảnh khắc trong trình phát và thêm ghi chú. Dấu trang được đưa vào gói bàn giao cùng ảnh chụp của từng khoảnh khắc.",
+  "cctv.help.113": "Tài khoản không bắt buộc của bạn",
+  "cctv.help.114": "Từ phiên bản 2.4.1, bạn có thể liên kết CCTV Converter với một tài khoản miễn phí, không bắt buộc. Bạn không cần tài khoản để dùng ứng dụng hay để mua Pro. Tài khoản sẽ tiện lợi nếu bạn mua Pro bằng thẻ hoặc PayPal: bạn có thể xem gói, biên lai và các PC của mình trực tuyến, và tự chuyển Pro sang PC mới.",
+  "cctv.help.115": "<strong>Thêm email của bạn</strong> — mở <em>Cài đặt</em>, đến mục <strong>Tài khoản của tôi (không bắt buộc)</strong>, nhập email của bạn và nhấp <strong>Gửi mã qua email</strong>. Nhập mã 6 chữ số trong email rồi nhấp <strong>Thêm email của tôi</strong>. Không có mật khẩu.",
+  "cctv.help.116": "<strong>Trang tài khoản của bạn</strong> — nhấp <strong>Mở tài khoản của tôi</strong> để đăng nhập tại account.duovox.net. Trang này hiển thị các PC đã liên kết và, nếu bạn mua Pro bằng thẻ hoặc PayPal, cả gói của bạn, ngày gia hạn và các biên lai. Cùng một tài khoản này cũng dùng được cho ứng dụng DuoVox của chúng tôi.",
+  "cctv.help.117": "<strong>Chuyển Pro sang PC khác</strong> — liên kết PC mới theo cùng cách, sau đó trên trang tài khoản nhấp <strong>Move Pro here</strong>. Bạn có thể chuyển giấy phép mua bằng thẻ hoặc PayPal, hoặc gỡ một PC khỏi giấy phép đó, mỗi 30 ngày một lần cho mỗi giấy phép. Chỉ tài khoản được liên kết với PC đã mua giấy phép mới làm được việc này. Còn các giao dịch mua trên Microsoft Store thì đi theo tài khoản Microsoft của bạn (xem <strong>Đã mua rồi?</strong> ở trên).",
+  "cctv.help.118": "<strong>Hủy liên kết hoặc xóa</strong> — <strong>Hủy liên kết PC này</strong> trong Cài đặt chỉ gỡ PC này khỏi tài khoản; Pro và các tệp của bạn không bị thay đổi. Bạn có thể xóa toàn bộ tài khoản trên trang tài khoản.",
+  "cctv.faq.52": "Tôi có cần tài khoản không?",
+  "cctv.faq.53": "Không. CCTV Converter hoạt động đầy đủ mà không cần tài khoản. Từ phiên bản 2.4.1, bạn có thể thêm email trong <em>Cài đặt › Tài khoản của tôi</em> để xem gói Pro, biên lai và các PC của bạn trực tuyến, và để chuyển giấy phép mua bằng thẻ hoặc PayPal sang PC khác. Không có mật khẩu: chúng tôi gửi cho bạn mã 6 chữ số qua email.",
+  "cctv.faq.54": "Làm thế nào để chuyển Pro sang PC mới?",
+  "cctv.faq.55": "Mua trên Microsoft Store? Đăng nhập vào Store trên PC mới bằng cùng tài khoản Microsoft và nhấp <strong>Đã mua rồi?</strong> trong cửa sổ Pro. Mua bằng thẻ hoặc PayPal? Một lần mua dùng được trên tối đa 3 PC của bạn. Nếu cả 3 đều đang được dùng, hãy liên kết PC mới với tài khoản của bạn (<em>Cài đặt › Tài khoản của tôi</em>) và nhấp <strong>Move Pro here</strong> trên trang tài khoản, mỗi 30 ngày một lần cho mỗi giấy phép. <a href=\"/cctvconverter/help/#account\">Xem các bước và một video ngắn</a>.",
+  "cctv.faq.56": "Làm thế nào để xóa tài khoản của tôi?",
+  "cctv.faq.57": "Mở trang tài khoản (<em>Cài đặt › Tài khoản của tôi › Mở tài khoản của tôi</em>) và xóa tài khoản tại đó; bạn xác nhận bằng mã chúng tôi gửi qua email. Pro và hồ sơ thanh toán của bạn không bị ảnh hưởng. Tài khoản không được sử dụng trong 12 tháng sẽ tự động bị xóa."
 }
