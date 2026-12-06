@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Play Hikvision CCTV Files on Windows (and Convert to MP4) | David Arthur Software</title>
-<meta content="Why Hikvision .mp4 backups won’t play in Windows, and three ways to play them or turn them into a real MP4. Plus what to do with encrypted backups." name="description"/>
+<meta content="Why Hikvision .mp4 backups won’t play in Windows, and two ways to play them or turn them into a real MP4. Plus what to do with encrypted backups." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-hikvision-files/">
@@ -31,7 +31,7 @@
       "name": "How do I convert a Hikvision file to a normal MP4?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use a tool that reads the stream inside and re-wraps it without re-encoding, such as CCTV Converter, or ffmpeg with: ffmpeg -f mpeg -i recording.mp4 -c copy recording-fixed.mp4"
+        "text": "Use a tool that reads the stream inside and re-wraps it without re-encoding, such as CCTV Converter."
       }
     },
     {
@@ -94,7 +94,7 @@
 <p>An ordinary MP4 starts with a standard index that tells players where everything is. Hikvision files usually start with a short Hikvision header instead, followed by the video in an MPEG "program stream", the same family as DVD video. Everyday players see the <code>.mp4</code> name, look for the index, don't find it and give up. The recording itself is normally fine.</p>
 <p>Hikvision also makes recorders for many other brands, so your files may look like this even if your system doesn't say Hikvision on it.</p>
 
-<h2>Three ways to play it</h2>
+<h2>Two ways to play it</h2>
 
 <div class="way">
 <h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
@@ -111,13 +111,6 @@
 <div class="way">
 <h3>2. Hikvision's own player <span class="way-tag" style="background:var(--border);">Free</span></h3>
 <p>Hikvision offers a free Windows player for its recordings on its website. It plays Hikvision files, including encrypted backups if you have the password set on the recorder. It is made for Hikvision footage, so it won't help with other brands' files.</p>
-</div>
-
-<div class="way">
-<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>If you are comfortable with a command prompt, ffmpeg can read the stream inside and re-wrap it as a real MP4 without re-encoding:</p>
-<pre><code>ffmpeg -f mpeg -i recording.mp4 -c copy recording-fixed.mp4</code></pre>
-<p>The <code>-f mpeg</code> tells ffmpeg to ignore the misleading <code>.mp4</code> name. If the new file won't play, the audio may be in a format MP4 can't hold: try again with <code>-an</code> before the output name to leave the sound out.</p>
 </div>
 
 <p>VLC can often play these files too, but seeking, the length shown and the playing speed may be wrong, and you still don't have a file you can send to someone.</p>

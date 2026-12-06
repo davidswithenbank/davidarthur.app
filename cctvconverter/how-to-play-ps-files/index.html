@@ -5,12 +5,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Play .ps CCTV Files on Windows (Xiongmai, HiSilicon DVRs) | David Arthur Software</title>
-<meta content="CCTV .ps recordings from Xiongmai or HiSilicon DVRs won't open in Windows Media Player? Here is why, and three ways to play them or turn them into an MP4: CCTV Converter, VLC or ffmpeg." name="description"/>
+<meta content="CCTV .ps recordings from Xiongmai or HiSilicon DVRs won't open in Windows Media Player? Here is why, and two ways to play them or turn them into an MP4: CCTV Converter or VLC." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-ps-files/">
 <meta property="og:title" content="How to play .ps CCTV files on Windows"/>
-<meta property="og:description" content="Why CCTV .ps files won't open, and three ways to play them or convert them to MP4."/>
+<meta property="og:description" content="Why CCTV .ps files won't open, and two ways to play them or convert them to MP4."/>
 <meta property="og:image" content="https://davidarthur.app/cctvconverter/video/play-ps-files.jpg"/>
 <meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-ps-files/"/>
 <script type="application/ld+json">
@@ -59,7 +59,7 @@
           "name": "How do I convert a .ps CCTV file to MP4?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use CCTV Converter on Windows, or ffmpeg with: ffmpeg -f mpeg -i recording.ps -c copy recording.mp4. Both keep the original quality."
+            "text": "Use CCTV Converter on Windows. It re-wraps the video as MP4 without re-encoding, so it keeps the original quality."
           }
         }
       ]
@@ -115,7 +115,7 @@
 <h2>Why won't my .ps file open?</h2>
 <p>Many budget DVRs and NVRs, especially those built on Xiongmai or HiSilicon boards and sold under dozens of brand names, save recordings as <code>.ps</code>. Inside is standard H.264 or H.265 video, but the file starts with a short header of the maker's own, and the extension <code>.ps</code> isn't one Windows knows as video. Everyday players give up straight away, even though nothing is wrong with the recording.</p>
 
-<h2>Three ways to play it</h2>
+<h2>Two ways to play it</h2>
 
 <div class="way">
 <h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
@@ -134,13 +134,6 @@
 <div class="way">
 <h3>2. VLC media player <span class="way-tag" style="background:var(--border);">Free</span></h3>
 <p>VLC can often play <code>.ps</code> files: drag the file onto the VLC window. If it doesn't, it may need the file renamed to end in <code>.mpg</code> (keep a copy of the original first). Seeking and the playing speed can be unreliable, and you still don't have a file you can send to someone.</p>
-</div>
-
-<div class="way">
-<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>If you are comfortable with a command prompt, ffmpeg can read the stream and re-wrap it as MP4 without re-encoding:</p>
-<pre><code>ffmpeg -f mpeg -i recording.ps -c copy recording.mp4</code></pre>
-<p>If the MP4 won't play, the audio may be in a format MP4 can't hold. Try again with <code>-an</code> before the output name to leave the sound out.</p>
 </div>
 
 <h2>Common problems</h2>

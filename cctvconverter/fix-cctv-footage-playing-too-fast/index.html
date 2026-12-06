@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>CCTV Footage Playing Too Fast or Slow? Fix the Speed of .264 / .265 Files | David Arthur Software</title>
-<meta content="Why raw .264 and .265 CCTV recordings play too fast or in slow motion, how to find the camera’s real frame rate, and two ways to make them play at real speed." name="description"/>
+<meta content="Why raw .264 and .265 CCTV recordings play too fast or in slow motion, how to find the camera’s real frame rate, and how to make them play at real speed." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/fix-cctv-footage-playing-too-fast/">
@@ -43,14 +43,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Look for frame rate or FPS in the DVR's recording settings for that camera, or divide the number of frames by the seconds between the start and end times in the file name."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I fix the speed with ffmpeg?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Put the frame rate before the input and copy the stream into an MP4: ffmpeg -r 15 -i recording.264 -c copy recording.mp4"
           }
         }
       ]
@@ -116,10 +108,10 @@
 <li><strong>Trial and error:</strong> watch something with a known speed, such as a person walking or a clock on the picture, and try 15, 20, 25 and 30.</li>
 </ul>
 
-<h2>Two ways to fix it</h2>
+<h2>How to fix it</h2>
 
 <div class="way">
-<h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
+<h3>With CCTV Converter</h3>
 <p>Our Windows app works out the speed for you where it can: from the stream itself, or from the times in the file name. When a file doesn't say, it tells you which speed it has assumed.</p>
 <ol>
 <li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below) and open the folder with your recordings.</li>
@@ -129,13 +121,6 @@
 </ol>
 <p>Free to download, with a 30-day free trial. See <a href="/cctvconverter/faq/">the FAQ</a> for what the trial includes and what needs Pro.</p>
 <div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
-</div>
-
-<div class="way">
-<h3>2. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>If you are comfortable with a command prompt, ffmpeg can wrap the stream in an MP4 at the speed you give it, without re-encoding. Put the frame rate <em>before</em> the input file:</p>
-<pre><code>ffmpeg -r 15 -i recording.264 -c copy recording.mp4</code></pre>
-<p>Replace <code>15</code> with your camera's frame rate. For an H.265 file, use the same command with <code>recording.265</code>.</p>
 </div>
 
 <h2>Common problems</h2>

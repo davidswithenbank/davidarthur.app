@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Blur Faces and Number Plates in CCTV Footage | David Arthur Software</title>
-<meta content="How to hide faces, number plates and other details in CCTV footage before you share it: an easy way on Windows, free video editors and ffmpeg, plus a checklist." name="description"/>
+<meta content="How to hide faces, number plates and other details in CCTV footage before you share it: an easy way on Windows and free video editors, plus a checklist." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/blur-faces-in-cctv-footage/">
@@ -43,7 +43,7 @@
           "name": "How do I blur a number plate in a video?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Draw a box over the plate and track it so the box follows the car, then export. For a plate that does not move, ffmpeg can blur a fixed rectangle. Make the blur strong, as light blur can sometimes still be read."
+            "text": "Draw a box over the plate and track it so the box follows the car, then export. Make the blur strong, as light blur can sometimes still be read."
           }
         },
         {
@@ -116,7 +116,7 @@
 <p>CCTV often catches people who have nothing to do with what happened: neighbours, passers-by, delivery drivers, children. Blurring them before you share a clip publicly protects their privacy and keeps the attention on what matters. In the UK, if your cameras record beyond your own property, data-protection law applies to how you use the footage; the Information Commissioner's Office (<a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>) has guidance for people with home CCTV.</p>
 <p><strong>Sending footage to the police or your insurer?</strong> Usually send it unblurred, and ask them if you're not sure. Blurring is for sharing more widely.</p>
 
-<h2>Three ways to do it</h2>
+<h2>Two ways to do it</h2>
 
 <div class="way">
 <h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
@@ -136,13 +136,6 @@
 <div class="way">
 <h3>2. A video editor <span class="way-tag" style="background:var(--border);">Free</span></h3>
 <p>Free editors such as DaVinci Resolve and Shotcut can blur part of the picture. First <a href="/cctvconverter/convert-cctv-footage-to-mp4/">convert the footage to MP4</a>, because editors can't open most DVR formats. Then add a blur to an area and move it, or track it, to follow each face or plate. It works well, but it takes time to learn, and every person needs their own blur.</p>
-</div>
-
-<div class="way">
-<h3>3. ffmpeg, for an area that doesn't move <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>If the thing to hide stays in one place, such as a neighbour's window or a parked car's plate, ffmpeg can blur a fixed rectangle in an MP4:</p>
-<pre><code>ffmpeg -i clip.mp4 -filter_complex "[0:v]crop=200:100:600:400,boxblur=20[b];[0:v][b]overlay=600:400" -c:a copy clip-blurred.mp4</code></pre>
-<p>This blurs a box 200 pixels wide and 100 high, starting 600 pixels from the left and 400 from the top. Change the four numbers to fit your picture. It can't follow anything that moves.</p>
 </div>
 
 <p>Online "blur video" sites mean uploading the footage to someone else's server. CCTV shows people, homes and cars, so think carefully before you upload it.</p>

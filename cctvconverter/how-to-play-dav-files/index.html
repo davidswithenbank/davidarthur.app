@@ -5,12 +5,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Play Dahua .dav Files on Windows (and Convert to MP4) | David Arthur Software</title>
-<meta content="Dahua .dav recordings won't open in Windows Media Player? Here is why, and three ways to play them or turn them into an MP4 you can share: CCTV Converter, Dahua's player or ffmpeg." name="description"/>
+<meta content="Dahua .dav recordings won't open in Windows Media Player? Here is why, and two ways to play them or turn them into an MP4 you can share: CCTV Converter or Dahua's player." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-dav-files/">
 <meta property="og:title" content="How to play Dahua .dav files on Windows"/>
-<meta property="og:description" content="Why Dahua .dav files won't open, and three ways to play them or convert them to MP4."/>
+<meta property="og:description" content="Why Dahua .dav files won't open, and two ways to play them or convert them to MP4."/>
 <meta property="og:image" content="https://davidarthur.app/cctvconverter/video/play-dav-files.jpg"/>
 <meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-dav-files/"/>
 <script type="application/ld+json">
@@ -59,7 +59,7 @@
           "name": "How do I convert a .dav file to MP4?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use CCTV Converter on Windows, Dahua's own player, or ffmpeg with: ffmpeg -f dhav -i recording.dav -c copy recording.mp4. All three keep the original quality."
+            "text": "Use CCTV Converter on Windows, or Dahua's own player, which can export clips. CCTV Converter keeps the original quality."
           }
         }
       ]
@@ -115,7 +115,7 @@
 <h2>Why won't my .dav file open?</h2>
 <p>Dahua recorders store each frame inside their own small "DHAV" packets, along with the time and other details. Everyday players only understand standard containers such as MP4, so they show an error or nothing at all. The recording itself is usually fine. Many other brands sell Dahua-made recorders under their own name, so you may have <code>.dav</code> files even if your system doesn't say Dahua on it.</p>
 
-<h2>Three ways to play it</h2>
+<h2>Two ways to play it</h2>
 
 <div class="way">
 <h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
@@ -136,14 +136,7 @@
 <p>Dahua offers a free player for its recordings on its support website. It plays <code>.dav</code> files well and can export clips. It is made for Dahua footage only, so it won't help with other brands' files.</p>
 </div>
 
-<div class="way">
-<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>If you are comfortable with a command prompt, ffmpeg can read Dahua files and re-wrap the video as MP4 without re-encoding:</p>
-<pre><code>ffmpeg -f dhav -i recording.dav -c copy recording.mp4</code></pre>
-<p>If the MP4 won't play, the audio may be in a format MP4 can't hold. Try again with <code>-an</code> before the output name to leave the sound out.</p>
-</div>
-
-<p>Plain VLC often can't open <code>.dav</code> files, or plays them without a picture, so it isn't one of the three.</p>
+<p>Plain VLC often can't open <code>.dav</code> files, or plays them without a picture, so it isn't one of the two.</p>
 
 <h2>Common problems</h2>
 <p class="faq-q">Is my file damaged?</p>

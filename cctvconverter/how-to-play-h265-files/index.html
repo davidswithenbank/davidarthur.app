@@ -5,12 +5,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Play .265 / H.265 (HEVC) CCTV Files on Windows | David Arthur Software</title>
-<meta content="H.265 / HEVC CCTV footage won't play, or plays as a black screen? Here is why, and three ways to play .265 files or turn them into an MP4: CCTV Converter, VLC or ffmpeg." name="description"/>
+<meta content="H.265 / HEVC CCTV footage won't play, or plays as a black screen? Here is why, and two ways to play .265 files or turn them into an MP4: CCTV Converter or VLC." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-h265-files/">
 <meta property="og:title" content="How to play .265 / H.265 CCTV files on Windows"/>
-<meta property="og:description" content="Why H.265 CCTV footage won't play, and three ways to fix it."/>
+<meta property="og:description" content="Why H.265 CCTV footage won't play, and two ways to fix it."/>
 <meta property="og:image" content="https://davidarthur.app/og-image.png"/>
 <meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-h265-files/"/>
 <script type="application/ld+json">
@@ -39,7 +39,7 @@
       "name": "How do I convert a .265 file to MP4?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use CCTV Converter on Windows, or ffmpeg: ffmpeg -framerate 25 -i recording.265 -c copy -tag:v hvc1 recording.mp4 (change 25 to your camera's frame rate). The MP4 is still H.265."
+        "text": "Use CCTV Converter on Windows. It re-wraps the video as MP4 without re-encoding, so there is no quality loss. The MP4 is still H.265."
       }
     },
     {
@@ -105,7 +105,7 @@
 <li><strong>The file.</strong> A <code>.265</code> (or <code>.h265</code>, <code>.hevc</code>) file is a bare stream: just the compressed pictures, with no information about length or playing speed. Everyday players need that information.</li>
 </ul>
 
-<h2>Three ways to play it</h2>
+<h2>Two ways to play it</h2>
 
 <div class="way">
 <h3>1. CCTV Converter</h3>
@@ -129,21 +129,13 @@
 </ol>
 </div>
 
-<div class="way">
-<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>To re-wrap a bare <code>.265</code> stream as MP4 without re-encoding:</p>
-<pre><code>ffmpeg -framerate 25 -i recording.265 -c copy -tag:v hvc1 recording.mp4</code></pre>
-<p>Change <code>25</code> to your camera's frame rate. The result is still H.265, so it needs H.265 support to play. To make an H.264 copy that plays almost anywhere (slower, and re-encoded):</p>
-<pre><code>ffmpeg -framerate 25 -i recording.265 -c:v libx264 -crf 18 recording-h264.mp4</code></pre>
-</div>
-
 <h2>Common problems</h2>
 <p class="faq-q">I hear sound but the picture is black</p>
 <p>That is the codec problem above: the player can read the file but Windows can't decode H.265. Install HEVC Video Extensions, or use VLC.</p>
 <p class="faq-q">The video plays too fast or too slow</p>
 <p>Bare <code>.265</code> files often don't store their recording speed, so players guess. Use the camera's real frame rate. In CCTV Converter, open the file's <strong>⋯</strong> menu and set <strong>Recorded at</strong>.</p>
 <p class="faq-q">Will the MP4 play on my phone?</p>
-<p>Most phones from the last few years play H.265 MP4s. If an older phone or a website won't, make an H.264 copy (see the second ffmpeg command above).</p>
+<p>Most phones from the last few years play H.265 MP4s. Some older phones and some websites don't.</p>
 <p class="faq-q">Should I switch my camera to H.264 instead?</p>
 <p>Only if you need recordings that play everywhere with no extra steps. H.265 can roughly double how many days of footage fit on the recorder's disk.</p>
 

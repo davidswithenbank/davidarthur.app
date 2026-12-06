@@ -5,12 +5,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Play .264 CCTV Files on Windows (and Convert to MP4) | David Arthur Software</title>
-<meta content="Your DVR's .264 file won't open in Windows Media Player? Here is why, and three ways to play it or turn it into an MP4 you can share: CCTV Converter, VLC or ffmpeg." name="description"/>
+<meta content="Your DVR's .264 file won't open in Windows Media Player? Here is why, and two ways to play it or turn it into an MP4 you can share: CCTV Converter or VLC." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/how-to-play-264-files/">
 <meta property="og:title" content="How to play .264 CCTV files on Windows"/>
-<meta property="og:description" content="Why .264 files won't open, and three ways to play them or convert them to MP4."/>
+<meta property="og:description" content="Why .264 files won't open, and two ways to play them or convert them to MP4."/>
 <meta property="og:image" content="https://davidarthur.app/cctvconverter/video/cctv-converter-howto.jpg"/>
 <meta property="og:url" content="https://davidarthur.app/cctvconverter/how-to-play-264-files/"/>
 <script type="application/ld+json">
@@ -87,7 +87,7 @@
 <h2>Why won't my .264 file open?</h2>
 <p>Most CCTV recorders save video as a bare stream: just the compressed pictures, one after another. There is no container (like MP4) to say how long the video is, where each second starts or how fast it should play. Everyday players need that information, so they show an error or a black screen. Some recorders also add their own header to the start of the file, which confuses players even more.</p>
 
-<h2>Three ways to play it</h2>
+<h2>Two ways to play it</h2>
 
 <div class="way">
 <h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
@@ -112,13 +112,6 @@
 <li>Save, then open the file again. Set it back to <strong>Automatic</strong> afterwards, or other videos may stop playing.</li>
 </ol>
 <p>Good for a quick look. Seeking can be unreliable, the speed may be wrong, and you still don't have a file you can send to someone.</p>
-</div>
-
-<div class="way">
-<h3>3. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
-<p>If you are comfortable with a command prompt, ffmpeg can re-wrap the stream as MP4 without re-encoding:</p>
-<pre><code>ffmpeg -framerate 25 -i recording.264 -c copy recording.mp4</code></pre>
-<p>Change <code>25</code> to your camera's frame rate (check the DVR's settings). It may fail on files that start with a manufacturer's own header; CCTV Converter recognises and handles those for you.</p>
 </div>
 
 <h2>Common problems</h2>
