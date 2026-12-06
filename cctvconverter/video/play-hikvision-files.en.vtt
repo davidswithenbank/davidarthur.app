@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:08.300
+Copied footage off a Hikvision recorder, and the .mp4 files won't play? Here's why, and how to watch them.
+
+2
+00:00:09.300 --> 00:00:17.620
+They have an .mp4 name, but inside they're a Hikvision stream, not a normal MP4. So most players give up.
+
+3
+00:00:18.520 --> 00:00:28.010
+Open CCTV Converter and choose the folder. It looks inside each file, finds the Hikvision recordings and lists them by date.
+
+4
+00:00:28.910 --> 00:00:34.030
+Click a recording and press Convert and view. It plays right there in the app.
+
+5
+00:00:34.930 --> 00:00:43.590
+To share it, tick it and press Convert. You get a real MP4 that plays anywhere, and where it can, the picture isn't re-encoded.
+
+6
+00:00:44.490 --> 00:00:48.930
+If the backup is encrypted, only Hikvision's own player can open it.
+
+7
+00:00:50.030 --> 00:00:54.130
+CCTV Converter. Get it on the Microsoft Store.
+
