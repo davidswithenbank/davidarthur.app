@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:07.990
+Is your CCTV footage playing too fast, or in slow motion? It's a common problem with raw camera files.
+
+2
+00:00:08.990 --> 00:00:21.330
+Raw .264 and .265 files often don't store how fast they were recorded. CCTV Converter works it out from the file, or from the times in its name.
+
+3
+00:00:22.230 --> 00:00:28.350
+If it still looks wrong, open the file's menu, the three dots, and choose Recorded at.
+
+4
+00:00:29.530 --> 00:00:33.810
+Pick the camera's frame rate. The recording now plays at real speed.
+
+5
+00:00:35.030 --> 00:00:40.030
+If you've already converted it, the app offers to convert it again at the right speed.
+
+6
+00:00:50.130 --> 00:00:54.150
+CCTV Converter. Get it on the Microsoft Store.
+

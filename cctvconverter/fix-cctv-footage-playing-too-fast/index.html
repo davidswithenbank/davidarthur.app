@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CCTV Footage Playing Too Fast or Slow? Fix the Speed of .264 / .265 Files | David Arthur Software</title>
+<meta content="Why raw .264 and .265 CCTV recordings play too fast or in slow motion, how to find the camera’s real frame rate, and two ways to make them play at real speed." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/fix-cctv-footage-playing-too-fast/">
+<meta property="og:title" content="CCTV footage playing too fast or in slow motion?"/>
+<meta property="og:description" content="How to make raw .264 and .265 recordings play at real speed."/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/video/fix-cctv-speed.jpg"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/fix-cctv-footage-playing-too-fast/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "name": "How to fix CCTV footage playing too fast or too slow",
+      "description": "A one-minute guide to making raw .264 and .265 CCTV recordings play at real speed with CCTV Converter.",
+      "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/fix-cctv-speed.jpg",
+      "contentUrl": "https://davidarthur.app/cctvconverter/video/fix-cctv-speed.mp4",
+      "uploadDate": "2026-12-06",
+      "duration": "PT56S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my CCTV footage playing too fast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Raw .264 and .265 files often don't store the speed they were recorded at, so players assume about 25 frames per second. Cameras often record at 10 to 20 frames per second, so the footage plays too fast. Set the camera's real frame rate when you play or convert the file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find my camera's frame rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for frame rate or FPS in the DVR's recording settings for that camera, or divide the number of frames by the seconds between the start and end times in the file name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I fix the speed with ffmpeg?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Put the frame rate before the input and copy the stream into an MP4: ffmpeg -r 15 -i recording.264 -c copy recording.mp4"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="/duovox/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">CCTV footage playing too fast or in slow motion?</h1>
+<p class="subtitle" style="margin-top:0.5rem;">How to make raw .264 and .265 recordings play at real speed</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>Short answer:</strong> raw <code>.264</code> and <code>.265</code> files from DVRs and cameras often don't store how fast they were recorded. A player then guesses, usually 25 frames per second, so footage recorded at 15 fps plays almost twice as fast, and footage recorded at 30 fps plays slowed down. Tell the player or converter the camera's real frame rate and the recording plays at real speed. Nothing in the recording itself is lost.</p>
+
+<div style="margin:1rem 0 0.4rem;"><video controls preload="none" playsinline poster="/cctvconverter/video/fix-cctv-speed.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); background:#000;"><source src="/cctvconverter/video/fix-cctv-speed.mp4?v=1" type="video/mp4"/><track kind="captions" src="/cctvconverter/video/fix-cctv-speed.en.vtt" srclang="en" label="English" default=""/></video></div>
+<p style="color:var(--text-secondary); font-size:0.9rem; margin-top:0;">One-minute video: fixing the speed in CCTV Converter.</p>
+
+<h2>Why does it happen?</h2>
+<p>A normal video file such as an MP4 has a container that records the timing of every frame. A raw <code>.264</code> or <code>.265</code> file is just the video stream, with no container, so the timing is often missing. Many security cameras also record at 10, 12, 15 or 20 frames per second to save space, which is far from the 25 or 30 that players assume.</p>
+
+<h2>How do I find the right frame rate?</h2>
+<ul>
+<li><strong>The camera or DVR settings:</strong> look for "frame rate", "FPS" or "max frame rate" in the recording settings for that camera.</li>
+<li><strong>The file name:</strong> many DVRs put the start and end time in the name. Divide the number of frames by the seconds between those times.</li>
+<li><strong>Trial and error:</strong> watch something with a known speed, such as a person walking or a clock on the picture, and try 15, 20, 25 and 30.</li>
+</ul>
+
+<h2>Two ways to fix it</h2>
+
+<div class="way">
+<h3>1. CCTV Converter <span class="way-tag">Easiest</span></h3>
+<p>Our Windows app works out the speed for you where it can: from the stream itself, or from the times in the file name. When a file doesn't say, it tells you which speed it has assumed.</p>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below) and open the folder with your recordings.</li>
+<li>If a file plays at the wrong speed, open its menu (the three dots, <strong>⋯</strong>) and choose <strong>Recorded at</strong>.</li>
+<li>Pick the camera's frame rate. The recording now plays at real speed, and converting it to MP4 keeps that speed.</li>
+<li>If you had already converted it, the app offers to convert it again at the right speed.</li>
+</ol>
+<p>Free to download, with a 30-day free trial. See <a href="/cctvconverter/faq/">the FAQ</a> for what the trial includes and what needs Pro.</p>
+<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
+</div>
+
+<div class="way">
+<h3>2. ffmpeg <span class="way-tag" style="background:var(--border);">Free, command line</span></h3>
+<p>If you are comfortable with a command prompt, ffmpeg can wrap the stream in an MP4 at the speed you give it, without re-encoding. Put the frame rate <em>before</em> the input file:</p>
+<pre><code>ffmpeg -r 15 -i recording.264 -c copy recording.mp4</code></pre>
+<p>Replace <code>15</code> with your camera's frame rate. For an H.265 file, use the same command with <code>recording.265</code>.</p>
+</div>
+
+<h2>Common problems</h2>
+<p class="faq-q">It's my .dav or .mp4 file that plays at the wrong speed</p>
+<p>Those files normally carry their own timing, so a wrong speed is rarer. See <a href="/cctvconverter/how-to-play-dav-files/">how to play .dav files</a> or <a href="/cctvconverter/how-to-play-hikvision-files/">how to play Hikvision files</a>.</p>
+<p class="faq-q">The video jumps or skips, as well as playing fast</p>
+<p>Some cameras drop frames when the recorder is busy or motion recording starts and stops. Fixing the frame rate gives the right overall speed, but it can't put back frames the camera never recorded.</p>
+<p class="faq-q">The file won't play at all</p>
+<p>See <a href="/cctvconverter/how-to-play-264-files/">how to play .264 files</a> or <a href="/cctvconverter/how-to-play-h265-files/">how to play H.265 files</a>.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="/duovox/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
