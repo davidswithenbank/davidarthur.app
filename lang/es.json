@@ -1757,5 +1757,8 @@
   "home.use.game": "Chat de voz de juegos",
   "home.use.title": "¿Qué quieres traducir?",
   "home.use.video": "Cualquier vídeo",
-  "home.use.webinar": "Webinars y clases"
+  "home.use.webinar": "Webinars y clases",
+  "price.per_month": "al mes",
+  "price.annual_year": "o {p}/año — más de 2 meses gratis",
+  "price.annual_6mo": "o {p}/6 meses"
 }

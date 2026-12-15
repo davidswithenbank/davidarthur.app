@@ -1757,5 +1757,8 @@
   "home.use.game": "ゲームの音声チャット",
   "home.use.title": "何を翻訳したいですか？",
   "home.use.video": "あらゆる動画",
-  "home.use.webinar": "ウェビナーとレッスン"
+  "home.use.webinar": "ウェビナーとレッスン",
+  "price.per_month": "/月",
+  "price.annual_year": "または {p}/年（2 か月分以上無料）",
+  "price.annual_6mo": "または {p}/6 か月"
 }

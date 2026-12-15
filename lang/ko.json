@@ -1757,5 +1757,8 @@
   "home.use.game": "게임 음성 채팅",
   "home.use.title": "무엇을 번역하고 싶으신가요?",
   "home.use.video": "모든 동영상",
-  "home.use.webinar": "웨비나 및 수업"
+  "home.use.webinar": "웨비나 및 수업",
+  "price.per_month": "월",
+  "price.annual_year": "또는 {p}/년 — 2개월 이상 무료",
+  "price.annual_6mo": "또는 {p}/6개월"
 }

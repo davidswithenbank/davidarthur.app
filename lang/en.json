@@ -465,5 +465,9 @@
   "home.use.game": "Game voice chat",
   "home.use.title": "What do you want to translate?",
   "home.use.video": "Any video",
-  "home.use.webinar": "Webinars and lessons"
+  "home.use.webinar": "Webinars and lessons",
+  "price.per_month": "per month",
+  "price.annual_year": "or {p}/yr — over 2 months free",
+  "price.annual_6mo": "or {p}/6mo",
+  "buy.perhour": "per hour"
 }

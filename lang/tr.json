@@ -1757,5 +1757,8 @@
   "home.use.game": "Oyun sesli sohbeti",
   "home.use.title": "Neyi çevirmek istiyorsunuz?",
   "home.use.video": "Herhangi bir video",
-  "home.use.webinar": "Web seminerleri ve dersler"
+  "home.use.webinar": "Web seminerleri ve dersler",
+  "price.per_month": "aylık",
+  "price.annual_year": "veya {p}/yıl — 2 aydan fazla ücretsiz",
+  "price.annual_6mo": "veya {p}/6 ay"
 }

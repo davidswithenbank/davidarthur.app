@@ -1757,5 +1757,8 @@
   "home.use.game": "Голосовой чат в игре",
   "home.use.title": "Что вы хотите переводить?",
   "home.use.video": "Любое видео",
-  "home.use.webinar": "Вебинары и уроки"
+  "home.use.webinar": "Вебинары и уроки",
+  "price.per_month": "в месяц",
+  "price.annual_year": "или {p}/год — более 2 месяцев бесплатно",
+  "price.annual_6mo": "или {p}/6 мес."
 }

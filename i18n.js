@@ -61,6 +61,7 @@
   // textContent (only the data-i18n-html keys further down use innerHTML, with this site's own lang files). The HTML is structured so each
   // region-varying string lives in its own element with data-* attributes; static
   // text like "per month" stays in the markup as-is.
+  var curT = null; // the lang file now shown (null = English)
   function applyCurr(code) {
     // Headline price amounts.
     var amounts = document.querySelectorAll('.price-amount, .price-highlight-amount, .facts-price [data-product]');
@@ -74,7 +75,12 @@
     for (var j = 0; j < annuals.length; j++) {
       var ael = annuals[j];
       var aval = ael.getAttribute('data-annual-' + code);
-      if (aval) ael.textContent = aval;
+      if (!aval) continue;
+      // 15 Dec 2026: in another language, fill that language's template (price.annual_year / price.annual_6mo, from
+      // duovox.net's lang files) with this attribute's price; English keeps the attribute text as it is.
+      var akey = /\/6mo/.test(aval) ? 'price.annual_6mo' : 'price.annual_year';
+      var anum = aval.match(/[$\u00a3\u20ac][\d.,]+/);
+      ael.textContent = (curT && curT[akey] && anum) ? curT[akey].replace('{p}', anum[0]) : aval;
     }
     // PAYG per-tier rate lines.
     var payg = document.querySelectorAll('.payg-rate');
@@ -151,12 +157,12 @@
     document.documentElement.lang = code;
     document.documentElement.dir = RTL[code] ? 'rtl' : 'ltr';
 
-    if (code === 'en') { restore(); applyCurr(getCurrCode(code)); applied(code); return; }
-    if (cache[code]) { apply(cache[code]); applyCurr(getCurrCode(code)); applied(code); return; }
+    if (code === 'en') { curT = null; restore(); applyCurr(getCurrCode(code)); applied(code); return; }
+    if (cache[code]) { curT = cache[code]; apply(cache[code]); applyCurr(getCurrCode(code)); applied(code); return; }
 
     fetch('/lang/' + code + '.json')
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) { cache[code] = j; apply(j); applyCurr(getCurrCode(code)); applied(code); })
+      .then(function (j) { cache[code] = j; curT = j; apply(j); applyCurr(getCurrCode(code)); applied(code); })
       .catch(function (e) { console.warn('i18n: ' + code, e); });
   }
 

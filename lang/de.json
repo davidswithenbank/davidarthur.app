@@ -1757,5 +1757,8 @@
   "home.use.game": "Sprachchat im Spiel",
   "home.use.title": "Was möchten Sie übersetzen?",
   "home.use.video": "Beliebige Videos",
-  "home.use.webinar": "Webinare und Unterricht"
+  "home.use.webinar": "Webinare und Unterricht",
+  "price.per_month": "pro Monat",
+  "price.annual_year": "oder {p}/Jahr – über 2 Monate gratis",
+  "price.annual_6mo": "oder {p}/6 Monate"
 }

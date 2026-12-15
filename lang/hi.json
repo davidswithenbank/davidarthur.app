@@ -1757,5 +1757,8 @@
   "home.use.game": "गेम वॉइस चैट",
   "home.use.title": "आप क्या अनुवाद करना चाहते हैं?",
   "home.use.video": "कोई भी वीडियो",
-  "home.use.webinar": "वेबिनार और पाठ"
+  "home.use.webinar": "वेबिनार और पाठ",
+  "price.per_month": "प्रति माह",
+  "price.annual_year": "या {p}/वर्ष — 2 महीने से ज़्यादा मुफ़्त",
+  "price.annual_6mo": "या {p}/6 महीने"
 }

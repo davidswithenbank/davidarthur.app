@@ -1757,5 +1757,8 @@
   "home.use.game": "遊戲語音聊天",
   "home.use.title": "你想翻譯什麼？",
   "home.use.video": "任何影片",
-  "home.use.webinar": "網路研討會和課程"
+  "home.use.webinar": "網路研討會和課程",
+  "price.per_month": "每月",
+  "price.annual_year": "或 {p}/年——相當於免費 2 個多月",
+  "price.annual_6mo": "或 {p}/6 個月"
 }
