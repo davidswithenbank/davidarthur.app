@@ -552,7 +552,7 @@
   "qt.68": "Bisakah saya memberi anak saya waktu tambahan?",
   "qt.69": "Ya. Tombol \"Berikan Waktu Tambahan\" di layar blokir memungkinkan Anda memperpanjang sesi sebesar 15, 30, atau 60 menit dengan PIN Anda. Anda juga dapat membatalkan kunci sepenuhnya kapan saja.",
   "qt.70": "Apakah memerlukan koneksi internet?",
-  "qt.71": "Tidak. QuietTime berfungsi sepenuhnya offline. Tidak ada server, tidak ada akun, dan tidak ada sinkronisasi cloud. Semuanya berjalan secara lokal di perangkat.",
+  "qt.71": "Tidak. QuietTime berfungsi offline. Tidak ada akun dan tidak ada sinkronisasi cloud, dan semuanya berjalan secara lokal di perangkat. Versi Windows hanya terhubung ke internet untuk memeriksa pembaruan: 45 detik setelah dimulai, lalu setiap 12 jam, atau saat Anda memeriksanya secara manual di Pengaturan.",
   "qt.72": "Bagaimana jika saya lupa PIN saya?",
   "qt.73": "Anda dapat menggunakan kata sandi pemulihan untuk mengatur ulang PIN Anda. Jika Anda kehilangan PIN dan kata sandi pemulihan, Anda perlu menghapus data aplikasi atau menginstal ulang — ini akan menghapus semua pengaturan dan jadwal. Kami menyarankan untuk menuliskan kata sandi pemulihan Anda di tempat yang aman.",
   "qt.74": "Apakah QuietTime benar-benar gratis?",

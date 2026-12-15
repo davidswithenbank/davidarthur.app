@@ -552,7 +552,7 @@
   "qt.68": "Czy mogę dać dziecku dodatkowy czas?",
   "qt.69": "Tak. Przycisk „Przyznaj dodatkowy czas” na ekranie blokady pozwala wydłużyć sesję o 15, 30 lub 60 minut za pomocą kodu PIN. Możesz też w dowolnej chwili całkowicie obejść blokadę.",
   "qt.70": "Czy wymaga połączenia z internetem?",
-  "qt.71": "Nie. QuietTime działa w całości offline. Nie ma serwerów, kont ani synchronizacji w chmurze. Wszystko działa lokalnie na urządzeniu.",
+  "qt.71": "Nie. QuietTime działa offline. Nie ma kont ani synchronizacji w chmurze, a wszystko działa lokalnie na urządzeniu. Wersja dla Windows łączy się z internetem tylko po to, by sprawdzić aktualizacje: 45 sekund po uruchomieniu, potem co 12 godzin lub gdy sprawdzisz je ręcznie w Ustawieniach.",
   "qt.72": "Co, jeśli zapomnę kodu PIN?",
   "qt.73": "Możesz użyć hasła odzyskiwania, aby zresetować kod PIN. Jeśli zgubisz zarówno kod PIN, jak i hasło odzyskiwania, musisz wyczyścić dane aplikacji lub zainstalować ją ponownie — spowoduje to usunięcie wszystkich ustawień i harmonogramów. Zalecamy zapisanie hasła odzyskiwania w bezpiecznym miejscu.",
   "qt.74": "Czy QuietTime jest naprawdę darmowy?",

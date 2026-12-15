@@ -552,7 +552,7 @@
   "qt.68": "Kan ik mijn kind extra tijd geven?",
   "qt.69": "Ja. Met de knop \"Extra tijd toekennen\" op het blokscherm kun je de sessie met 15, 30 of 60 minuten verlengen met je pincode. Je kunt de vergrendeling ook op elk moment volledig overrulen.",
   "qt.70": "Is er een internetverbinding nodig?",
-  "qt.71": "Nee. QuietTime werkt volledig offline. Er zijn geen servers, geen accounts en geen cloudsynchronisatie. Alles draait lokaal op het apparaat.",
+  "qt.71": "Nee. QuietTime werkt offline. Er zijn geen accounts en geen cloudsynchronisatie, en alles draait lokaal op het apparaat. De Windows-versie gaat alleen online om op updates te controleren: 45 seconden na het starten, daarna elke 12 uur, of wanneer je dat zelf doet via Instellingen.",
   "qt.72": "Wat als ik mijn pincode vergeet?",
   "qt.73": "Je kunt je herstelwachtwoord gebruiken om je pincode opnieuw in te stellen. Als je zowel je pincode als je herstelwachtwoord kwijt bent, moet je de gegevens van de app wissen of de app opnieuw installeren — dit verwijdert alle instellingen en schema's. We raden aan je herstelwachtwoord ergens veilig op te schrijven.",
   "qt.74": "Is QuietTime echt gratis?",

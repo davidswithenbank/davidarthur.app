@@ -552,7 +552,7 @@
   "qt.68": "Posso dar tempo extra ao meu filho?",
   "qt.69": "Sim. O botão \"Conceder Tempo Extra\" na tela de bloqueio permite estender a sessão em 15, 30 ou 60 minutos com o seu PIN. Você também pode substituir totalmente o bloqueio a qualquer momento.",
   "qt.70": "Precisa de conexão com a internet?",
-  "qt.71": "Não. O QuietTime funciona inteiramente offline. Não há servidores, contas nem sincronização na nuvem. Tudo é executado localmente no dispositivo.",
+  "qt.71": "Não. O QuietTime funciona offline. Não há contas nem sincronização na nuvem, e tudo é executado localmente no dispositivo. A versão para Windows só se conecta à internet para buscar atualizações: 45 segundos após iniciar, depois a cada 12 horas, ou quando você verifica manualmente nas Configurações.",
   "qt.72": "E se eu esquecer o meu PIN?",
   "qt.73": "Você pode usar a sua senha de recuperação para redefinir o seu PIN. Se você perdeu tanto o PIN quanto a senha de recuperação, precisará limpar os dados do aplicativo ou reinstalar — isso removerá todas as configurações e cronogramas. Recomendamos anotar a sua senha de recuperação em um lugar seguro.",
   "qt.74": "O QuietTime é realmente gratuito?",

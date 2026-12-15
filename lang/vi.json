@@ -552,7 +552,7 @@
   "qt.68": "Tôi có thể cho con thêm thời gian không?",
   "qt.69": "Có. Nút \"Cấp thêm thời gian\" trên màn hình khóa cho phép bạn kéo dài phiên thêm 15, 30 hoặc 60 phút bằng mã PIN của mình. Bạn cũng có thể ghi đè hoàn toàn khóa bất cứ lúc nào.",
   "qt.70": "Nó có cần kết nối internet không?",
-  "qt.71": "Không. QuietTime hoạt động hoàn toàn ngoại tuyến. Không máy chủ, không tài khoản và không đồng bộ đám mây. Mọi thứ chạy cục bộ trên thiết bị.",
+  "qt.71": "Không. QuietTime hoạt động ngoại tuyến. Không có tài khoản, không đồng bộ đám mây, và mọi thứ chạy cục bộ trên thiết bị. Phiên bản Windows chỉ kết nối mạng để kiểm tra cập nhật: 45 giây sau khi khởi động, sau đó cứ 12 giờ một lần, hoặc khi bạn tự kiểm tra trong Cài đặt.",
   "qt.72": "Nếu tôi quên mã PIN thì sao?",
   "qt.73": "Bạn có thể dùng mật khẩu khôi phục để đặt lại mã PIN. Nếu bạn mất cả mã PIN và mật khẩu khôi phục, bạn sẽ cần xóa dữ liệu ứng dụng hoặc cài đặt lại — việc này sẽ xóa toàn bộ cài đặt và lịch. Chúng tôi khuyên bạn ghi mật khẩu khôi phục ra một nơi an toàn.",
   "qt.74": "QuietTime có thực sự miễn phí không?",

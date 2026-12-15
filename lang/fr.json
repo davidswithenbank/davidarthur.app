@@ -552,7 +552,7 @@
   "qt.68": "Puis-je accorder du temps supplémentaire à mon enfant ?",
   "qt.69": "Oui. Le bouton « Accorder du temps supplémentaire » sur l'écran de blocage vous permet de prolonger la session de 15, 30 ou 60 minutes avec votre code PIN. Vous pouvez également contourner entièrement le verrouillage à tout moment.",
   "qt.70": "A-t-il besoin d'une connexion Internet ?",
-  "qt.71": "Non. QuietTime fonctionne entièrement hors ligne. Il n'y a aucun serveur, aucun compte et aucune synchronisation cloud. Tout fonctionne localement sur l'appareil.",
+  "qt.71": "Non. QuietTime fonctionne hors ligne. Il n'y a aucun compte ni synchronisation cloud, et tout fonctionne localement sur l'appareil. La version Windows ne se connecte à Internet que pour rechercher des mises à jour : 45 secondes après son démarrage, puis toutes les 12 heures, ou quand vous lancez la recherche manuellement dans les Paramètres.",
   "qt.72": "Que faire si j'oublie mon code PIN ?",
   "qt.73": "Vous pouvez utiliser votre mot de passe de récupération pour réinitialiser votre code PIN. Si vous avez perdu à la fois votre code PIN et votre mot de passe de récupération, vous devrez effacer les données de l'application ou la réinstaller — cela supprimera tous les paramètres et horaires. Nous vous recommandons de noter votre mot de passe de récupération dans un endroit sûr.",
   "qt.74": "QuietTime est-il vraiment gratuit ?",

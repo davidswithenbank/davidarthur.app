@@ -552,7 +552,7 @@
   "qt.68": "Çocuğuma ekstra süre verebilir miyim?",
   "qt.69": "Evet. Engelleme ekranındaki \"Ekstra Süre Ver\" düğmesi, PIN'inizle oturumu 15, 30 veya 60 dakika uzatmanıza olanak tanır. Ayrıca istediğiniz zaman kilidi tamamen geçersiz kılabilirsiniz.",
   "qt.70": "İnternet bağlantısı gerektirir mi?",
-  "qt.71": "Hayır. QuietTime tamamen çevrimdışı çalışır. Sunucu yok, hesap yok ve bulut senkronizasyonu yok. Her şey cihazda yerel olarak çalışır.",
+  "qt.71": "Hayır. QuietTime çevrimdışı çalışır. Hesap ve bulut senkronizasyonu yoktur; her şey cihazda yerel olarak çalışır. Windows sürümü yalnızca güncellemeleri denetlemek için internete bağlanır: başladıktan 45 saniye sonra, ardından her 12 saatte bir veya Ayarlar'dan elle denetlediğinizde.",
   "qt.72": "PIN'imi unutursam ne olur?",
   "qt.73": "PIN'inizi sıfırlamak için kurtarma parolanızı kullanabilirsiniz. Hem PIN'inizi hem de kurtarma parolanızı kaybettiyseniz, uygulamanın verilerini temizlemeniz veya yeniden yüklemeniz gerekir — bu tüm ayarları ve programları siler. Kurtarma parolanızı güvenli bir yere yazmanızı öneririz.",
   "qt.74": "QuietTime gerçekten ücretsiz mi?",

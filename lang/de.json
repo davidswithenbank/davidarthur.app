@@ -552,7 +552,7 @@
   "qt.68": "Kann ich meinem Kind zusätzliche Zeit geben?",
   "qt.69": "Ja. Mit der Schaltfläche „Zusätzliche Zeit gewähren“ auf dem Sperrbildschirm können Sie die Sitzung mit Ihrer PIN um 15, 30 oder 60 Minuten verlängern. Sie können die Sperre auch jederzeit vollständig umgehen.",
   "qt.70": "Wird eine Internetverbindung benötigt?",
-  "qt.71": "Nein. QuietTime funktioniert vollständig offline. Es gibt keine Server, keine Konten und keine Cloud-Synchronisierung. Alles läuft lokal auf dem Gerät.",
+  "qt.71": "Nein. QuietTime funktioniert offline. Es gibt keine Konten und keine Cloud-Synchronisierung, und alles läuft lokal auf dem Gerät. Die Windows-Version geht nur online, um nach Updates zu suchen: 45 Sekunden nach dem Start, danach alle 12 Stunden oder wenn Sie in den Einstellungen manuell danach suchen.",
   "qt.72": "Was, wenn ich meine PIN vergesse?",
   "qt.73": "Sie können Ihr Wiederherstellungspasswort verwenden, um Ihre PIN zurückzusetzen. Wenn Sie sowohl Ihre PIN als auch Ihr Wiederherstellungspasswort verloren haben, müssen Sie die Daten der App löschen oder sie neu installieren — dadurch werden alle Einstellungen und Zeitpläne entfernt. Wir empfehlen, Ihr Wiederherstellungspasswort an einem sicheren Ort zu notieren.",
   "qt.74": "Ist QuietTime wirklich kostenlos?",
