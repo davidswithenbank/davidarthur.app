@@ -41,11 +41,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://davidarthur.app/duovox/refunds/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://davidarthur.app/terms/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
@@ -57,16 +52,6 @@
   </url>
   <url>
     <loc>https://davidarthur.app/press/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://davidarthur.app/duovox/privacy/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://davidarthur.app/duovox/terms/</loc>
     <lastmod>2026-09-08</lastmod>
     <priority>0.5</priority>
   </url>
@@ -88,11 +73,6 @@
   <url>
     <loc>https://davidarthur.app/cctvconverter/terms/</loc>
     <lastmod>2026-09-08</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://davidarthur.app/security.html</loc>
-    <lastmod>2026-03-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
