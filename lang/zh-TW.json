@@ -903,7 +903,7 @@
   "home.cmpx.turn": "輪流模式",
   "home.pricing.free.micro": "無需帳戶。",
   "dvx.105": "我要如何開始使用？",
-  "dvx.106": "觀看我們的簡短<a href=\"https://youtu.be/0zPZ4HyJcn4\">入門影片</a>。影片會示範如何選擇兩種語言、選擇 DuoVox 要聆聽的內容、開始字幕、變更版面配置，以及在選單中找到其他所有功能。其他每項功能在我們的<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">影片教學</a>中都有各自的簡短影片。App 的選單中也有完整的使用指南和說明。",
+  "dvx.106": "觀看我們的簡短<a href=\"https://youtu.be/n8AfcJ3gj48\">入門影片</a>。影片會示範如何選擇 DuoVox 要聆聽的內容、選擇兩種語言、開始字幕顯示、放大文字或複製對話，以及切換到完整檢視來使用所有設定。其他每項功能都有各自的簡短影片，收錄於我們的<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">影片教學</a>中。App 內的選單也提供完整的使用指南和說明。",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">DuoVox 如何協助口譯員 &rarr;</a>",
   "dvx.pcaudio.title": "可搭配您的 PC 播放的任何內容使用",
   "dvx.pcaudio.desc": "Teams、Zoom、Google Meet 和 WhatsApp 通話，YouTube 和電影，都不會有任何機器人或程式加入會議。或者切換到麥克風，收錄房間裡的人聲。<a href=\"https://duovox.net/calls.html\">視訊通話 &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd，公司編號 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, 英國",
   "terms.v38.s15.p4": "電子郵件：info@duovox.net",
-  "terms.v38.s15.p5": "若對線上結帳的訂單或付款有疑問，您亦可透過 paddle.net 聯絡 Paddle。"
+  "terms.v38.s15.p5": "若對線上結帳的訂單或付款有疑問，您亦可透過 paddle.net 聯絡 Paddle。",
+  "footer.follow": "追蹤 DuoVox"
 }

@@ -903,7 +903,7 @@
   "home.cmpx.turn": "ターン制",
   "home.pricing.free.micro": "アカウントは不要です。",
   "dvx.105": "どうやって始めればよいですか？",
-  "dvx.106": "短い<a href=\"https://youtu.be/0zPZ4HyJcn4\">使い方の動画</a>をご覧ください。2つの言語の選び方、DuoVoxで何を聞き取るかの選び方、字幕表示の開始、レイアウトの変更、そしてそのほかの機能がメニューのどこにあるかを紹介しています。ほかの各機能についても、それぞれ短い動画を<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">動画チュートリアル</a>でご覧いただけます。アプリのメニューには、完全なユーザーガイドとヘルプもあります。",
+  "dvx.106": "短い<a href=\"https://youtu.be/n8AfcJ3gj48\">使い方動画</a>をご覧ください。DuoVoxで何を聞き取るかを選び、2つの言語を選択し、字幕表示を開始し、文字を大きくしたり会話をコピーしたり、さらにすべての設定があるフル表示に切り替える方法を紹介しています。ほかの機能についても、それぞれ短い動画を<a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">動画チュートリアル</a>でご覧いただけます。アプリ内のメニューには、完全なユーザーガイドとヘルプもあります。",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">DuoVoxが通訳者をどう支援するか &rarr;</a>",
   "dvx.pcaudio.title": "PCで再生されるあらゆる音声に対応",
   "dvx.pcaudio.desc": "Teams、Zoom、Google Meet、WhatsApp の通話、YouTube や映画にも対応し、会議に何も参加させる必要はありません。あるいはマイクに切り替えて、その場にいる人々の声を扱えます。<a href=\"https://duovox.net/calls.html\">ビデオ通話 &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd、会社番号 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, United Kingdom",
   "terms.v38.s15.p4": "メール：info@duovox.net",
-  "terms.v38.s15.p5": "オンライン決済でのご注文またはお支払いに関するご質問は、paddle.net で Paddle にお問い合わせいただくこともできます。"
+  "terms.v38.s15.p5": "オンライン決済でのご注文またはお支払いに関するご質問は、paddle.net で Paddle にお問い合わせいただくこともできます。",
+  "footer.follow": "DuoVoxをフォロー"
 }

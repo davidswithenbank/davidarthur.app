@@ -903,7 +903,7 @@
   "home.cmpx.turn": "بالتناوب",
   "home.pricing.free.micro": "لا حاجة إلى حساب.",
   "dvx.105": "كيف أبدأ؟",
-  "dvx.106": "شاهد <a href=\"https://youtu.be/0zPZ4HyJcn4\">فيديو البدء</a> القصير. يوضّح لك كيفية اختيار لغتيك، واختيار ما يستمع إليه DuoVox، وبدء عرض التسميات التوضيحية، وتغيير التخطيط، والعثور على كل شيء آخر في القائمة. لكل ميزة أخرى فيديو قصير خاص بها في <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">الدروس المرئية</a> الخاصة بنا. تحتوي القائمة في التطبيق أيضًا على «دليل المستخدم» الكامل و«المساعدة».",
+  "dvx.106": "شاهد <a href=\"https://youtu.be/n8AfcJ3gj48\">فيديو البدء القصير</a> الخاص بنا. يوضح كيفية اختيار ما يستمع إليه DuoVox، واختيار لغتيك، وبدء عرض التسميات التوضيحية، وتكبير النص أو نسخ المحادثة، والانتقال إلى العرض الكامل للوصول إلى جميع الإعدادات. ولكل ميزة أخرى فيديو قصير خاص بها في <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">الدروس المرئية</a>. وتتضمن القائمة في التطبيق أيضًا دليل مستخدم كاملًا وقسم المساعدة.",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">كيف يساعد DuoVox المترجمين الشفهيين &rarr;</a>",
   "dvx.pcaudio.title": "يعمل مع أي شيء يشغّله جهاز الكمبيوتر لديك",
   "dvx.pcaudio.desc": "مكالمات Teams وZoom وGoogle Meet وWhatsApp، وYouTube والأفلام، من دون انضمام أي شيء إلى الاجتماع. أو بدّل إلى الميكروفون للأشخاص الموجودين في الغرفة. <a href=\"https://duovox.net/calls.html\">مكالمات الفيديو &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd، رقم الشركة 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, المملكة المتحدة",
   "terms.v38.s15.p4": "البريد الإلكتروني: info@duovox.net",
-  "terms.v38.s15.p5": "للأسئلة المتعلقة بطلب أو دفعة عبر صفحة الدفع الإلكتروني، يمكنك أيضاً التواصل مع Paddle على paddle.net."
+  "terms.v38.s15.p5": "للأسئلة المتعلقة بطلب أو دفعة عبر صفحة الدفع الإلكتروني، يمكنك أيضاً التواصل مع Paddle على paddle.net.",
+  "footer.follow": "تابع DuoVox"
 }

@@ -903,7 +903,7 @@
   "home.cmpx.turn": "Naprzemienne",
   "home.pricing.free.micro": "Nie wymaga konta.",
   "dvx.105": "Jak zacząć?",
-  "dvx.106": "Obejrzyj nasz krótki <a href=\"https://youtu.be/0zPZ4HyJcn4\">film na początek</a>. Pokazuje, jak wybrać dwa języki, określić, czego DuoVox ma nasłuchiwać, uruchomić napisy, zmienić układ i znaleźć wszystko inne w menu. Każda inna funkcja ma własny krótki film w naszych <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">samouczkach wideo</a>. W menu aplikacji znajdziesz też pełny Przewodnik użytkownika i Pomoc.",
+  "dvx.106": "Obejrzyj nasz krótki <a href=\"https://youtu.be/n8AfcJ3gj48\">film na początek</a>. Pokazuje, jak wybrać, czego DuoVox ma słuchać, ustawić dwa języki, rozpocząć wyświetlanie napisów, powiększyć tekst lub skopiować rozmowę oraz przełączyć się do pełnego widoku, aby uzyskać dostęp do wszystkich ustawień. Każda inna funkcja ma swój krótki film w naszych <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">samouczkach wideo</a>. Menu w aplikacji zawiera też pełny podręcznik użytkownika i pomoc.",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">Jak DuoVox pomaga tłumaczom ustnym &rarr;</a>",
   "dvx.pcaudio.title": "Działa ze wszystkim, co odtwarza Twój komputer",
   "dvx.pcaudio.desc": "Połączenia w Teams, Zoom, Google Meet i WhatsApp, YouTube i filmy, bez dołączania czegokolwiek do spotkania. Albo przełącz się na mikrofon dla osób w pomieszczeniu. <a href=\"https://duovox.net/calls.html\">Połączenia wideo &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd, numer spółki 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Zjednoczone Królestwo",
   "terms.v38.s15.p4": "E-mail: info@duovox.net",
-  "terms.v38.s15.p5": "W sprawach dotyczących zamówienia lub płatności dokonanych na stronie płatności online możesz również skontaktować się z Paddle na stronie paddle.net."
+  "terms.v38.s15.p5": "W sprawach dotyczących zamówienia lub płatności dokonanych na stronie płatności online możesz również skontaktować się z Paddle na stronie paddle.net.",
+  "footer.follow": "Obserwuj DuoVox"
 }

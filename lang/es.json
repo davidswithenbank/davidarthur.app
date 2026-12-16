@@ -903,7 +903,7 @@
   "home.cmpx.turn": "Por turnos",
   "home.pricing.free.micro": "No se necesita cuenta.",
   "dvx.105": "¿Cómo empiezo?",
-  "dvx.106": "Mira nuestro breve <a href=\"https://youtu.be/0zPZ4HyJcn4\">vídeo para empezar</a>. Muestra cómo elegir tus dos idiomas, elegir lo que escucha DuoVox, iniciar el subtitulado, cambiar el diseño y encontrar todo lo demás en el menú. Todas las demás funciones tienen su propio vídeo breve en nuestros <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">tutoriales en vídeo</a>. El menú de la aplicación también incluye una guía del usuario completa y ayuda.",
+  "dvx.106": "Mira nuestro breve <a href=\"https://youtu.be/n8AfcJ3gj48\">vídeo de introducción</a>. Muestra cómo elegir lo que escucha DuoVox, seleccionar tus dos idiomas, iniciar el subtitulado, hacer el texto más grande o copiar la conversación, y cambiar a la vista completa para acceder a todos los ajustes. Todas las demás funciones tienen su propio vídeo breve en nuestros <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">tutoriales en vídeo</a>. El menú de la aplicación también incluye una Guía del usuario completa y Ayuda.",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">Cómo ayuda DuoVox a los intérpretes &rarr;</a>",
   "dvx.pcaudio.title": "Funciona con cualquier cosa que reproduzca tu PC",
   "dvx.pcaudio.desc": "Llamadas de Teams, Zoom, Google Meet y WhatsApp, YouTube y películas, sin que nada se una a la reunión. O cambia al micrófono para las personas en la sala. <a href=\"https://duovox.net/calls.html\">Videollamadas &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd, número de sociedad 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Reino Unido",
   "terms.v38.s15.p4": "Correo electrónico: info@duovox.net",
-  "terms.v38.s15.p5": "Para consultas sobre un pedido o un pago realizado a través de la página de pago en línea, también puede ponerse en contacto con Paddle en paddle.net."
+  "terms.v38.s15.p5": "Para consultas sobre un pedido o un pago realizado a través de la página de pago en línea, también puede ponerse en contacto con Paddle en paddle.net.",
+  "footer.follow": "Sigue a DuoVox"
 }

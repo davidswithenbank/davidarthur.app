@@ -903,7 +903,7 @@
   "home.cmpx.turn": "Theo lượt",
   "home.pricing.free.micro": "Không cần tài khoản.",
   "dvx.105": "Làm thế nào để bắt đầu?",
-  "dvx.106": "Hãy xem <a href=\"https://youtu.be/0zPZ4HyJcn4\">video hướng dẫn bắt đầu ngắn của chúng tôi</a>. Video này cho thấy cách chọn hai ngôn ngữ của bạn, chọn nội dung DuoVox sẽ nghe, bắt đầu tạo phụ đề, thay đổi bố cục và tìm mọi thứ khác trong menu. Mỗi tính năng khác đều có video ngắn riêng trong <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">các video hướng dẫn</a> của chúng tôi. Menu trong ứng dụng cũng có User guide đầy đủ và Help.",
+  "dvx.106": "Xem <a href=\"https://youtu.be/n8AfcJ3gj48\">video bắt đầu nhanh</a> ngắn của chúng tôi. Video này hướng dẫn cách chọn nội dung DuoVox sẽ nghe, chọn hai ngôn ngữ của bạn, bắt đầu tạo phụ đề, làm văn bản lớn hơn hoặc sao chép cuộc trò chuyện, và chuyển sang chế độ xem đầy đủ để sử dụng mọi cài đặt. Mỗi tính năng khác đều có video ngắn riêng trong <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">các video hướng dẫn</a> của chúng tôi. Menu trong ứng dụng cũng có Hướng dẫn sử dụng đầy đủ và Trợ giúp.",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">DuoVox hỗ trợ phiên dịch viên như thế nào &rarr;</a>",
   "dvx.pcaudio.title": "Hoạt động với mọi thứ mà PC của bạn phát",
   "dvx.pcaudio.desc": "Cuộc gọi Teams, Zoom, Google Meet và WhatsApp, YouTube và phim, mà không cần bất cứ thứ gì tham gia cuộc họp. Hoặc chuyển sang micrô cho những người trong phòng. <a href=\"https://duovox.net/calls.html\">Cuộc gọi video &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd, số đăng ký công ty 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Vương quốc Anh",
   "terms.v38.s15.p4": "Email: info@duovox.net",
-  "terms.v38.s15.p5": "Nếu có câu hỏi về một đơn hàng hoặc khoản thanh toán qua trang thanh toán trực tuyến, bạn cũng có thể liên hệ với Paddle tại paddle.net."
+  "terms.v38.s15.p5": "Nếu có câu hỏi về một đơn hàng hoặc khoản thanh toán qua trang thanh toán trực tuyến, bạn cũng có thể liên hệ với Paddle tại paddle.net.",
+  "footer.follow": "Theo dõi DuoVox"
 }

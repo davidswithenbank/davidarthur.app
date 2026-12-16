@@ -903,7 +903,7 @@
   "home.cmpx.turn": "Sırayla",
   "home.pricing.free.micro": "Hesap gerekmez.",
   "dvx.105": "Nasıl başlayabilirim?",
-  "dvx.106": "Kısa <a href=\"https://youtu.be/0zPZ4HyJcn4\">başlangıç videomuzu</a> izleyin. Bu videoda iki dilinizi nasıl seçeceğiniz, DuoVox'un neyi dinleyeceğini nasıl belirleyeceğiniz, altyazıları nasıl başlatacağınız, düzeni nasıl değiştireceğiniz ve menüde diğer her şeyi nasıl bulacağınız gösterilir. Diğer tüm özelliklerin de <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">video eğitimlerimizde</a> kendi kısa videosu vardır. Uygulamadaki menüde ayrıca tam bir Kullanım kılavuzu ve Yardım da bulunur.",
+  "dvx.106": "Kısa <a href=\"https://youtu.be/n8AfcJ3gj48\">başlangıç videomuzu</a> izleyin. Bu videoda DuoVox'un neyi dinleyeceğini nasıl seçeceğiniz, iki dilinizi nasıl belirleyeceğiniz, altyazılamayı nasıl başlatacağınız, metni nasıl büyüteceğiniz veya konuşmayı nasıl kopyalayacağınız ve tüm ayarlar için tam görünüme nasıl geçeceğiniz gösterilir. Diğer tüm özelliklerin kendi kısa videoları <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">video eğitimlerimizde</a> yer alır. Uygulamadaki menüde ayrıca eksiksiz bir Kullanım kılavuzu ve Yardım da bulunur.",
   "dvx.107": "<a href=\"https://duovox.net/interpreters.html\">DuoVox tercümanlara nasıl yardımcı olur &rarr;</a>",
   "dvx.pcaudio.title": "PC'nizin Çaldığı Her Şeyle Çalışır",
   "dvx.pcaudio.desc": "Toplantıya hiçbir şey katılmadan Teams, Zoom, Google Meet ve WhatsApp aramaları, YouTube ve filmler. Ya da odadaki insanlar için mikrofona geçin. <a href=\"https://duovox.net/calls.html\">Görüntülü aramalar &rarr;</a>",
@@ -1839,5 +1839,6 @@
   "terms.v38.s15.p2": "David Arthur Software Ltd, şirket numarası 14318326",
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Birleşik Krallık",
   "terms.v38.s15.p4": "E-posta: info@duovox.net",
-  "terms.v38.s15.p5": "Çevrimiçi ödeme sayfası üzerinden verilen bir sipariş veya yapılan bir ödeme hakkındaki sorularınız için Paddle ile paddle.net adresinden de iletişime geçebilirsiniz."
+  "terms.v38.s15.p5": "Çevrimiçi ödeme sayfası üzerinden verilen bir sipariş veya yapılan bir ödeme hakkındaki sorularınız için Paddle ile paddle.net adresinden de iletişime geçebilirsiniz.",
+  "footer.follow": "DuoVox'u takip edin"
 }

@@ -469,5 +469,7 @@
   "price.per_month": "per month",
   "price.annual_year": "or {p}/yr — over 2 months free",
   "price.annual_6mo": "or {p}/6mo",
-  "buy.perhour": "per hour"
+  "buy.perhour": "per hour",
+  "dvx.106": "Watch our short <a href=\"https://youtu.be/n8AfcJ3gj48\">getting-started video</a>. It shows how to choose what DuoVox listens to, pick your two languages, start captioning, make the text larger or copy the conversation, and switch to the full view for every setting. Every other feature has its own short video in our <a href=\"https://www.youtube.com/playlist?list=PLBsH7wbVquRE\">video tutorials</a>. The menu in the app also has a full User guide and Help.",
+  "footer.follow": "Follow DuoVox"
 }
