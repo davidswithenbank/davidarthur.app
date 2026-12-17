@@ -1737,7 +1737,7 @@
   "home.facts.hears": "可监听内容",
   "home.facts.hears.v": "你的 PC 播放的任何声音，例如通话、视频、游戏和网络研讨会，或通过麦克风收听房间里的人声。",
   "home.facts.lang": "语言",
-  "home.facts.lang.v": "共 68 种：免费版 31 种（其中 26 种支持翻译），标准版和专业版 64 种。<a href=\"https://duovox.net/languages.html\">查看列表</a>。",
+  "home.facts.lang.v": "总共 68 种：免费提供 31 种（其中 26 种支持翻译），标准版和专业版提供 64 种，另外还有维吾尔语，DuoVox 可以翻译成维吾尔语，但无法为其生成字幕。<a href=\"https://duovox.net/languages.html\">查看列表</a>。",
   "home.facts.offline": "网络",
   "home.facts.offline.v": "免费下载语言包后，免费离线模式无需联网即可使用。在新电脑上，首次几次会话会在线运行，总计最多 30 分钟，同时下载语言包。标准版和专业版需要联网。",
   "home.facts.payg": "Pay-As-You-Go，1 个标准版小时：",

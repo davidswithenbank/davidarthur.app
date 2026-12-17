@@ -1737,7 +1737,7 @@
   "home.facts.hears": "可聆聽的內容",
   "home.facts.hears.v": "你的 PC 播放的任何聲音，例如通話、影片、遊戲和網路研討會，或透過麥克風收錄房間裡的人聲。",
   "home.facts.lang": "語言",
-  "home.facts.lang.v": "總共 68 種：Free 有 31 種（其中 26 種可翻譯），Standard 和 Professional 有 64 種。<a href=\"https://duovox.net/languages.html\">查看清單</a>。",
+  "home.facts.lang.v": "總共 68 種：Free 為 31 種（其中 26 種可翻譯），Standard 和 Professional 為 64 種，另有維吾爾語，DuoVox 可翻譯成該語言，但無法提供字幕。<a href=\"https://duovox.net/languages.html\">查看清單</a>。",
   "home.facts.offline": "網際網路",
   "home.facts.offline.v": "下載語言套件後，Free 離線模式可在無連線的情況下運作。在新電腦上，首次幾次使用會以線上方式執行，合計最多 30 分鐘，直到語言套件下載完成。Standard 和 Professional 需要網路連線。",
   "home.facts.payg": "Pay-As-You-Go，1 個 Standard 小時：",

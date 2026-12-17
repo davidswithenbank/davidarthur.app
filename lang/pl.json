@@ -1737,7 +1737,7 @@
   "home.facts.hears": "Czego słucha",
   "home.facts.hears.v": "Wszystkiego, co odtwarza Twój komputer, na przykład połączeń, filmów, gier i webinarów, albo ludzi w pomieszczeniu przez mikrofon.",
   "home.facts.lang": "Języki",
-  "home.facts.lang.v": "Łącznie 68: 31 w planie Bezpłatny (26 z tłumaczeniem), 64 w planach Standardowy i Profesjonalny. <a href=\"https://duovox.net/languages.html\">Zobacz listę</a>.",
+  "home.facts.lang.v": "Łącznie 68: 31 w planie Bezpłatny (26 z tłumaczeniem), 64 w planach Standardowy i Profesjonalny oraz ujgurski, na który DuoVox potrafi tłumaczyć, ale nie potrafi tworzyć napisów. <a href=\"https://duovox.net/languages.html\">Zobacz listę</a>.",
   "home.facts.offline": "Internet",
   "home.facts.offline.v": "Bezpłatny tryb offline działa bez połączenia po pobraniu pakietów językowych. Na nowym komputerze pierwsze sesje działają online, łącznie do 30 minut, podczas pobierania pakietów językowych. Standardowy i Profesjonalny wymagają połączenia z internetem.",
   "home.facts.payg": "Pay-As-You-Go, za jedną godzinę Standardowy:",

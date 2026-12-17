@@ -445,7 +445,7 @@
   "home.facts.hears": "What it listens to",
   "home.facts.hears.v": "Anything your PC plays, such as calls, videos, games and webinars, or people in the room through a microphone.",
   "home.facts.lang": "Languages",
-  "home.facts.lang.v": "68 in total: 31 on Free (26 with translation), 64 on Standard and Professional. <a href=\"https://duovox.net/languages.html\">See the list",
+  "home.facts.lang.v": "68 in total: 31 on Free (26 with translation), 64 on Standard and Professional, and Uyghur, which DuoVox can translate into but cannot caption. <a href=\"https://duovox.net/languages.html\">See the list</a>.",
   "home.facts.offline": "Internet",
   "home.facts.offline.v": "Free offline mode works without a connection once the language packs are downloaded. On a new computer, the first sessions run online, for up to 30 minutes in total, while the language packs download. Standard and Professional need one.",
   "home.facts.payg": "Pay-As-You-Go, for one Standard hour:",

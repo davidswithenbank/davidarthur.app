@@ -1737,7 +1737,7 @@
   "home.facts.hears": "Qué escucha",
   "home.facts.hears.v": "Cualquier sonido que reproduzca tu PC, como llamadas, vídeos, juegos y webinars, o a las personas en la sala a través de un micrófono.",
   "home.facts.lang": "Idiomas",
-  "home.facts.lang.v": "68 en total: 31 en Gratis (26 con traducción), 64 en Estándar y Profesional. <a href=\"https://duovox.net/languages.html\">Ver la lista</a>.",
+  "home.facts.lang.v": "68 en total: 31 en Gratis (26 con traducción), 64 en Estándar y Profesional, y uigur, al que DuoVox puede traducir pero que no puede subtitular. <a href=\"https://duovox.net/languages.html\">Ver la lista</a>.",
   "home.facts.offline": "Internet",
   "home.facts.offline.v": "El modo sin conexión Gratis funciona sin conexión una vez que se descargan los paquetes de idioma. En una computadora nueva, las primeras sesiones se ejecutan en línea, hasta 30 minutos en total, mientras se descargan los paquetes de idioma. Estándar y Profesional necesitan una.",
   "home.facts.payg": "Pay-As-You-Go, por una hora de Estándar:",
