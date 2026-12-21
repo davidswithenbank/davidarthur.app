@@ -1841,8 +1841,8 @@
   "terms.v38.s15.p4": "이메일: info@duovox.net",
   "terms.v38.s15.p5": "온라인 결제 주문 또는 결제에 관한 문의는 paddle.net에서 Paddle에 연락하실 수도 있습니다.",
   "footer.follow": "DuoVox 팔로우하기",
-  "cctv.v244.1": "2.4.4의 새로운 기능",
+  "cctv.v244.1": "3.0의 새로운 기능",
   "cctv.v244.2": "<li>이제 더 많은 블랙박스 녹화 파일(.264, .265, .rec)을 열고 변환할 수 있습니다</li><li>액션 카메라와 캠코더 파일도 지원합니다: .lrv, .lrf, .mod, .tod, .mxf 등</li><li>360 카메라 파일(.insv, .360)은 평면으로 펼치지 않고, 카메라가 촬영한 그대로 열립니다</li><li>앱이 파일을 읽을 수 없을 때는 재생되지 않는 MP4를 만드는 대신, 분명한 메시지를 표시합니다</li><li>G.711 사운드, MJPEG 비디오 또는 특이한 화면 크기를 사용하는 카메라도 이제 제대로 변환됩니다</li><li>H.265를 재생할 수 없는 PC에서는 녹화 파일이 재생되도록 H.264로 변환됩니다</li><li>24시간이 넘는 녹화 파일도 올바른 시간이 표시됩니다</li>",
   "cctv.faq.244q": "블랙박스, 액션 카메라, 또는 360 카메라 파일도 열 수 있나요?",
-  "cctv.faq.244a": "버전 2.4.4부터는, 그중 많은 파일을 지원합니다. 원시 블랙박스 녹화 파일(<code>.264</code>, <code>.265</code>), <code>.rec</code> 및 <code>.ifv</code> DVR 파일, 액션 카메라 미리보기 파일(<code>.lrv</code>, <code>.lrf</code>)과 캠코더 파일(<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>)을 열고, 재생하고, MP4로 변환할 수 있습니다. 360 카메라 파일(<code>.insv</code>, <code>.360</code>)은 카메라가 촬영한 그대로, 즉 원시의 두 렌즈 화면으로 변환되며, 앱이 이를 일반적인 보기로 평면화하지는 않습니다. 파일을 읽을 수 없으면, 재생되지 않을 MP4를 만드는 대신 앱이 그 사실을 알려줍니다."
+  "cctv.faq.244a": "버전 3.0부터는, 그중 많은 파일을 지원합니다. 원시 블랙박스 녹화 파일(<code>.264</code>, <code>.265</code>), <code>.rec</code> 및 <code>.ifv</code> DVR 파일, 액션 카메라 미리보기 파일(<code>.lrv</code>, <code>.lrf</code>)과 캠코더 파일(<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>)을 열고, 재생하고, MP4로 변환할 수 있습니다. 360 카메라 파일(<code>.insv</code>, <code>.360</code>)은 카메라가 촬영한 그대로, 즉 원시의 두 렌즈 화면으로 변환되며, 앱이 이를 일반적인 보기로 평면화하지는 않습니다. 파일을 읽을 수 없으면, 재생되지 않을 MP4를 만드는 대신 앱이 그 사실을 알려줍니다."
 }
