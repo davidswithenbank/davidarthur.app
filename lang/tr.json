@@ -152,7 +152,7 @@
   "cctv.home.22": "Satır Ayırma &amp; Filigran",
   "cctv.home.23": "Eski analog kameralardaki taraklanmayı yumuşatın ve dışa aktarılan bir kopyaya bir referans numarası veya filigran gömün.",
   "cctv.home.24": "Oynatıcınızın Açamadığı Dosyalar mı?",
-  "cctv.home.25": "Kameranız bir Çinli üreticiden geldiyse, SD kart muhtemelen VLC ve Windows Media Player'ın reddettiği <code>.ps</code>, <code>.dav</code> veya <code>.264</code> dosyalarıyla doludur. CCTV Converter, her dosyanın imza baytlarından formatı algılar ve onu telefonunuzun, tarayıcınızın veya herhangi bir video düzenleyicinin açabileceği temiz bir MP4'e dönüştürür.",
+  "cctv.home.25": "Kameranız bir Çinli üreticiden geldiyse, SD kart muhtemelen VLC ve Windows Media Player'ın reddettiği <code>.ps</code>, <code>.dav</code> veya <code>.264</code> dosyalarıyla doludur. CCTV Converter, her dosyanın imza baytlarından formatı algılar ve onu telefonunuzun, tarayıcınızın veya herhangi bir video düzenleyicinin açabileceği temiz bir MP4'e dönüştürür. Ayrıca birçok araç kamerası, action-camera, camcorder ve 360-camera dosyasını da açar.",
   "cctv.home.26": "Nasıl Çalışır",
   "cctv.home.27": "SD kartı veya klasörü seçin",
   "cctv.home.28": "Bir klasörü veya birkaç video dosyasını pencereye sürükleyin ya da <em>Klasör seç…</em> düğmesine tıklayın. CCTV Converter tarih alt klasörlerini dolaşır ve her video dosyasını bulur.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Kodlayıcınızı seçin (NVIDIA, Intel veya AMD'de GPU hızlandırma dahil), çıkış dosyalarının nasıl adlandırılacağını belirleyin ve Pro ile, yeni kayıtları geldikçe otomatik olarak dönüştüren, hiç uğraşmanızı gerektirmeyen bir izleme klasörünü açın.",
   "cctv.home.43": "Özellikler",
   "cctv.home.44": "Akıllı Format Algılama",
-  "cctv.home.45": "Sihirli bayt algılama; Xiongmai, Dahua, Hikvision, ham H.264/H.265 akışları ve toplamda 20+ dosya türünü otomatik olarak tanımlar — tahmin gerektirmez.",
+  "cctv.home.45": "Sihirli bayt algılama; Xiongmai, Dahua, Hikvision, ham H.264/H.265 akışları, birçok araç kamerası, action-camera, camcorder ve 360-camera dosyasını ve toplamda 30+ dosya türünü otomatik olarak tanımlar — tahmin gerektirmez.",
   "cctv.home.46": "Kayıpsız Dönüştürme",
   "cctv.home.47": "Mümkün olduğunda akış kopyalama (yeniden kodlama yok), 30 saniyelik bir klibin saniyenin çok altında sıfır kalite kaybıyla dönüştürülmesi anlamına gelir. Gerekirse temiz bir H.264 yeniden kodlamaya geri döner.",
   "cctv.home.48": "Paralel Dönüştürme",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Birleşik Krallık",
   "terms.v38.s15.p4": "E-posta: info@duovox.net",
   "terms.v38.s15.p5": "Çevrimiçi ödeme sayfası üzerinden verilen bir sipariş veya yapılan bir ödeme hakkındaki sorularınız için Paddle ile paddle.net adresinden de iletişime geçebilirsiniz.",
-  "footer.follow": "DuoVox'u takip edin"
+  "footer.follow": "DuoVox'u takip edin",
+  "cctv.v244.1": "2.4.4 sürümündeki yenilikler",
+  "cctv.v244.2": "<li>Daha fazla araç kamerası kaydı (.264, .265, .rec) artık açılıyor ve dönüştürülüyor</li><li>Action camera ve camcorder dosyaları da: .lrv, .lrf, .mod, .tod, .mxf ve daha fazlası</li><li>360 kamera dosyaları (.insv, .360), düzleştirilmiş olarak değil, kameranın çektiği şekilde açılır</li><li>Uygulama bir dosyayı okuyamadığında, oynatılmayan bir MP4 yerine açık bir mesaj gösterilir</li><li>G.711 sesli, MJPEG videolu veya alışılmadık görüntü boyutlarına sahip kameralar artık düzgün dönüştürülür</li><li>H.265 oynatamayan PC'lerde kayıtlar, oynatılabilmeleri için H.264'e dönüştürülür</li><li>24 saatten uzun kayıtlar doğru saatleri gösterir</li>",
+  "cctv.faq.244q": "Araç kamerası, action-camera veya 360-camera dosyalarını açıyor mu?",
+  "cctv.faq.244a": "2.4.4 sürümünden itibaren, bunların birçoğu için evet. Ham araç kamerası kayıtları (<code>.264</code>, <code>.265</code>), <code>.rec</code> ve <code>.ifv</code> DVR dosyaları, action-camera önizleme dosyaları (<code>.lrv</code>, <code>.lrf</code>) ve camcorder dosyaları (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) açılır, oynatılır ve MP4'e dönüştürülür. 360-camera dosyaları (<code>.insv</code>, <code>.360</code>), kameranın çektiği şekilde, ham iki lensli görüntü olarak dönüştürülür; uygulama bunları normal bir görünüme düzleştirmez. Bir dosya okunamıyorsa, uygulama oynatılmayacak bir MP4 oluşturmak yerine bunu size söyler."
 }

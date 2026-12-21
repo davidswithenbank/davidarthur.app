@@ -20,7 +20,7 @@
  "cctv.home.22": "Deinterlace &amp; Watermark",
  "cctv.home.23": "Smooth the combing on older analogue cameras, and burn a reference number or watermark into an exported copy.",
  "cctv.home.24": "Files Your Player Won't Open?",
- "cctv.home.25": "If your camera came from a Chinese vendor, the SD card is probably full of <code>.ps</code>, <code>.dav</code> or <code>.264</code> files that VLC and Windows Media Player refuse. CCTV Converter detects the format from each file's signature bytes and turns it into a clean MP4 your phone, browser or any video editor can open.",
+ "cctv.home.25": "If your camera came from a Chinese vendor, the SD card is probably full of <code>.ps</code>, <code>.dav</code> or <code>.264</code> files that VLC and Windows Media Player refuse. CCTV Converter detects the format from each file's signature bytes and turns it into a clean MP4 your phone, browser or any video editor can open. It also opens many dashcam, action-camera, camcorder and 360-camera files.",
  "cctv.home.26": "How It Works",
  "cctv.home.27": "Pick the SD card or folder",
  "cctv.home.28": "Drag a folder or some video files onto the window, or click <em>Choose folder…</em>. CCTV Converter walks the date subfolders and finds every video file.",
@@ -40,7 +40,7 @@
  "cctv.home.42": "Pick your encoder (including GPU acceleration on NVIDIA, Intel or AMD), choose how output files are named, and, with Pro, switch on a hands-off watch-folder that converts new recordings automatically as they land.",
  "cctv.home.43": "Features",
  "cctv.home.44": "Smart Format Detection",
- "cctv.home.45": "Magic-byte detection identifies Xiongmai, Dahua, Hikvision, raw H.264/H.265 streams and 20+ file types in all, automatically — no guessing required.",
+ "cctv.home.45": "Magic-byte detection identifies Xiongmai, Dahua, Hikvision, raw H.264/H.265 streams, many dashcam, action-camera, camcorder and 360-camera files and 30+ file types in all, automatically — no guessing required.",
  "cctv.home.46": "Lossless Conversion",
  "cctv.home.47": "Stream-copy where possible (no re-encoding) means a 30-second clip converts in well under a second with zero quality loss. Falls back to a clean H.264 re-encode if needed.",
  "cctv.home.48": "Parallel Conversion",
@@ -308,5 +308,9 @@
  "cctv.home.128": "Questions",
  "cctv.home.129": "Formats, Pro, prices, privacy and system requirements, answered.",
  "cctv.help.131": "The whole app in 3&frac12; minutes: opening your recordings, playing them, converting to MP4, fixing the speed and the Pro tools. In English with captions. The presenters and voices are AI-generated; the app is real.",
- "cctv.home.130": "Watch the 3&frac12;-minute tour. In English with captions. The presenters and voices are AI-generated; the app is real."
+ "cctv.home.130": "Watch the 3&frac12;-minute tour. In English with captions. The presenters and voices are AI-generated; the app is real.",
+ "cctv.v244.1": "New in 2.4.4",
+ "cctv.v244.2": "<li>More dashcam recordings (.264, .265, .rec) now open and convert</li><li>Action camera and camcorder files too: .lrv, .lrf, .mod, .tod, .mxf and more</li><li>360 camera files (.insv, .360) open as the camera filmed them, not flattened</li><li>A clear message when the app cannot read a file, instead of an MP4 that does not play</li><li>Cameras with G.711 sound, MJPEG video or unusual picture sizes now convert properly</li><li>On PCs that cannot play H.265, recordings are converted to H.264 so they play</li><li>Recordings longer than 24 hours show the right times</li>",
+ "cctv.faq.244q": "Does it open dashcam, action-camera or 360-camera files?",
+ "cctv.faq.244a": "From version 2.4.4, yes for many of them. Raw dashcam recordings (<code>.264</code>, <code>.265</code>), <code>.rec</code> and <code>.ifv</code> DVR files, action-camera preview files (<code>.lrv</code>, <code>.lrf</code>) and camcorder files (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) open, play and convert to MP4. 360-camera files (<code>.insv</code>, <code>.360</code>) convert as the camera filmed them, as the raw two-lens picture; the app does not flatten them into a normal view. If a file cannot be read, the app tells you, instead of making an MP4 that will not play."
 }

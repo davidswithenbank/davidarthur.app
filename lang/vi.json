@@ -152,7 +152,7 @@
   "cctv.home.22": "Khử răng cưa &amp; Đóng dấu",
   "cctv.home.23": "Làm mịn hiện tượng răng lược trên các camera analog cũ, và in một số tham chiếu hoặc hình mờ vào một bản sao đã xuất.",
   "cctv.home.24": "Tệp mà trình phát của bạn không mở được?",
-  "cctv.home.25": "Nếu camera của bạn đến từ một nhà cung cấp Trung Quốc, thẻ SD có lẽ đầy các tệp <code>.ps</code>, <code>.dav</code> hoặc <code>.264</code> mà VLC và Windows Media Player từ chối. CCTV Converter phát hiện định dạng từ các byte chữ ký của từng tệp và biến nó thành một tệp MP4 sạch mà điện thoại, trình duyệt hay bất kỳ trình chỉnh sửa video nào cũng mở được.",
+  "cctv.home.25": "Nếu camera của bạn đến từ một nhà cung cấp Trung Quốc, thẻ SD có lẽ đầy các tệp <code>.ps</code>, <code>.dav</code> hoặc <code>.264</code> mà VLC và Windows Media Player từ chối. CCTV Converter phát hiện định dạng từ các byte chữ ký của từng tệp và biến nó thành một tệp MP4 sạch mà điện thoại, trình duyệt hay bất kỳ trình chỉnh sửa video nào cũng mở được. Nó cũng mở được nhiều tệp dashcam, action-camera, camcorder và 360-camera.",
   "cctv.home.26": "Cách hoạt động",
   "cctv.home.27": "Chọn thẻ SD hoặc thư mục",
   "cctv.home.28": "Kéo một thư mục hoặc một số tệp video vào cửa sổ, hoặc nhấp <em>Chọn thư mục…</em>. CCTV Converter duyệt qua các thư mục con theo ngày và tìm mọi tệp video.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Chọn bộ mã hóa của bạn (bao gồm tăng tốc GPU trên NVIDIA, Intel hoặc AMD), chọn cách đặt tên các tệp đầu ra, và, với Pro, bật thư mục theo dõi rảnh tay để tự động chuyển đổi các bản ghi mới ngay khi chúng xuất hiện.",
   "cctv.home.43": "Tính năng",
   "cctv.home.44": "Phát hiện định dạng thông minh",
-  "cctv.home.45": "Phát hiện magic-byte tự nhận diện Xiongmai, Dahua, Hikvision, luồng H.264/H.265 thô và tổng cộng 20+ loại tệp một cách tự động — không cần phải đoán.",
+  "cctv.home.45": "Phát hiện magic-byte tự nhận diện Xiongmai, Dahua, Hikvision, luồng H.264/H.265 thô, nhiều tệp dashcam, action-camera, camcorder và 360-camera, và tổng cộng 30+ loại tệp một cách tự động — không cần phải đoán.",
   "cctv.home.46": "Chuyển đổi không mất dữ liệu",
   "cctv.home.47": "Sao chép luồng khi có thể (không mã hóa lại) nghĩa là một clip 30 giây được chuyển đổi trong chưa đến một giây mà không mất chút chất lượng nào. Chuyển sang mã hóa lại H.264 sạch khi cần.",
   "cctv.home.48": "Chuyển đổi song song",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Vương quốc Anh",
   "terms.v38.s15.p4": "Email: info@duovox.net",
   "terms.v38.s15.p5": "Nếu có câu hỏi về một đơn hàng hoặc khoản thanh toán qua trang thanh toán trực tuyến, bạn cũng có thể liên hệ với Paddle tại paddle.net.",
-  "footer.follow": "Theo dõi DuoVox"
+  "footer.follow": "Theo dõi DuoVox",
+  "cctv.v244.1": "Mới trong 2.4.4",
+  "cctv.v244.2": "<li>Giờ đây mở và chuyển đổi được nhiều bản ghi dashcam hơn (.264, .265, .rec)</li><li>Cả tệp từ action camera và camcorder nữa: .lrv, .lrf, .mod, .tod, .mxf và hơn thế nữa</li><li>Tệp camera 360 (.insv, .360) mở đúng như cách camera đã quay, không bị làm phẳng</li><li>Hiển thị thông báo rõ ràng khi ứng dụng không thể đọc tệp, thay vì tạo ra một MP4 không phát được</li><li>Các camera có âm thanh G.711, video MJPEG hoặc kích thước hình ảnh bất thường giờ đây chuyển đổi đúng cách</li><li>Trên các PC không thể phát H.265, bản ghi được chuyển đổi sang H.264 để có thể phát</li><li>Các bản ghi dài hơn 24 giờ hiển thị đúng thời gian</li>",
+  "cctv.faq.244q": "Nó có mở được tệp dashcam, action-camera hoặc 360-camera không?",
+  "cctv.faq.244a": "Từ phiên bản 2.4.4, có với nhiều loại trong số đó. Bản ghi dashcam thô (<code>.264</code>, <code>.265</code>), tệp DVR <code>.rec</code> và <code>.ifv</code>, tệp xem trước của action-camera (<code>.lrv</code>, <code>.lrf</code>) và tệp camcorder (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) đều mở, phát và chuyển đổi sang MP4 được. Tệp 360-camera (<code>.insv</code>, <code>.360</code>) được chuyển đổi theo đúng cách camera đã quay, dưới dạng hình ảnh thô từ hai ống kính; ứng dụng không làm phẳng chúng thành góc nhìn thông thường. Nếu một tệp không thể đọc được, ứng dụng sẽ cho bạn biết, thay vì tạo ra một MP4 không phát được."
 }

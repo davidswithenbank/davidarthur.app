@@ -152,7 +152,7 @@
   "cctv.home.22": "Deinterlacing &amp; Wasserzeichen",
   "cctv.home.23": "Glätten Sie den Kammeffekt älterer Analogkameras und brennen Sie eine Referenznummer oder ein Wasserzeichen in eine exportierte Kopie ein.",
   "cctv.home.24": "Dateien, die Ihr Player nicht öffnet?",
-  "cctv.home.25": "Wenn Ihre Kamera von einem chinesischen Hersteller stammt, ist die SD-Karte wahrscheinlich voller <code>.ps</code>-, <code>.dav</code>- oder <code>.264</code>-Dateien, die VLC und Windows Media Player verweigern. CCTV Converter erkennt das Format anhand der Signaturbytes jeder Datei und macht daraus ein sauberes MP4, das Ihr Telefon, Browser oder jeder Videoeditor öffnen kann.",
+  "cctv.home.25": "Wenn Ihre Kamera von einem chinesischen Hersteller stammt, ist die SD-Karte wahrscheinlich voller <code>.ps</code>-, <code>.dav</code>- oder <code>.264</code>-Dateien, die VLC und Windows Media Player verweigern. CCTV Converter erkennt das Format anhand der Signaturbytes jeder Datei und macht daraus ein sauberes MP4, das Ihr Telefon, Browser oder jeder Videoeditor öffnen kann. Es öffnet auch viele Dashcam-, Action-Kamera-, Camcorder- und 360-Kamera-Dateien.",
   "cctv.home.26": "So funktioniert es",
   "cctv.home.27": "SD-Karte oder Ordner auswählen",
   "cctv.home.28": "Ziehen Sie einen Ordner oder einige Videodateien auf das Fenster oder klicken Sie auf <em>Ordner wählen…</em>. CCTV Converter durchläuft die Datums-Unterordner und findet jede Videodatei.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Wählen Sie Ihren Encoder (einschließlich GPU-Beschleunigung auf NVIDIA, Intel oder AMD), legen Sie fest, wie Ausgabedateien benannt werden, und aktivieren Sie mit Pro einen freihändigen überwachten Ordner, der neue Aufnahmen automatisch umwandelt, sobald sie eintreffen.",
   "cctv.home.43": "Funktionen",
   "cctv.home.44": "Intelligente Formaterkennung",
-  "cctv.home.45": "Die Magic-Byte-Erkennung identifiziert automatisch Xiongmai, Dahua, Hikvision, rohe H.264-/H.265-Streams und insgesamt 20+ Dateitypen – kein Raten erforderlich.",
+  "cctv.home.45": "Die Magic-Byte-Erkennung identifiziert automatisch Xiongmai, Dahua, Hikvision, rohe H.264-/H.265-Streams, viele Dashcam-, Action-Kamera-, Camcorder- und 360-Kamera-Dateien und insgesamt 30+ Dateitypen – kein Raten erforderlich.",
   "cctv.home.46": "Verlustfreie Konvertierung",
   "cctv.home.47": "Eine Stream-Kopie, wo möglich (keine Neukodierung), bedeutet, dass ein 30-Sekunden-Clip in weit unter einer Sekunde ohne jeglichen Qualitätsverlust konvertiert wird. Bei Bedarf wird auf eine saubere H.264-Neukodierung zurückgegriffen.",
   "cctv.home.48": "Parallele Konvertierung",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Vereinigtes Königreich",
   "terms.v38.s15.p4": "E-Mail: info@duovox.net",
   "terms.v38.s15.p5": "Bei Fragen zu einer Bestellung oder Zahlung über die Online-Bezahlseite können Sie sich auch unter paddle.net an Paddle wenden.",
-  "footer.follow": "DuoVox folgen"
+  "footer.follow": "DuoVox folgen",
+  "cctv.v244.1": "Neu in 2.4.4",
+  "cctv.v244.2": "<li>Mehr Dashcam-Aufnahmen (.264, .265, .rec) lassen sich jetzt öffnen und konvertieren</li><li>Auch Action-Kamera- und Camcorder-Dateien: .lrv, .lrf, .mod, .tod, .mxf und mehr</li><li>360-Kamera-Dateien (.insv, .360) werden so geöffnet, wie die Kamera sie aufgenommen hat, nicht abgeflacht</li><li>Eine klare Meldung, wenn die App eine Datei nicht lesen kann, statt eines MP4, das sich nicht abspielen lässt</li><li>Kameras mit G.711-Ton, MJPEG-Video oder ungewöhnlichen Bildgrößen werden jetzt korrekt konvertiert</li><li>Auf PCs, die H.265 nicht abspielen können, werden Aufnahmen in H.264 konvertiert, damit sie abgespielt werden</li><li>Aufnahmen länger als 24 Stunden zeigen die richtigen Zeiten an</li>",
+  "cctv.faq.244q": "Öffnet es Dashcam-, Action-Kamera- oder 360-Kamera-Dateien?",
+  "cctv.faq.244a": "Ab Version 2.4.4 ja, bei vielen davon. Rohe Dashcam-Aufnahmen (<code>.264</code>, <code>.265</code>), <code>.rec</code>- und <code>.ifv</code>-DVR-Dateien, Vorschau-Dateien von Action-Kameras (<code>.lrv</code>, <code>.lrf</code>) und Camcorder-Dateien (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) lassen sich öffnen, abspielen und in MP4 konvertieren. 360-Kamera-Dateien (<code>.insv</code>, <code>.360</code>) werden so konvertiert, wie die Kamera sie aufgenommen hat, als rohes Bild der beiden Linsen; die App flacht sie nicht zu einer normalen Ansicht ab. Wenn eine Datei nicht gelesen werden kann, teilt die App Ihnen das mit, statt ein MP4 zu erzeugen, das sich nicht abspielen lässt."
 }

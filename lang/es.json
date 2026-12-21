@@ -152,7 +152,7 @@
   "cctv.home.22": "Desentrelazado y marca de agua",
   "cctv.home.23": "Suaviza el efecto de peine de las cámaras analógicas antiguas e incrusta un número de referencia o una marca de agua en una copia exportada.",
   "cctv.home.24": "¿Tu reproductor no abre los archivos?",
-  "cctv.home.25": "Si tu cámara es de un fabricante chino, lo más probable es que la tarjeta SD esté llena de archivos <code>.ps</code>, <code>.dav</code> o <code>.264</code> que VLC y el Reproductor de Windows Media se niegan a abrir. CCTV Converter detecta el formato a partir de los bytes de firma de cada archivo y lo convierte en un MP4 limpio que tu teléfono, navegador o cualquier editor de vídeo puede abrir.",
+  "cctv.home.25": "Si tu cámara es de un fabricante chino, lo más probable es que la tarjeta SD esté llena de archivos <code>.ps</code>, <code>.dav</code> o <code>.264</code> que VLC y el Reproductor de Windows Media se niegan a abrir. CCTV Converter detecta el formato a partir de los bytes de firma de cada archivo y lo convierte en un MP4 limpio que tu teléfono, navegador o cualquier editor de vídeo puede abrir. También abre muchos archivos de dashcam, cámaras de acción, videocámaras y cámaras 360.",
   "cctv.home.26": "Cómo funciona",
   "cctv.home.27": "Elige la tarjeta SD o la carpeta",
   "cctv.home.28": "Arrastra una carpeta o algunos archivos de vídeo a la ventana, o haz clic en <em>Elegir carpeta…</em>. CCTV Converter recorre las subcarpetas de fechas y encuentra todos los archivos de vídeo.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Elige tu codificador (incluida la aceleración por GPU en NVIDIA, Intel o AMD), decide cómo se nombran los archivos de salida y, con Pro, activa una carpeta vigilada sin intervención que convierte las nuevas grabaciones automáticamente a medida que llegan.",
   "cctv.home.43": "Funciones",
   "cctv.home.44": "Detección inteligente de formatos",
-  "cctv.home.45": "La detección por bytes mágicos identifica automáticamente Xiongmai, Dahua, Hikvision, flujos H.264/H.265 sin procesar y 20+ tipos de archivo en total — sin necesidad de adivinar.",
+  "cctv.home.45": "La detección por bytes mágicos identifica automáticamente Xiongmai, Dahua, Hikvision, flujos H.264/H.265 sin procesar, muchos archivos de dashcam, cámaras de acción, videocámaras y cámaras 360, y 30+ tipos de archivo en total — sin necesidad de adivinar.",
   "cctv.home.46": "Conversión sin pérdidas",
   "cctv.home.47": "La copia del flujo cuando es posible (sin recodificación) hace que un clip de 30 segundos se convierta en mucho menos de un segundo y sin ninguna pérdida de calidad. Si es necesario, recurre a una recodificación H.264 limpia.",
   "cctv.home.48": "Conversión en paralelo",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Reino Unido",
   "terms.v38.s15.p4": "Correo electrónico: info@duovox.net",
   "terms.v38.s15.p5": "Para consultas sobre un pedido o un pago realizado a través de la página de pago en línea, también puede ponerse en contacto con Paddle en paddle.net.",
-  "footer.follow": "Sigue a DuoVox"
+  "footer.follow": "Sigue a DuoVox",
+  "cctv.v244.1": "Novedades en 2.4.4",
+  "cctv.v244.2": "<li>Ahora se abren y convierten más grabaciones de dashcam (.264, .265, .rec)</li><li>También archivos de cámaras de acción y videocámaras: .lrv, .lrf, .mod, .tod, .mxf y más</li><li>Los archivos de cámaras 360 (.insv, .360) se abren tal como los filmó la cámara, no aplanados</li><li>Un mensaje claro cuando la aplicación no puede leer un archivo, en lugar de un MP4 que no se reproduce</li><li>Las cámaras con sonido G.711, vídeo MJPEG o tamaños de imagen poco habituales ahora se convierten correctamente</li><li>En PCs que no pueden reproducir H.265, las grabaciones se convierten a H.264 para que se reproduzcan</li><li>Las grabaciones de más de 24 horas muestran las horas correctas</li>",
+  "cctv.faq.244q": "¿Abre archivos de dashcam, cámaras de acción o cámaras 360?",
+  "cctv.faq.244a": "Desde la versión 2.4.4, sí para muchos de ellos. Las grabaciones sin procesar de dashcam (<code>.264</code>, <code>.265</code>), los archivos DVR <code>.rec</code> y <code>.ifv</code>, los archivos de vista previa de cámaras de acción (<code>.lrv</code>, <code>.lrf</code>) y los archivos de videocámara (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) se abren, se reproducen y se convierten a MP4. Los archivos de cámaras 360 (<code>.insv</code>, <code>.360</code>) se convierten tal como los filmó la cámara, como la imagen sin procesar de dos lentes; la aplicación no los aplana en una vista normal. Si no se puede leer un archivo, la aplicación te lo indica, en lugar de crear un MP4 que no se reproducirá."
 }

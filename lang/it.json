@@ -152,7 +152,7 @@
   "cctv.home.22": "Deinterlacciamento &amp; filigrana",
   "cctv.home.23": "Attenua l'effetto pettine delle vecchie telecamere analogiche e incidi un numero di riferimento o una filigrana in una copia esportata.",
   "cctv.home.24": "File che il tuo lettore non apre?",
-  "cctv.home.25": "Se la tua telecamera proviene da un produttore cinese, la scheda SD è probabilmente piena di file <code>.ps</code>, <code>.dav</code> o <code>.264</code> che VLC e Windows Media Player rifiutano. CCTV Converter rileva il formato dai byte di firma di ciascun file e lo trasforma in un MP4 pulito che il tuo telefono, il browser o qualsiasi editor video può aprire.",
+  "cctv.home.25": "Se la tua telecamera proviene da un produttore cinese, la scheda SD è probabilmente piena di file <code>.ps</code>, <code>.dav</code> o <code>.264</code> che VLC e Windows Media Player rifiutano. CCTV Converter rileva il formato dai byte di firma di ciascun file e lo trasforma in un MP4 pulito che il tuo telefono, il browser o qualsiasi editor video può aprire. Inoltre apre anche molti file di dashcam, action camera, videocamere e telecamere 360.",
   "cctv.home.26": "Come funziona",
   "cctv.home.27": "Scegli la scheda SD o la cartella",
   "cctv.home.28": "Trascina sulla finestra una cartella o alcuni file video, oppure clicca su <em>Scegli cartella…</em>. CCTV Converter percorre le sottocartelle delle date e trova ogni file video.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Scegli il tuo codificatore (inclusa l'accelerazione GPU su NVIDIA, Intel o AMD), scegli come vengono nominati i file di output e, con Pro, attiva una cartella monitorata a mani libere che converte automaticamente le nuove registrazioni man mano che arrivano.",
   "cctv.home.43": "Funzionalità",
   "cctv.home.44": "Rilevamento intelligente del formato",
-  "cctv.home.45": "Il rilevamento dei magic byte identifica automaticamente Xiongmai, Dahua, Hikvision, flussi H.264/H.265 grezzi e 20+ tipi di file in tutto — senza bisogno di indovinare.",
+  "cctv.home.45": "Il rilevamento dei magic byte identifica automaticamente Xiongmai, Dahua, Hikvision, flussi H.264/H.265 grezzi, molti file di dashcam, action camera, videocamere e telecamere 360 e 30+ tipi di file in tutto — senza bisogno di indovinare.",
   "cctv.home.46": "Conversione senza perdita",
   "cctv.home.47": "Lo stream-copy ove possibile (nessuna ricodifica) significa che una clip di 30 secondi si converte in ben meno di un secondo senza alcuna perdita di qualità. Ripiega su una ricodifica H.264 pulita se necessario.",
   "cctv.home.48": "Conversione parallela",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Regno Unito",
   "terms.v38.s15.p4": "E-mail: info@duovox.net",
   "terms.v38.s15.p5": "Per domande su un ordine o un pagamento effettuato tramite la pagina di pagamento online, potete contattare anche Paddle su paddle.net.",
-  "footer.follow": "Segui DuoVox"
+  "footer.follow": "Segui DuoVox",
+  "cctv.v244.1": "Novità in 2.4.4",
+  "cctv.v244.2": "<li>Ora si aprono e si convertono anche più registrazioni da dashcam (.264, .265, .rec)</li><li>Anche file di action camera e videocamere: .lrv, .lrf, .mod, .tod, .mxf e altri ancora</li><li>I file di telecamere 360 (.insv, .360) si aprono come li ha ripresi la telecamera, non appiattiti</li><li>Un messaggio chiaro quando l'app non riesce a leggere un file, invece di un MP4 che non si riproduce</li><li>Le telecamere con audio G.711, video MJPEG o dimensioni immagine insolite ora si convertono correttamente</li><li>Sui PC che non riescono a riprodurre H.265, le registrazioni vengono convertite in H.264 così si riproducono</li><li>Le registrazioni più lunghe di 24 ore mostrano gli orari corretti</li>",
+  "cctv.faq.244q": "Apre file di dashcam, action camera o telecamere 360?",
+  "cctv.faq.244a": "Dalla versione 2.4.4, sì per molti di essi. Le registrazioni grezze da dashcam (<code>.264</code>, <code>.265</code>), i file DVR <code>.rec</code> e <code>.ifv</code>, i file di anteprima delle action camera (<code>.lrv</code>, <code>.lrf</code>) e i file di videocamere (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) si aprono, si riproducono e si convertono in MP4. I file delle telecamere 360 (<code>.insv</code>, <code>.360</code>) si convertono come li ha ripresi la telecamera, come l'immagine grezza a due lenti; l'app non li appiattisce in una vista normale. Se un file non può essere letto, l'app te lo dice, invece di creare un MP4 che non si riprodurrà."
 }

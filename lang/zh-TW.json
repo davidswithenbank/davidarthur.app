@@ -152,7 +152,7 @@
   "cctv.home.22": "去交錯 &amp; 浮水印",
   "cctv.home.23": "撫平較舊類比攝影機上的梳狀鋸齒，並將參考編號或浮水印燒錄進匯出的副本。",
   "cctv.home.24": "您的播放器打不開的檔案？",
-  "cctv.home.25": "如果您的攝影機來自中國廠商，SD 卡裡很可能滿是 VLC 和 Windows Media Player 拒絕開啟的 <code>.ps</code>、<code>.dav</code> 或 <code>.264</code> 檔案。CCTV Converter 會從每個檔案的特徵位元組偵測格式，並將其轉換為您的手機、瀏覽器或任何影片編輯器都能開啟的乾淨 MP4。",
+  "cctv.home.25": "如果您的攝影機來自中國廠商，SD 卡裡很可能滿是 VLC 和 Windows Media Player 拒絕開啟的 <code>.ps</code>、<code>.dav</code> 或 <code>.264</code> 檔案。CCTV Converter 會從每個檔案的特徵位元組偵測格式，並將其轉換為您的手機、瀏覽器或任何影片編輯器都能開啟的乾淨 MP4。它也能開啟許多行車記錄器、運動攝影機、攝錄影機和 360 攝影機檔案。",
   "cctv.home.26": "運作方式",
   "cctv.home.27": "選擇 SD 卡或資料夾",
   "cctv.home.28": "將資料夾或一些影片檔案拖曳到視窗上，或點選<em>選擇資料夾…</em>。CCTV Converter 會走訪日期子資料夾，找出每個影片檔案。",
@@ -172,7 +172,7 @@
   "cctv.home.42": "選擇您的編碼器（包括 NVIDIA、Intel 或 AMD 上的 GPU 加速）、選擇輸出檔案的命名方式；使用 Pro 時，還可開啟無人值守的監看資料夾，在新錄影進入時自動轉換。",
   "cctv.home.43": "功能特色",
   "cctv.home.44": "智慧格式偵測",
-  "cctv.home.45": "魔術位元組偵測可自動辨識 Xiongmai、Dahua、Hikvision、原始 H.264/H.265 串流等，總計 20 多種檔案類型——無需猜測。",
+  "cctv.home.45": "魔術位元組偵測可自動辨識 Xiongmai、Dahua、Hikvision、原始 H.264/H.265 串流、許多行車記錄器、運動攝影機、攝錄影機和 360 攝影機檔案等，總計 30 多種檔案類型——無需猜測。",
   "cctv.home.46": "無損轉換",
   "cctv.home.47": "盡可能採用串流複製（不重新編碼），意味著 30 秒的片段可在遠不到一秒內完成轉換，且零品質損失。必要時回退至乾淨的 H.264 重新編碼。",
   "cctv.home.48": "並行轉換",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, 英國",
   "terms.v38.s15.p4": "電子郵件：info@duovox.net",
   "terms.v38.s15.p5": "若對線上結帳的訂單或付款有疑問，您亦可透過 paddle.net 聯絡 Paddle。",
-  "footer.follow": "追蹤 DuoVox"
+  "footer.follow": "追蹤 DuoVox",
+  "cctv.v244.1": "2.4.4 新功能",
+  "cctv.v244.2": "<li>現在可開啟並轉換更多行車記錄器錄影（.264、.265、.rec）</li><li>也支援運動攝影機與攝錄影機檔案：.lrv、.lrf、.mod、.tod、.mxf 等</li><li>360 攝影機檔案（.insv、.360）會以攝影機拍攝時的樣子開啟，而不是攤平成一般畫面</li><li>當應用程式無法讀取檔案時，會顯示清楚訊息，而不是產生無法播放的 MP4</li><li>使用 G.711 聲音、MJPEG 影片或不尋常畫面尺寸的攝影機，現在也能正確轉換</li><li>在無法播放 H.265 的 PC 上，錄影會轉換為 H.264，以便播放</li><li>超過 24 小時的錄影會顯示正確時間</li>",
+  "cctv.faq.244q": "它能開啟行車記錄器、運動攝影機或 360 攝影機檔案嗎？",
+  "cctv.faq.244a": "從 2.4.4 版開始，許多這類檔案都可以。原始行車記錄器錄影（<code>.264</code>、<code>.265</code>）、<code>.rec</code> 與 <code>.ifv</code> DVR 檔案、運動攝影機預覽檔（<code>.lrv</code>、<code>.lrf</code>）以及攝錄影機檔案（<code>.mod</code>、<code>.tod</code>、<code>.mxf</code>、<code>.vro</code>、<code>.dv</code>）都可開啟、播放並轉換為 MP4。360 攝影機檔案（<code>.insv</code>、<code>.360</code>）會依攝影機拍攝時的方式轉換，也就是原始雙鏡頭畫面；應用程式不會將它們攤平成一般視角。如果檔案無法讀取，應用程式會直接告訴您，而不是產生無法播放的 MP4。"
 }

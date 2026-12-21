@@ -152,7 +152,7 @@
   "cctv.home.22": "Usuwanie przeplotu &amp; znak wodny",
   "cctv.home.23": "Wygładź efekt grzebienia na starszych kamerach analogowych i wypal numer referencyjny lub znak wodny w eksportowanej kopii.",
   "cctv.home.24": "Pliki, których nie otworzy Twój odtwarzacz?",
-  "cctv.home.25": "Jeśli Twoja kamera pochodzi od chińskiego producenta, karta SD jest prawdopodobnie pełna plików <code>.ps</code>, <code>.dav</code> lub <code>.264</code>, których VLC i Windows Media Player odmawiają otwarcia. CCTV Converter wykrywa format na podstawie bajtów sygnatury każdego pliku i zamienia go w czyste MP4, które otworzy Twój telefon, przeglądarka lub dowolny edytor wideo.",
+  "cctv.home.25": "Jeśli Twoja kamera pochodzi od chińskiego producenta, karta SD jest prawdopodobnie pełna plików <code>.ps</code>, <code>.dav</code> lub <code>.264</code>, których VLC i Windows Media Player odmawiają otwarcia. CCTV Converter wykrywa format na podstawie bajtów sygnatury każdego pliku i zamienia go w czyste MP4, które otworzy Twój telefon, przeglądarka lub dowolny edytor wideo. Otwiera też wiele plików z wideorejestratorów, kamer sportowych, kamer wideo i kamer 360.",
   "cctv.home.26": "Jak to działa",
   "cctv.home.27": "Wybierz kartę SD lub folder",
   "cctv.home.28": "Przeciągnij na okno folder lub kilka plików wideo albo kliknij <em>Wybierz folder…</em>. CCTV Converter przechodzi przez podfoldery z datami i znajduje każdy plik wideo.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Wybierz koder (w tym akcelerację GPU na NVIDIA, Intel lub AMD), określ sposób nazywania plików wyjściowych i, z Pro, włącz bezobsługowy folder obserwowany, który automatycznie konwertuje nowe nagrania w miarę ich pojawiania się.",
   "cctv.home.43": "Funkcje",
   "cctv.home.44": "Inteligentne wykrywanie formatu",
-  "cctv.home.45": "Wykrywanie po magicznych bajtach automatycznie rozpoznaje Xiongmai, Dahua, Hikvision, surowe strumienie H.264/H.265 — łącznie 20+ typów plików — bez zgadywania.",
+  "cctv.home.45": "Wykrywanie po magicznych bajtach automatycznie rozpoznaje Xiongmai, Dahua, Hikvision, surowe strumienie H.264/H.265, wiele plików z wideorejestratorów, kamer sportowych, kamer wideo i kamer 360 — łącznie 30+ typów plików — bez zgadywania.",
   "cctv.home.46": "Konwersja bezstratna",
   "cctv.home.47": "Kopiowanie strumienia tam, gdzie to możliwe (bez ponownego kodowania), oznacza, że 30-sekundowy klip konwertuje się w znacznie poniżej sekundy bez żadnej utraty jakości. W razie potrzeby następuje powrót do czystego ponownego kodowania H.264.",
   "cctv.home.48": "Konwersja równoległa",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Zjednoczone Królestwo",
   "terms.v38.s15.p4": "E-mail: info@duovox.net",
   "terms.v38.s15.p5": "W sprawach dotyczących zamówienia lub płatności dokonanych na stronie płatności online możesz również skontaktować się z Paddle na stronie paddle.net.",
-  "footer.follow": "Obserwuj DuoVox"
+  "footer.follow": "Obserwuj DuoVox",
+  "cctv.v244.1": "Nowości w 2.4.4",
+  "cctv.v244.2": "<li>Więcej nagrań z wideorejestratorów (.264, .265, .rec) teraz otwiera się i konwertuje</li><li>Także pliki z kamer sportowych i kamer wideo: .lrv, .lrf, .mod, .tod, .mxf i inne</li><li>Pliki z kamer 360 (.insv, .360) otwierają się tak, jak nagrała je kamera, a nie jako spłaszczone</li><li>Jasny komunikat, gdy aplikacja nie może odczytać pliku, zamiast MP4, które się nie odtwarza</li><li>Kamery z dźwiękiem G.711, obrazem MJPEG lub nietypowymi rozmiarami obrazu teraz konwertują się poprawnie</li><li>Na komputerach PC, które nie potrafią odtwarzać H.265, nagrania są konwertowane do H.264, żeby się odtwarzały</li><li>Nagrania dłuższe niż 24 godziny pokazują prawidłowe czasy</li>",
+  "cctv.faq.244q": "Czy otwiera pliki z wideorejestratorów, kamer sportowych lub kamer 360?",
+  "cctv.faq.244a": "Od wersji 2.4.4 tak, w przypadku wielu z nich. Surowe nagrania z wideorejestratorów (<code>.264</code>, <code>.265</code>), pliki DVR <code>.rec</code> i <code>.ifv</code>, pliki podglądu z kamer sportowych (<code>.lrv</code>, <code>.lrf</code>) oraz pliki z kamer wideo (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) otwierają się, odtwarzają i konwertują do MP4. Pliki z kamer 360 (<code>.insv</code>, <code>.360</code>) konwertują się tak, jak nagrała je kamera, jako surowy obraz z dwóch obiektywów; aplikacja nie spłaszcza ich do zwykłego widoku. Jeśli pliku nie da się odczytać, aplikacja Ci o tym informuje, zamiast tworzyć MP4, które się nie odtworzy."
 }

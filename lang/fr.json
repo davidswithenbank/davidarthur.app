@@ -152,7 +152,7 @@
   "cctv.home.22": "Désentrelacement &amp; filigrane",
   "cctv.home.23": "Lissez le peignage des anciennes caméras analogiques, et incrustez un numéro de référence ou un filigrane dans une copie exportée.",
   "cctv.home.24": "Des fichiers que votre lecteur n'ouvre pas ?",
-  "cctv.home.25": "Si votre caméra provient d'un fabricant chinois, la carte SD est probablement pleine de fichiers <code>.ps</code>, <code>.dav</code> ou <code>.264</code> que VLC et le Lecteur Windows Media refusent. CCTV Converter détecte le format à partir des octets de signature de chaque fichier et le transforme en un MP4 propre que votre téléphone, votre navigateur ou n'importe quel logiciel de montage vidéo peut ouvrir.",
+  "cctv.home.25": "Si votre caméra provient d'un fabricant chinois, la carte SD est probablement pleine de fichiers <code>.ps</code>, <code>.dav</code> ou <code>.264</code> que VLC et le Lecteur Windows Media refusent. CCTV Converter détecte le format à partir des octets de signature de chaque fichier et le transforme en un MP4 propre que votre téléphone, votre navigateur ou n'importe quel logiciel de montage vidéo peut ouvrir. Il ouvre aussi de nombreux fichiers de dashcam, de caméras d'action, de caméscopes et de caméras 360.",
   "cctv.home.26": "Comment ça marche",
   "cctv.home.27": "Choisissez la carte SD ou le dossier",
   "cctv.home.28": "Glissez un dossier ou quelques fichiers vidéo sur la fenêtre, ou cliquez sur <em>Choisir un dossier…</em>. CCTV Converter parcourt les sous-dossiers de dates et trouve chaque fichier vidéo.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Choisissez votre encodeur (y compris l'accélération GPU sur NVIDIA, Intel ou AMD), décidez de la façon de nommer les fichiers de sortie et, avec Pro, activez un dossier surveillé sans intervention qui convertit automatiquement les nouveaux enregistrements à mesure qu'ils arrivent.",
   "cctv.home.43": "Fonctionnalités",
   "cctv.home.44": "Détection intelligente des formats",
-  "cctv.home.45": "La détection par octets magiques identifie automatiquement Xiongmai, Dahua, Hikvision, les flux H.264/H.265 bruts et 20+ types de fichiers au total — sans devoir deviner.",
+  "cctv.home.45": "La détection par octets magiques identifie automatiquement Xiongmai, Dahua, Hikvision, les flux H.264/H.265 bruts, de nombreux fichiers de dashcam, de caméras d'action, de caméscopes et de caméras 360, ainsi que 30+ types de fichiers au total — sans devoir deviner.",
   "cctv.home.46": "Conversion sans perte",
   "cctv.home.47": "La copie du flux lorsque c'est possible (sans réencodage) signifie qu'un clip de 30 secondes se convertit en bien moins d'une seconde, sans aucune perte de qualité. Repli vers un réencodage H.264 propre si nécessaire.",
   "cctv.home.48": "Conversion en parallèle",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Royaume-Uni",
   "terms.v38.s15.p4": "E-mail : info@duovox.net",
   "terms.v38.s15.p5": "Pour toute question concernant une commande ou un paiement effectué via la page de paiement en ligne, vous pouvez également contacter Paddle sur paddle.net.",
-  "footer.follow": "Suivez DuoVox"
+  "footer.follow": "Suivez DuoVox",
+  "cctv.v244.1": "Nouveautés de la version 2.4.4",
+  "cctv.v244.2": "<li>Davantage d'enregistrements de dashcam (.264, .265, .rec) s'ouvrent et se convertissent maintenant</li><li>Les fichiers de caméras d'action et de caméscopes aussi : .lrv, .lrf, .mod, .tod, .mxf et plus encore</li><li>Les fichiers de caméras 360 (.insv, .360) s'ouvrent tels que la caméra les a filmés, sans être aplatis</li><li>Un message clair lorsque l'application ne peut pas lire un fichier, au lieu d'un MP4 qui ne se lit pas</li><li>Les caméras avec son G.711, vidéo MJPEG ou tailles d'image inhabituelles se convertissent maintenant correctement</li><li>Sur les PC qui ne peuvent pas lire le H.265, les enregistrements sont convertis en H.264 pour qu'ils puissent être lus</li><li>Les enregistrements de plus de 24 heures affichent les bonnes heures</li>",
+  "cctv.faq.244q": "Ouvre-t-il les fichiers de dashcam, de caméra d'action ou de caméra 360 ?",
+  "cctv.faq.244a": "À partir de la version 2.4.4, oui pour beaucoup d'entre eux. Les enregistrements bruts de dashcam (<code>.264</code>, <code>.265</code>), les fichiers DVR <code>.rec</code> et <code>.ifv</code>, les fichiers d'aperçu de caméras d'action (<code>.lrv</code>, <code>.lrf</code>) et les fichiers de caméscope (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) s'ouvrent, se lisent et se convertissent en MP4. Les fichiers de caméras 360 (<code>.insv</code>, <code>.360</code>) se convertissent tels que la caméra les a filmés, comme l'image brute à deux objectifs ; l'application ne les aplatit pas en une vue normale. Si un fichier ne peut pas être lu, l'application vous le dit, au lieu de créer un MP4 qui ne se lira pas."
 }

@@ -152,7 +152,7 @@
   "cctv.home.22": "De-interlacen &amp; watermerk",
   "cctv.home.23": "Verzacht de kamvorming bij oudere analoge camera's en brand een referentienummer of watermerk in een geëxporteerde kopie.",
   "cctv.home.24": "Bestanden die uw speler niet wil openen?",
-  "cctv.home.25": "Als uw camera van een Chinese fabrikant komt, staat de SD-kaart waarschijnlijk vol met <code>.ps</code>-, <code>.dav</code>- of <code>.264</code>-bestanden die VLC en Windows Media Player weigeren. CCTV Converter herkent het formaat aan de signatuurbytes van elk bestand en maakt er een schoon MP4 van dat uw telefoon, browser of elke video-editor kan openen.",
+  "cctv.home.25": "Als uw camera van een Chinese fabrikant komt, staat de SD-kaart waarschijnlijk vol met <code>.ps</code>-, <code>.dav</code>- of <code>.264</code>-bestanden die VLC en Windows Media Player weigeren. CCTV Converter herkent het formaat aan de signatuurbytes van elk bestand en maakt er een schoon MP4 van dat uw telefoon, browser of elke video-editor kan openen. Het opent ook veel dashcam-, actioncam-, camcorder- en 360-camerabestanden.",
   "cctv.home.26": "Hoe het werkt",
   "cctv.home.27": "Kies de SD-kaart of map",
   "cctv.home.28": "Sleep een map of enkele videobestanden op het venster, of klik op <em>Map kiezen…</em>. CCTV Converter doorloopt de datum-submappen en vindt elk videobestand.",
@@ -172,7 +172,7 @@
   "cctv.home.42": "Kies uw encoder (inclusief GPU-versnelling op NVIDIA, Intel of AMD), bepaal hoe uitvoerbestanden worden benoemd en schakel, met Pro, een handenvrije bewaakte map in die nieuwe opnamen automatisch converteert zodra ze binnenkomen.",
   "cctv.home.43": "Functies",
   "cctv.home.44": "Slimme formaatherkenning",
-  "cctv.home.45": "Magic-byte-herkenning identificeert automatisch Xiongmai, Dahua, Hikvision, ruwe H.264-/H.265-streams en in totaal 20+ bestandstypen — geen giswerk nodig.",
+  "cctv.home.45": "Magic-byte-herkenning identificeert automatisch Xiongmai, Dahua, Hikvision, ruwe H.264-/H.265-streams, veel dashcam-, actioncam-, camcorder- en 360-camerabestanden en in totaal 30+ bestandstypen — geen giswerk nodig.",
   "cctv.home.46": "Verliesvrije conversie",
   "cctv.home.47": "Stream-kopie waar mogelijk (geen hercodering) betekent dat een clip van 30 seconden in ruim onder een seconde converteert, zonder enig kwaliteitsverlies. Valt terug op een schone H.264-hercodering indien nodig.",
   "cctv.home.48": "Parallelle conversie",
@@ -1840,5 +1840,9 @@
   "terms.v38.s15.p3": "Independence House, Millfield Lane, Nether Poppleton, York, YO26 6PH, Verenigd Koninkrijk",
   "terms.v38.s15.p4": "E-mail: info@duovox.net",
   "terms.v38.s15.p5": "Voor vragen over een bestelling of betaling via de online betaalpagina kunt u ook contact opnemen met Paddle via paddle.net.",
-  "footer.follow": "Volg DuoVox"
+  "footer.follow": "Volg DuoVox",
+  "cctv.v244.1": "Nieuw in 2.4.4",
+  "cctv.v244.2": "<li>Meer dashcam-opnames (.264, .265, .rec) openen en converteren nu</li><li>Ook actioncam- en camcorderbestanden: .lrv, .lrf, .mod, .tod, .mxf en meer</li><li>360-camerabestanden (.insv, .360) openen zoals de camera ze heeft gefilmd, niet afgevlakt</li><li>Een duidelijke melding wanneer de app een bestand niet kan lezen, in plaats van een MP4 die niet afspeelt</li><li>Camera's met G.711-geluid, MJPEG-video of ongebruikelijke beeldformaten converteren nu correct</li><li>Op pc's die H.265 niet kunnen afspelen, worden opnames geconverteerd naar H.264 zodat ze afspelen</li><li>Opnames langer dan 24 uur tonen de juiste tijden</li>",
+  "cctv.faq.244q": "Opent het dashcam-, actioncam- of 360-camerabestanden?",
+  "cctv.faq.244a": "Vanaf versie 2.4.4: ja, voor veel daarvan. Ruwe dashcam-opnames (<code>.264</code>, <code>.265</code>), <code>.rec</code>- en <code>.ifv</code>-DVR-bestanden, actioncam-previewbestanden (<code>.lrv</code>, <code>.lrf</code>) en camcorderbestanden (<code>.mod</code>, <code>.tod</code>, <code>.mxf</code>, <code>.vro</code>, <code>.dv</code>) openen, spelen af en converteren naar MP4. 360-camerabestanden (<code>.insv</code>, <code>.360</code>) converteren zoals de camera ze heeft gefilmd, als het ruwe beeld met twee lenzen; de app vlak ze niet af tot een normaal beeld. Als een bestand niet kan worden gelezen, zegt de app dat, in plaats van een MP4 te maken die niet afspeelt."
 }
