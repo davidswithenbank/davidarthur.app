@@ -23,3 +23,19 @@
 		} catch (err) { /* counting must never break the link */ }
 	}, true);
 })();
+
+// Microsoft Ads (21 Dec 2026): a visitor whose address has msclkid (Microsoft adds it to every ad click) gets cid=msads
+// in DuoVox Store links (9MSN7866TJQH) only, so Partner Center can count Store installs from the ads. The msclkid value
+// is never read, sent or kept; nothing is stored. Changed when the link is pressed (click, middle click, menu, keyboard).
+(function () {
+	try { if (!new URLSearchParams(location.search).has('msclkid')) return; } catch (err) { return; }
+	function carry(e) {
+		try {
+			var a = e.target && e.target.closest ? e.target.closest('a[href*="apps.microsoft.com/detail/9MSN7866TJQH"]') : null;
+			if (!a) return;
+			if (/[?&]cid=/.test(a.href)) a.href = a.href.replace(/([?&]cid=)[^&#]*/, '$1msads');
+			else a.href = a.href.replace(/(#|$)/, (a.href.indexOf('?') < 0 ? '?' : '&') + 'cid=msads$1');
+		} catch (err) { /* must never break the link */ }
+	}
+	['pointerdown', 'focusin', 'click'].forEach(function (t) { document.addEventListener(t, carry, true); });
+})();
