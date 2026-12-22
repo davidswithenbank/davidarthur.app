@@ -1848,9 +1848,16 @@
   "cctv.v3.dash.h": "Dashcam फ़ुटेज, आगे और पीछे साथ में",
   "cctv.v3.dash.p": "आगे और पीछे के कैमरों को साथ-साथ, एक ही ताल में चलते हुए देखें, और एक क्लिक से उनकी जगह बदलें। जिन dashcams और GoPro action cameras में वीडियो के साथ GPS भी रिकॉर्ड होता है, उनमें CCTV Converter तस्वीर पर आपकी गति (mph या km/h), अब तक चले गए रास्ते की एक line, और पूरी रिकॉर्डिंग का एक speed graph दिखाता है: graph पर क्लिक करके उस पल पर जाएँ। एक readout GPS time, position, speed, direction, अब तक की distance, top speed और average speed दिखाता है, साथ ही समुद्र तल से ऊँचाई और satellites भी, जब camera उन्हें रिकॉर्ड करता है। “मैप्स में खोलें” आपके ब्राउज़र में OpenStreetMap पर मौजूदा स्थिति दिखाता है, और “स्थिति कॉपी करें” coordinates कॉपी करता है। यह सब free trial में है। Pro के साथ आप route को Google Earth और ज़्यादातर map apps के लिए GPX file के रूप में सेव कर सकते हैं, और आगे व पीछे के कैमरों को एक वीडियो के रूप में export कर सकते हैं जिसमें पीछे वाला कोने में हो, और GPS track बना रहे। Converted files और saved clips GPS को बनाए रखते हैं। अगर camera में GPS signal नहीं था, तो रिकॉर्डिंग फिर भी चलती है और view यह बताता है।",
   "cctv.v3.360.h": "360 कैमरे",
-  "cctv.v3.360.p": "360 camera files (.insv, .osv, .360) वैसे ही चलती हैं जैसे फ़िल्माई गई थीं, और Pro के साथ .insv और .osv recordings को 360° video (players आपको चारों ओर देखने देते हैं) या सामने के दृश्य के सामान्य flat video में convert किया जा सकता है।",
+  "cctv.v3.360.p": "360 camera files (.insv, .osv, .360) वैसे ही चलती हैं जैसे फ़िल्माई गई थीं। Pro के साथ, .insv या .osv recording को 360 view में खोलें, किसी भी दिशा में देखने के लिए drag करें, सीधा करें और zoom करें, फिर उसे सामान्य flat video या 360° video के रूप में save करें (players आपको चारों ओर देखने देते हैं)।",
   "cctv.faq.gpsq": "क्या यह मेरे dashcam की गति और route दिखा सकता है?",
   "cctv.faq.gpsa": "हाँ, कई dashcams और GoPro action cameras के लिए जो वीडियो के साथ GPS रिकॉर्ड करते हैं। Dashcam view में आगे और पीछे के कैमरे साथ में, आपकी गति, एक route line, एक speed graph और एक position readout दिखते हैं, और “मैप्स में खोलें” आपके ब्राउज़र में OpenStreetMap पर मौजूदा स्थिति दिखाता है। देखना free trial का हिस्सा है। Pro के साथ आप route को GPX file के रूप में सेव कर सकते हैं और आगे + पीछे को एक वीडियो के रूप में export कर सकते हैं। कुछ cameras GPS को ऐसे तरीके से स्टोर करते हैं जिसे ऐप अभी पढ़ नहीं सकता; उनकी रिकॉर्डिंग्स फिर भी चलती हैं, और view “No GPS” दिखाता है।",
   "cctv.feat.gps.h": "GPS के साथ Dashcam view",
-  "cctv.feat.gps.p": "आगे और पीछे साथ-साथ, गति, route line, speed graph, position readout, “मैप्स में खोलें” और “स्थिति कॉपी करें”, उस GPS से जिसे कई dashcams और GoPro cameras रिकॉर्ड करते हैं। Pro में GPX route export और आगे + पीछे का video export भी जुड़ता है।"
+  "cctv.feat.gps.p": "आगे और पीछे साथ-साथ, गति, route line, speed graph, position readout, “मैप्स में खोलें” और “स्थिति कॉपी करें”, उस GPS से जिसे कई dashcams और GoPro cameras रिकॉर्ड करते हैं। Pro में GPX route export और आगे + पीछे का video export भी जुड़ता है।",
+  "cctv.v31.h": "संस्करण 3 में नया",
+  "cctv.v31.dash.h": "Dashcam view",
+  "cctv.v31.dash.p": "आगे और पीछे के कैमरे एक साथ, गति और रास्ते के साथ। देखना मुफ़्त ट्रायल में शामिल है।",
+  "cctv.v31.dash.l": "Dashcam view देखें →",
+  "cctv.v31.360.h": "360 view (Pro)",
+  "cctv.v31.360.p": ".insv या .osv रिकॉर्डिंग में चारों ओर देखने के लिए खींचें, फिर उसे सामान्य या 360° वीडियो के रूप में सहेजें।",
+  "cctv.v31.360.l": "360 view देखें →"
 }

@@ -1848,9 +1848,16 @@
   "cctv.v3.dash.h": "Rekaman dashcam, depan dan belakang bersama-sama",
   "cctv.v3.dash.p": "Tonton kamera depan dan belakang berdampingan, diputar selaras, dan tukar keduanya dengan sekali klik. Untuk dashcam dan action camera GoPro yang merekam GPS bersama video, CCTV Converter menampilkan kecepatan Anda pada gambar (mph atau km/h), garis rute yang sudah ditempuh sejauh ini, dan grafik kecepatan untuk seluruh rekaman: klik grafik untuk melompat ke momen itu. Tampilan pembacaan menampilkan waktu GPS, posisi, kecepatan, arah, jarak sejauh ini, kecepatan tertinggi dan kecepatan rata-rata, ditambah ketinggian di atas permukaan laut dan satelit saat kamera merekamnya. “Buka di Peta” menampilkan posisi saat ini di OpenStreetMap di browser Anda, dan “Salin posisi” menyalin koordinat. Semua ini ada dalam uji coba gratis. Dengan Pro Anda dapat menyimpan rute sebagai file GPX untuk Google Earth dan sebagian besar aplikasi peta, serta mengekspor kamera depan dan belakang sebagai satu video dengan tampilan belakang di sudut, dengan jejak GPS tetap dipertahankan. File yang dikonversi dan klip yang disimpan tetap menyimpan GPS. Jika kamera tidak memiliki sinyal GPS, rekaman tetap diputar dan tampilannya menyatakan hal itu.",
   "cctv.v3.360.h": "Kamera 360",
-  "cctv.v3.360.p": "File kamera 360 (.insv, .osv, .360) diputar sebagaimana direkam, dan dengan Pro rekaman .insv dan .osv dapat dikonversi menjadi video 360° (pemutar memungkinkan Anda melihat ke sekeliling) atau video datar normal dari tampilan depan.",
+  "cctv.v3.360.p": "File kamera 360 (.insv, .osv, .360) diputar sebagaimana direkam. Dengan Pro, buka rekaman .insv atau .osv di Tampilan 360, seret untuk melihat ke segala arah, luruskan dan perbesar, lalu simpan sebagai video datar biasa, atau sebagai video 360° (pemutar memungkinkan Anda melihat ke sekeliling).",
   "cctv.faq.gpsq": "Bisakah aplikasi ini menampilkan kecepatan dan rute dashcam saya?",
   "cctv.faq.gpsa": "Ya, untuk banyak dashcam dan action camera GoPro yang merekam GPS bersama video. Tampilan dashcam menampilkan kamera depan dan belakang bersama-sama, kecepatan Anda, garis rute, grafik kecepatan, dan tampilan pembacaan posisi, dan “Buka di Peta” menampilkan posisi saat ini di OpenStreetMap di browser Anda. Menonton adalah bagian dari uji coba gratis. Dengan Pro Anda dapat menyimpan rute sebagai file GPX dan mengekspor depan + belakang sebagai satu video. Beberapa kamera menyimpan GPS dengan cara yang belum bisa dibaca aplikasi; rekamannya tetap diputar, dan tampilannya menampilkan “Tanpa GPS”.",
   "cctv.feat.gps.h": "Tampilan dashcam dengan GPS",
-  "cctv.feat.gps.p": "Depan dan belakang berdampingan, kecepatan, garis rute, grafik kecepatan, tampilan pembacaan posisi, “Buka di Peta” dan “Salin posisi”, dari GPS yang direkam banyak dashcam dan kamera GoPro. Pro menambahkan ekspor rute GPX dan ekspor video depan + belakang."
+  "cctv.feat.gps.p": "Depan dan belakang berdampingan, kecepatan, garis rute, grafik kecepatan, tampilan pembacaan posisi, “Buka di Peta” dan “Salin posisi”, dari GPS yang direkam banyak dashcam dan kamera GoPro. Pro menambahkan ekspor rute GPX dan ekspor video depan + belakang.",
+  "cctv.v31.h": "Baru di versi 3",
+  "cctv.v31.dash.h": "Tampilan dashcam",
+  "cctv.v31.dash.p": "Depan dan belakang bersama, dengan kecepatan dan rute. Memutar tersedia dalam uji coba gratis.",
+  "cctv.v31.dash.l": "Lihat tampilan dashcam →",
+  "cctv.v31.360.h": "Tampilan 360 (Pro)",
+  "cctv.v31.360.p": "Seret untuk melihat ke sekeliling rekaman .insv atau .osv, lalu simpan sebagai video biasa atau 360°.",
+  "cctv.v31.360.l": "Lihat Tampilan 360 →"
 }

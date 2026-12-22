@@ -1848,9 +1848,16 @@
   "cctv.v3.dash.h": "Imagens de dashcam, dianteira e traseira juntas",
   "cctv.v3.dash.p": "Veja as câmeras dianteira e traseira lado a lado, reproduzindo em sincronia, e troque-as com um clique. Para dashcams e câmeras de ação GoPro que gravam GPS com o vídeo, o CCTV Converter mostra sua velocidade na imagem (mph ou km/h), uma linha do trajeto percorrido até o momento e um gráfico de velocidade de toda a gravação: clique no gráfico para ir para aquele momento. Um painel mostra a hora do GPS, posição, velocidade, direção, distância até o momento, velocidade máxima e velocidade média, além da altura acima do nível do mar e satélites quando a câmera os grava. “Abrir no mapa” mostra a posição atual no OpenStreetMap no seu navegador, e “Copiar posição” copia as coordenadas. Tudo isso está na avaliação gratuita. Com Pro você pode salvar o trajeto como um arquivo GPX para Google Earth e a maioria dos apps de mapa, e exportar as câmeras dianteira e traseira como um só vídeo com a traseira no canto, com o trajeto GPS mantido. Arquivos convertidos e clipes salvos mantêm o GPS. Se a câmera não tinha sinal de GPS, a gravação ainda reproduz e a visualização informa isso.",
   "cctv.v3.360.h": "Câmeras 360",
-  "cctv.v3.360.p": "Arquivos de câmera 360 (.insv, .osv, .360) reproduzem como foram filmados, e com Pro gravações .insv e .osv podem ser convertidas em um vídeo 360° (os players permitem olhar ao redor) ou em um vídeo plano normal da vista frontal.",
+  "cctv.v3.360.p": "Arquivos de câmera 360 (.insv, .osv, .360) reproduzem como foram filmados. Com Pro, abra uma gravação .insv ou .osv na Visão 360, arraste para olhar em qualquer direção, endireite e amplie, e depois salve como um vídeo plano normal ou como um vídeo 360° (os players permitem olhar ao redor).",
   "cctv.faq.gpsq": "Ele pode mostrar a velocidade e o trajeto da minha dashcam?",
   "cctv.faq.gpsa": "Sim, para muitas dashcams e câmeras de ação GoPro que gravam GPS com o vídeo. A visualização de dashcam mostra as câmeras dianteira e traseira juntas, sua velocidade, uma linha do trajeto, um gráfico de velocidade e um painel de posição, e “Abrir no mapa” mostra a posição atual no OpenStreetMap no seu navegador. Assistir faz parte da avaliação gratuita. Com Pro você pode salvar o trajeto como um arquivo GPX e exportar dianteira + traseira como um só vídeo. Algumas câmeras armazenam o GPS de um jeito que o app ainda não consegue ler; as gravações delas ainda reproduzem, e a visualização mostra “Sem GPS”.",
   "cctv.feat.gps.h": "Visualização de dashcam com GPS",
-  "cctv.feat.gps.p": "Dianteira e traseira lado a lado, velocidade, linha do trajeto, gráfico de velocidade, painel de posição, “Abrir no mapa” e “Copiar posição”, a partir do GPS que muitas dashcams e câmeras GoPro gravam. Pro adiciona exportação do trajeto em GPX e exportação de vídeo com dianteira + traseira."
+  "cctv.feat.gps.p": "Dianteira e traseira lado a lado, velocidade, linha do trajeto, gráfico de velocidade, painel de posição, “Abrir no mapa” e “Copiar posição”, a partir do GPS que muitas dashcams e câmeras GoPro gravam. Pro adiciona exportação do trajeto em GPX e exportação de vídeo com dianteira + traseira.",
+  "cctv.v31.h": "Novo na versão 3",
+  "cctv.v31.dash.h": "Visualização de dashcam",
+  "cctv.v31.dash.p": "Frente e traseira juntas, com velocidade e trajeto. Assistir está na versão de teste gratuita.",
+  "cctv.v31.dash.l": "Ver a visualização de dashcam →",
+  "cctv.v31.360.h": "Visão 360 (Pro)",
+  "cctv.v31.360.p": "Arraste para olhar ao redor em uma gravação .insv ou .osv e depois salve como vídeo normal ou 360°.",
+  "cctv.v31.360.l": "Ver a Visão 360 →"
 }

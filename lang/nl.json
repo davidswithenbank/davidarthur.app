@@ -1848,9 +1848,16 @@
   "cctv.v3.dash.h": "Dashcambeelden, voor en achter samen",
   "cctv.v3.dash.p": "Bekijk de camera’s voor en achter naast elkaar, synchroon afgespeeld, en wissel ze met één klik om. Bij dashcams en GoPro action camera’s die GPS samen met de video opnemen, toont CCTV Converter je snelheid in beeld (mph of km/h), een lijn van de tot dan toe gereden route en een snelheidsgrafiek voor de hele opname: klik op de grafiek om naar dat moment te springen. Een uitlezing toont de GPS-tijd, positie, snelheid, richting, tot dan toe afgelegde afstand, topsnelheid en gemiddelde snelheid, plus hoogte boven zeeniveau en satellieten wanneer de camera die opneemt. “Openen in Kaarten” toont de huidige positie in OpenStreetMap in je browser, en “Positie kopiëren” kopieert de coördinaten. Dit alles zit in de gratis proefversie. Met Pro kun je de route opslaan als een GPX-bestand voor Google Earth en de meeste kaart-apps, en de camera’s voor en achter exporteren als één video met de achtercamera in de hoek, waarbij het GPS-spoor behouden blijft. Geconverteerde bestanden en opgeslagen clips behouden de GPS. Als de camera geen GPS-signaal had, wordt de opname nog steeds afgespeeld en zegt de weergave dat.",
   "cctv.v3.360.h": "360-camera’s",
-  "cctv.v3.360.p": "360-camerabestanden (.insv, .osv, .360) worden afgespeeld zoals gefilmd, en met Pro kunnen .insv- en .osv-opnames worden geconverteerd naar een 360°-video (spelers laten je rondkijken) of een normale platte video van het vooraanzicht.",
+  "cctv.v3.360.p": "360-camerabestanden (.insv, .osv, .360) worden afgespeeld zoals gefilmd. Met Pro open je een .insv- of .osv-opname in de 360 view, sleep je om elke kant op te kijken, recht te zetten en in te zoomen, en sla je die op als normale platte video of als 360°-video (spelers laten je rondkijken).",
   "cctv.faq.gpsq": "Kan het de snelheid en route van mijn dashcam tonen?",
   "cctv.faq.gpsa": "Ja, voor veel dashcams en GoPro action camera’s die GPS samen met de video opnemen. De dashcamweergave toont de camera’s voor en achter samen, je snelheid, een routelijn, een snelheidsgrafiek en een positie-uitlezing, en “Openen in Kaarten” toont de huidige positie in OpenStreetMap in je browser. Kijken maakt deel uit van de gratis proefversie. Met Pro kun je de route opslaan als een GPX-bestand en voor + achter exporteren als één video. Sommige camera’s slaan GPS op op een manier die de app nog niet kan lezen; hun opnames spelen nog steeds af, en de weergave toont “Geen GPS”.",
   "cctv.feat.gps.h": "Dashcamweergave met GPS",
-  "cctv.feat.gps.p": "Voor en achter naast elkaar, snelheid, routelijn, snelheidsgrafiek, positie-uitlezing, “Openen in Kaarten” en “Positie kopiëren”, op basis van de GPS die veel dashcams en GoPro-camera’s opnemen. Pro voegt GPX-route-export en export van een video met voor + achter toe."
+  "cctv.feat.gps.p": "Voor en achter naast elkaar, snelheid, routelijn, snelheidsgrafiek, positie-uitlezing, “Openen in Kaarten” en “Positie kopiëren”, op basis van de GPS die veel dashcams en GoPro-camera’s opnemen. Pro voegt GPX-route-export en export van een video met voor + achter toe.",
+  "cctv.v31.h": "Nieuw in versie 3",
+  "cctv.v31.dash.h": "Dashcamweergave",
+  "cctv.v31.dash.p": "Voor en achter samen, met snelheid en route. Afspelen zit in de gratis proefversie.",
+  "cctv.v31.dash.l": "Bekijk de dashcamweergave →",
+  "cctv.v31.360.h": "360 view (Pro)",
+  "cctv.v31.360.p": "Sleep om rond te kijken in een .insv- of .osv-opname en sla die daarna op als normale video of als 360°-video.",
+  "cctv.v31.360.l": "Bekijk de 360 view →"
 }

@@ -1848,9 +1848,16 @@
   "cctv.v3.dash.h": "Nagranie z wideorejestratora, przód i tył razem",
   "cctv.v3.dash.p": "Oglądaj przednią i tylną kamerę obok siebie, odtwarzane równocześnie, i zamieniaj je miejscami jednym kliknięciem. W przypadku wideorejestratorów i kamer sportowych GoPro, które zapisują GPS razem z wideo, CCTV Converter pokazuje na obrazie Twoją prędkość (mph lub km/h), linię przebytej dotąd trasy oraz wykres prędkości dla całego nagrania: kliknij wykres, aby przejść do tej chwili. Odczyt pokazuje czas GPS, pozycję, prędkość, kierunek, przebyty dotąd dystans, prędkość maksymalną i średnią, a także wysokość nad poziomem morza i satelity, gdy kamera je rejestruje. „Open in Maps” pokazuje bieżącą pozycję w OpenStreetMap w Twojej przeglądarce, a „Copy position” kopiuje współrzędne. To wszystko jest dostępne w bezpłatnej wersji próbnej. W Pro możesz zapisać trasę jako plik GPX do Google Earth i większości aplikacji mapowych oraz wyeksportować przednią i tylną kamerę jako jedno wideo z tylną w rogu, z zachowaną trasą GPS. Przekonwertowane pliki i zapisane klipy zachowują GPS. Jeśli kamera nie miała sygnału GPS, nagranie nadal się odtwarza, a widok to pokazuje.",
   "cctv.v3.360.h": "Kamery 360",
-  "cctv.v3.360.p": "Pliki z kamer 360 (.insv, .osv, .360) odtwarzają się tak, jak zostały nagrane, a w Pro nagrania .insv i .osv można przekonwertować na wideo 360° (odtwarzacze pozwalają rozglądać się dookoła) albo zwykłe płaskie wideo z widokiem do przodu.",
+  "cctv.v3.360.p": "Pliki z kamer 360 (.insv, .osv, .360) odtwarzają się tak, jak zostały nagrane. W Pro otwórz nagranie .insv lub .osv w widoku 360, przeciągnij, aby patrzeć w dowolnym kierunku, wyprostuj i przybliż, a potem zapisz jako zwykłe płaskie wideo albo jako wideo 360° (odtwarzacze pozwalają rozglądać się dookoła).",
   "cctv.faq.gpsq": "Czy może pokazywać prędkość i trasę z mojego wideorejestratora?",
   "cctv.faq.gpsa": "Tak, w przypadku wielu wideorejestratorów i kamer sportowych GoPro, które zapisują GPS razem z wideo. Widok wideorejestratora pokazuje razem przednią i tylną kamerę, Twoją prędkość, linię trasy, wykres prędkości i odczyt pozycji, a „Open in Maps” pokazuje bieżącą pozycję w OpenStreetMap w Twojej przeglądarce. Oglądanie jest częścią bezpłatnej wersji próbnej. W Pro możesz zapisać trasę jako plik GPX i wyeksportować przód + tył jako jedno wideo. Niektóre kamery zapisują GPS w sposób, którego aplikacja jeszcze nie potrafi odczytać; ich nagrania nadal się odtwarzają, a widok pokazuje „No GPS”.",
   "cctv.feat.gps.h": "Widok wideorejestratora z GPS",
-  "cctv.feat.gps.p": "Przód i tył obok siebie, prędkość, linia trasy, wykres prędkości, odczyt pozycji, „Open in Maps” i „Copy position”, z GPS zapisywanego przez wiele wideorejestratorów i kamer GoPro. Pro dodaje eksport trasy do GPX i eksport wideo z przodem + tyłem."
+  "cctv.feat.gps.p": "Przód i tył obok siebie, prędkość, linia trasy, wykres prędkości, odczyt pozycji, „Open in Maps” i „Copy position”, z GPS zapisywanego przez wiele wideorejestratorów i kamer GoPro. Pro dodaje eksport trasy do GPX i eksport wideo z przodem + tyłem.",
+  "cctv.v31.h": "Nowość w wersji 3",
+  "cctv.v31.dash.h": "Widok wideorejestratora",
+  "cctv.v31.dash.p": "Przód i tył razem, z prędkością i trasą. Odtwarzanie jest dostępne w bezpłatnej wersji próbnej.",
+  "cctv.v31.dash.l": "Zobacz widok wideorejestratora →",
+  "cctv.v31.360.h": "Widok 360 (Pro)",
+  "cctv.v31.360.p": "Przeciągnij, aby rozglądać się po nagraniu .insv lub .osv, a potem zapisz zwykłe lub 360° wideo.",
+  "cctv.v31.360.l": "Zobacz widok 360 →"
 }

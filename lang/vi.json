@@ -1848,9 +1848,16 @@
   "cctv.v3.dash.h": "Cảnh quay dashcam, trước và sau cùng nhau",
   "cctv.v3.dash.p": "Xem camera trước và sau cạnh nhau, phát đồng bộ, và đổi chỗ chúng chỉ với một cú nhấp. Với các dashcam và action camera GoPro ghi GPS cùng với video, CCTV Converter hiển thị tốc độ của bạn trên hình ảnh (mph hoặc km/h), một đường tuyến đường đã đi cho đến lúc đó, và biểu đồ tốc độ cho toàn bộ bản ghi: nhấp vào biểu đồ để chuyển đến thời điểm đó. Một phần hiển thị thông tin cho biết thời gian GPS, vị trí, tốc độ, hướng, quãng đường cho đến lúc đó, tốc độ tối đa và tốc độ trung bình, cùng với độ cao so với mực nước biển và các vệ tinh khi camera ghi lại chúng. “Mở trong Bản đồ” hiển thị vị trí hiện tại trên OpenStreetMap trong trình duyệt của bạn, và “Sao chép vị trí” sao chép tọa độ. Tất cả những điều này đều có trong bản dùng thử miễn phí. Với Pro, bạn có thể lưu tuyến đường dưới dạng tệp GPX cho Google Earth và hầu hết các ứng dụng bản đồ, và xuất camera trước và sau thành một video với camera sau ở góc, đồng thời giữ lại hành trình GPS. Các tệp đã chuyển đổi và các clip đã lưu vẫn giữ GPS. Nếu camera không có tín hiệu GPS, bản ghi vẫn phát và chế độ xem sẽ cho biết điều đó.",
   "cctv.v3.360.h": "Camera 360",
-  "cctv.v3.360.p": "Các tệp camera 360 (.insv, .osv, .360) phát đúng như đã quay, và với Pro các bản ghi .insv và .osv có thể được chuyển đổi thành video 360° (trình phát cho phép bạn nhìn xung quanh) hoặc video phẳng thông thường của góc nhìn phía trước.",
+  "cctv.v3.360.p": "Các tệp camera 360 (.insv, .osv, .360) phát đúng như đã quay. Với Pro, mở bản ghi .insv hoặc .osv trong 360 view, kéo để nhìn theo mọi hướng, chỉnh thẳng và phóng to, rồi lưu thành video phẳng thông thường hoặc video 360° (trình phát cho phép bạn nhìn xung quanh).",
   "cctv.faq.gpsq": "Nó có thể hiển thị tốc độ và tuyến đường của dashcam của tôi không?",
   "cctv.faq.gpsa": "Có, với nhiều dashcam và action camera GoPro ghi GPS cùng với video. Chế độ xem dashcam hiển thị camera trước và sau cùng nhau, tốc độ của bạn, đường tuyến đường, biểu đồ tốc độ và phần hiển thị vị trí, và “Mở trong Bản đồ” hiển thị vị trí hiện tại trên OpenStreetMap trong trình duyệt của bạn. Việc xem là một phần của bản dùng thử miễn phí. Với Pro, bạn có thể lưu tuyến đường dưới dạng tệp GPX và xuất trước + sau thành một video. Một số camera lưu GPS theo cách mà ứng dụng hiện chưa đọc được; các bản ghi của chúng vẫn phát, và chế độ xem hiển thị “No GPS”.",
   "cctv.feat.gps.h": "Chế độ xem dashcam có GPS",
-  "cctv.feat.gps.p": "Trước và sau cạnh nhau, tốc độ, đường tuyến đường, biểu đồ tốc độ, phần hiển thị vị trí, Mở trong Bản đồ và Sao chép vị trí, từ GPS mà nhiều dashcam và camera GoPro ghi lại. Pro bổ sung xuất tuyến đường GPX và xuất video trước + sau."
+  "cctv.feat.gps.p": "Trước và sau cạnh nhau, tốc độ, đường tuyến đường, biểu đồ tốc độ, phần hiển thị vị trí, Mở trong Bản đồ và Sao chép vị trí, từ GPS mà nhiều dashcam và camera GoPro ghi lại. Pro bổ sung xuất tuyến đường GPX và xuất video trước + sau.",
+  "cctv.v31.h": "Mới trong phiên bản 3",
+  "cctv.v31.dash.h": "Chế độ xem dashcam",
+  "cctv.v31.dash.p": "Phía trước và phía sau cùng nhau, có tốc độ và lộ trình. Xem lại có trong bản dùng thử miễn phí.",
+  "cctv.v31.dash.l": "Xem chế độ xem dashcam →",
+  "cctv.v31.360.h": "360 view (Pro)",
+  "cctv.v31.360.p": "Kéo để nhìn xung quanh bản ghi .insv hoặc .osv, rồi lưu thành video thường hoặc video 360°.",
+  "cctv.v31.360.l": "Xem 360 view →"
 }
