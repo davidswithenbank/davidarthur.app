@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Convert .insv and .osv 360 Video to Normal MP4 on Windows</title>
+<meta content="Open an .insv or .osv 360 recording on your PC, drag to choose the view, straighten and zoom, then save a normal flat MP4 or a 360 video. For Windows." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/360-video-to-normal-video/">
+<meta property="og:title" content="Turn a 360 recording into a normal video"/>
+<meta property="og:description" content="Drag to look around, then save a normal video from an .insv or .osv recording."/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/img/v31-360-view.webp"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/360-video-to-normal-video/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "name": "CCTV Converter: action cam, 360 and dashcam video on your PC",
+      "description": "A 30-second look at the dashcam view and the 360 view in CCTV Converter for Windows.",
+      "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/cctv-advert.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YOUTUBE_ID",
+      "sameAs": "https://www.youtube.com/watch?v=YOUTUBE_ID",
+      "uploadDate": "UPLOAD_DATE",
+      "duration": "PT30S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which 360 files can it convert?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": ".insv and .osv recordings. GoPro .360 files play as filmed, but cannot be made into a 360 or normal video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My camera saved two files for one recording. Which one do I open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Either one. Some cameras save one file for each lens. Keep both in the same folder, with the names the camera gave them, and the app puts them together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the view move during the video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The direction and zoom you choose are used for the whole normal video. To look around while it plays, save a 360 video instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I see where the two lenses meet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The joins are softened, but you may still notice them, mostly on things close to the camera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does saving take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your PC and the length of the recording. Long 360 recordings can take much longer than their playing time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my video uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything is done on your PC."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">Turn a 360 recording into a normal video</h1>
+<p class="subtitle" style="margin-top:0.5rem;">Open .insv and .osv files on Windows, choose the view, save an MP4</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>In short:</strong> 360 cameras save <code>.insv</code> or <code>.osv</code> files that most players show as two round pictures, or not at all. In CCTV Converter, open <strong>360 view</strong>, drag to the view you want and save it as a normal MP4 that plays anywhere. The 360 view needs Pro.</p>
+
+<figure style="margin:1rem 0 1.2rem;"><img src="/cctvconverter/img/v31-360-view.webp" alt="The 360 view in CCTV Converter: a woodland path with buttons for Front, Right, Rear, Left and Reset" width="976" height="518" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">1. Drag the picture to look around.</figcaption></figure>
+<figure style="margin:1rem 0 1.2rem;"><img src="/cctvconverter/img/v31-360-normal-video.webp" alt="The normal flat video saved from the same 360 recording: a woodland path between two trees" width="1920" height="1080" loading="lazy" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">2. The normal video, saved from the same recording.</figcaption></figure>
+<p style="font-size:0.85rem;">360 footage: Phil Wilkes and Cecilia Chavana-Bryant, SCATTER project, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, <a href="https://zenodo.org/records/12543267" rel="noopener" target="_blank">zenodo.org/records/12543267</a> (edited).</p>
+
+<h2>What you can do <span class="way-tag">Pro</span></h2>
+<ul>
+<li><strong>Look anywhere:</strong> drag the picture, or jump to front, right, rear or left.</li>
+<li><strong>Straighten and zoom</strong> until the picture looks right.</li>
+<li><strong>Save a normal video:</strong> a flat 1920 × 1080 MP4 for any phone, PC or video editor.</li>
+<li><strong>Save a 360 video:</strong> players that support 360 let people look around for themselves.</li>
+</ul>
+
+<h2>How to use it</h2>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store and choose the folder with your 360 recordings.</li>
+<li>Open the recording's menu (the three dots, <strong>⋯</strong>) and choose <strong>360 view</strong>.</li>
+<li>Drag to the view you want. Use <strong>Straighten</strong>, <strong>Zoom</strong> and <strong>Moment</strong> to check it.</li>
+<li>Press <strong>Save normal video</strong> or <strong>Save 360° video</strong>.</li>
+</ol>
+<p>In the free trial you can play your 360 files as filmed. <a href="/cctvconverter/#pro">See the Pro plans</a>.</p>
+
+<h2>See it in 30 seconds</h2>
+<div class="yt-frame" data-video="YOUTUBE_ID" style="width:100%; position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:#000;"><button type="button" class="yt-play" aria-label="Play: CCTV Converter advert, 30 seconds (YouTube)" style="position:absolute; top:0; left:0; width:100%; height:100%; padding:0; border:0; cursor:pointer; background:#000;"><img src="/cctvconverter/video/cctv-advert.jpg" alt="" width="1920" height="1080" loading="lazy" style="width:100%; height:100%; object-fit:cover; display:block;"/><span aria-hidden="true" style="position:absolute; left:50%; top:50%; width:84px; height:84px; margin:-42px 0 0 -42px; border-radius:50%; background:rgba(0,0,0,.65); box-shadow:inset 0 0 0 3px #fff;"><span style="position:absolute; left:33px; top:25px; border-style:solid; border-width:17px 0 17px 28px; border-color:transparent transparent transparent #fff;"></span></span></button></div><script>document.querySelectorAll(".yt-frame").forEach(function(f){f.querySelector(".yt-play").addEventListener("click",function(){var p=document.createElement("iframe");p.src="https://www.youtube-nocookie.com/embed/"+f.getAttribute("data-video")+"?autoplay=1&rel=0";p.title="CCTV Converter advert";p.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";p.allowFullscreen=true;p.style.cssText="position:absolute;top:0;left:0;width:100%;height:100%;border:0;";while(f.firstChild)f.removeChild(f.firstChild);f.appendChild(p);});});</script>
+<p style="font-size:0.85rem; margin-top:0.5rem;">Music, no voice. The action scenes are AI-generated. The app footage is real; the 360 dragging is sped up. 360 footage: Phil Wilkes and Cecilia Chavana-Bryant, SCATTER project, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, <a href="https://zenodo.org/records/12543267" rel="noopener" target="_blank">zenodo.org/records/12543267</a> (edited).</p>
+<div style="text-align:center; margin:2rem 0;"><div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div><p style="font-size:0.9rem; margin-top:0.6rem;">Try it free: 30 days or 3 conversions, whichever comes first. No account needed, no ads.</p></div>
+
+<h2>Questions</h2>
+<p class="faq-q">Which 360 files can it convert?</p>
+<p><code>.insv</code> and <code>.osv</code> recordings. GoPro <code>.360</code> files play as filmed, but cannot be made into a 360 or normal video.</p>
+<p class="faq-q">My camera saved two files for one recording. Which one do I open?</p>
+<p>Either one. Some cameras save one file for each lens. Keep both in the same folder, with the names the camera gave them, and the app puts them together.</p>
+<p class="faq-q">Can the view move during the video?</p>
+<p>No. The direction and zoom you choose are used for the whole normal video. To look around while it plays, save a 360 video instead.</p>
+<p class="faq-q">Will I see where the two lenses meet?</p>
+<p>The joins are softened, but you may still notice them, mostly on things close to the camera.</p>
+<p class="faq-q">How long does saving take?</p>
+<p>It depends on your PC and the length of the recording. Long 360 recordings can take much longer than their playing time.</p>
+<p class="faq-q">Is my video uploaded?</p>
+<p>No. Everything is done on your PC.</p>
+
+<p>Also from this app: <a href="/cctvconverter/dashcam-viewer/">front and rear dashcam video with speed and route</a>.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software Ltd. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashcam Viewer for Windows: Front, Rear, Speed and Route</title>
+<meta content="Watch front and rear dashcam video together on your PC, with speed, a speed graph and the route from the GPS. Works with many dashcams and GoPro. Free trial." name="description"/>
+<link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
+<link href="/style.css?v=2" rel="stylesheet"/>
+<link rel="canonical" href="https://davidarthur.app/cctvconverter/dashcam-viewer/">
+<meta property="og:title" content="See your whole drive: front, rear, speed and route"/>
+<meta property="og:description" content="Front and rear together, with speed and route, on your Windows PC."/>
+<meta property="og:image" content="https://davidarthur.app/cctvconverter/img/v31-dashcam-view.webp"/>
+<meta property="og:url" content="https://davidarthur.app/cctvconverter/dashcam-viewer/"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "name": "CCTV Converter: action cam, 360 and dashcam video on your PC",
+      "description": "A 30-second look at the dashcam view and the 360 view in CCTV Converter for Windows.",
+      "thumbnailUrl": "https://davidarthur.app/cctvconverter/video/cctv-advert.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YOUTUBE_ID",
+      "sameAs": "https://www.youtube.com/watch?v=YOUTUBE_ID",
+      "uploadDate": "UPLOAD_DATE",
+      "duration": "PT30S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which cameras does the speed and route work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many dashcams, and GoPro cameras that record GPS. We have tested it with Nextbase and GoPro recordings. Some cameras store GPS in a way the app cannot read yet: the recording still plays, and the view says there is no GPS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My camera has no GPS. Can I still use the dashcam view?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you have a front and a rear recording. They play side by side, without the speed and route."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The rear camera is missing. Why?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the front and rear files in the same folder, with the names the camera gave them. The app matches the two by name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my footage or location uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The recording and its GPS are read on your PC. Only when you press Open in Maps does your browser open that one position on OpenStreetMap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it show my position live while I drive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is for watching recordings afterwards."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
+        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
+        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+        .guide ol, .guide ul { padding-left: 1.4rem; }
+        .guide li { margin-bottom: 0.45rem; }
+        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
+        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
+        .guide pre code { background: none; border: none; padding: 0; }
+        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
+        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+        .way h3 { margin-top: 0; }
+        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
+        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
+        .guide .faq-q + p { margin-top: 0; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<!-- Navigation -->
+<nav aria-label="Main navigation" class="nav">
+<div class="nav-inner">
+<a class="nav-brand" href="/">
+<img alt="David Arthur Software" src="/logo-nav.png"/>
+            David Arthur Software
+        </a>
+<button aria-label="Menu" class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')"><span></span><span></span><span></span></button>
+<ul class="nav-links">
+<li><a data-i18n="nav.home" href="/">Home</a></li>
+<li><a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a></li>
+<li><a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a></li>
+<li><a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a></li>
+<li><a data-i18n="footer.contact" href="/contact/">Contact</a></li>
+</ul>
+</div>
+</nav>
+<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
+<h1 class="hero" style="padding:0; margin:0;">See your whole drive: front, rear, speed and route</h1>
+<p class="subtitle" style="margin-top:0.5rem;">A dashcam viewer for Windows, built into CCTV Converter</p>
+</section>
+<section class="section" style="padding-top: 0.5rem;">
+<div class="guide">
+
+<p class="answer-box"><strong>In short:</strong> open your dashcam's memory card or folder in CCTV Converter and choose <strong>Dashcam view</strong>. Front and rear play side by side, with your speed, a speed graph and a line of the route. Watching is part of the free trial.</p>
+
+<figure style="margin:1rem 0 1.2rem;"><img src="/cctvconverter/img/v31-dashcam-view.webp" alt="Dashcam view in CCTV Converter: front and rear cameras, 42 mph, a route line and a speed graph" width="1366" height="596" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">The dashcam view, with a real recording.</figcaption></figure>
+
+<h2>What you see <span class="way-tag" style="background:none; border:1px solid var(--accent-light); color:var(--accent-light);">Free trial</span></h2>
+<ul>
+<li><strong>Front and rear together</strong>, playing in step. Swap them with one click.</li>
+<li><strong>Your speed</strong> on the picture, in mph or km/h.</li>
+<li><strong>A speed graph</strong> for the whole recording. Click it to jump to that moment.</li>
+<li><strong>The route</strong> as a line, and <strong>Open in Maps</strong> to see the position on a map in your browser.</li>
+<li><strong>The details:</strong> date and time, position, direction, distance so far, top speed and average speed. Height and satellites too, when the camera records them.</li>
+</ul>
+
+<h2>What you can save</h2>
+<ul>
+<li><strong>MP4 with the GPS kept</strong> <span class="way-tag" style="background:none; border:1px solid var(--accent-light); color:var(--accent-light);">Free trial</span><br/>Convert a recording and its speed and route are still there when you open the new file in the dashcam view. The trial includes 3 conversions; Pro has no limit.</li>
+<li><strong>Front + rear as one video</strong> <span class="way-tag">Pro</span><br/>The rear camera sits in the corner of the front picture.</li>
+<li><strong>The route as a GPX file</strong> <span class="way-tag">Pro</span><br/>For Google Earth and most map apps.</li>
+</ul>
+
+<h2>See it in 30 seconds</h2>
+<div class="yt-frame" data-video="YOUTUBE_ID" style="width:100%; position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:#000;"><button type="button" class="yt-play" aria-label="Play: CCTV Converter advert, 30 seconds (YouTube)" style="position:absolute; top:0; left:0; width:100%; height:100%; padding:0; border:0; cursor:pointer; background:#000;"><img src="/cctvconverter/video/cctv-advert.jpg" alt="" width="1920" height="1080" loading="lazy" style="width:100%; height:100%; object-fit:cover; display:block;"/><span aria-hidden="true" style="position:absolute; left:50%; top:50%; width:84px; height:84px; margin:-42px 0 0 -42px; border-radius:50%; background:rgba(0,0,0,.65); box-shadow:inset 0 0 0 3px #fff;"><span style="position:absolute; left:33px; top:25px; border-style:solid; border-width:17px 0 17px 28px; border-color:transparent transparent transparent #fff;"></span></span></button></div><script>document.querySelectorAll(".yt-frame").forEach(function(f){f.querySelector(".yt-play").addEventListener("click",function(){var p=document.createElement("iframe");p.src="https://www.youtube-nocookie.com/embed/"+f.getAttribute("data-video")+"?autoplay=1&rel=0";p.title="CCTV Converter advert";p.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";p.allowFullscreen=true;p.style.cssText="position:absolute;top:0;left:0;width:100%;height:100%;border:0;";while(f.firstChild)f.removeChild(f.firstChild);f.appendChild(p);});});</script>
+<p style="font-size:0.85rem; margin-top:0.5rem;">Music, no voice. The action scenes are AI-generated. The app footage is real; the 360 dragging is sped up. 360 footage: Phil Wilkes and Cecilia Chavana-Bryant, SCATTER project, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, <a href="https://zenodo.org/records/12543267" rel="noopener" target="_blank">zenodo.org/records/12543267</a> (edited).</p>
+
+<h2>How to use it</h2>
+<ol>
+<li>Install <strong>CCTV Converter</strong> from the Microsoft Store.</li>
+<li>Choose the folder with your recordings, or drop it onto the window.</li>
+<li>Press <strong>Dashcam view</strong> on a recording. The button appears when the app finds GPS, or a front and rear pair.</li>
+</ol>
+<div style="text-align:center; margin:2rem 0;"><div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div><p style="font-size:0.9rem; margin-top:0.6rem;">Try it free: 30 days or 3 conversions, whichever comes first. No account needed, no ads.</p></div>
+
+<h2 id="action-cameras">GoPro and other action cameras</h2>
+<p>If your GoPro recorded GPS, its videos open in the same view, so you can see the speed and route of a ride, a run or a day on the slopes. Convert to MP4 and the GPS stays in.</p>
+<p>Filmed in 360? See <a href="/cctvconverter/360-video-to-normal-video/">how to turn a 360 recording into a normal video</a>.</p>
+
+<h2>Questions</h2>
+<p class="faq-q">Which cameras does the speed and route work with?</p>
+<p>Many dashcams, and GoPro cameras that record GPS. We have tested it with Nextbase and GoPro recordings. Some cameras store GPS in a way the app cannot read yet: the recording still plays, and the view says there is no GPS.</p>
+<p class="faq-q">My camera has no GPS. Can I still use the dashcam view?</p>
+<p>Yes, if you have a front and a rear recording. They play side by side, without the speed and route.</p>
+<p class="faq-q">The rear camera is missing. Why?</p>
+<p>Keep the front and rear files in the same folder, with the names the camera gave them. The app matches the two by name.</p>
+<p class="faq-q">Is my footage or location uploaded?</p>
+<p>No. The recording and its GPS are read on your PC. Only when you press <strong>Open in Maps</strong> does your browser open that one position on OpenStreetMap.</p>
+<p class="faq-q">Does it show my position live while I drive?</p>
+<p>No. It is for watching recordings afterwards.</p>
+
+<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
+<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-links">
+<a href="/about/" data-i18n="footer.about">About us</a>
+<a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a>
+<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
+<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
+<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
+<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
+<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
+<a data-i18n="footer.press" href="/press/">Press Kit</a>
+<a data-i18n="footer.contact" href="/contact/">Contact</a>
+</div>
+<p class="footer-company">© 2026 David Arthur Software Ltd. All rights reserved.</p>
+</div>
+</footer>
+<script src="/i18n.js"></script>
+<script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
