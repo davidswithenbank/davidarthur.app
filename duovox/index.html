@@ -182,7 +182,7 @@
         document.querySelectorAll('.video-frame').forEach(function (frame) {
         frame.querySelector('.video-play').addEventListener('click', function () {
             var player = document.createElement('iframe');
-            player.src = 'https://www.youtube-nocookie.com/embed/' + frame.getAttribute('data-video') + '?autoplay=1&rel=0';
+            player.src = 'https://www.youtube-nocookie.com/embed/' + frame.getAttribute('data-video') + '?autoplay=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
             player.title = document.getElementById('demo-title').textContent;
             player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
             player.allowFullscreen = true;
@@ -976,5 +976,6 @@
 <script src="https://duovox.net/quickbuy.js?v=8" defer></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
 <script src="/store-click.js" defer></script>
+<script src="/yt-captions.js" defer></script>
 </body>
 </html>

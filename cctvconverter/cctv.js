@@ -4,7 +4,7 @@
         var b = f.querySelector('.yt-play'); if (!b) return;
         b.addEventListener('click', function () {
             var p = document.createElement('iframe');
-            p.src = 'https://www.youtube-nocookie.com/embed/' + f.getAttribute('data-video') + '?autoplay=1&rel=0';
+            p.src = 'https://www.youtube-nocookie.com/embed/' + f.getAttribute('data-video') + '?autoplay=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
             p.title = 'CCTV Converter video'; p.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; p.allowFullscreen = true;
             while (f.firstChild) f.removeChild(f.firstChild);
             f.appendChild(p);
