@@ -2023,5 +2023,7 @@
   "cctv.r.03aba891": "Dans votre langue",
   "cctv.r.f85afa41": "L'application est disponible en 16 langues, choisit la vôtre depuis Windows et change de langue en un clic.",
   "cctv.r.6eb80e28": "Anglais, indonésien, vietnamien, thaï, filipino, chinois (simplifié), japonais, coréen, espagnol, portugais, français, allemand, russe, turc, ukrainien et arabe.",
-  "cctv.r.d4eb0088": "Image par image, de 0,5× à 8×, en plein écran, avec un bouton qui éclaircit les séquences sombres."
+  "cctv.r.d4eb0088": "Image par image, de 0,5× à 8×, en plein écran, avec un bouton qui éclaircit les séquences sombres.",
+  "cctv.r.0522d872": "CCTV Converter : ouvrez, corrigez et partagez vos séquences",
+  "cctv.r.5042fe19": "Ouvrez les enregistrements DVR Hikvision, Dahua, Xiongmai et autres (.264, .265, .dav, .ps), et convertissez-les en MP4."
 }

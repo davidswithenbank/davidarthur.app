@@ -2023,5 +2023,7 @@
   "cctv.r.03aba891": "W Twoim języku",
   "cctv.r.f85afa41": "Aplikacja obsługuje 16 języków, wybiera Twój na podstawie ustawień Windows i pozwala go zmienić jednym kliknięciem.",
   "cctv.r.6eb80e28": "Angielski, indonezyjski, wietnamski, tajski, filipiński, chiński (uproszczony), japoński, koreański, hiszpański, portugalski, francuski, niemiecki, rosyjski, turecki, ukraiński i arabski.",
-  "cctv.r.d4eb0088": "Klatka po klatce, od 0,5× do 8×, pełny ekran i przycisk rozjaśniający ciemne nagrania."
+  "cctv.r.d4eb0088": "Klatka po klatce, od 0,5× do 8×, pełny ekran i przycisk rozjaśniający ciemne nagrania.",
+  "cctv.r.0522d872": "CCTV Converter: otwieraj, poprawiaj i udostępniaj swoje nagrania",
+  "cctv.r.5042fe19": "Otwieraj nagrania z rejestratorów DVR Hikvision, Dahua, Xiongmai i innych (.264, .265, .dav, .ps) oraz zamieniaj je na MP4."
 }
