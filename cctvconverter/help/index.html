@@ -8,18 +8,7 @@
 <meta content="User guide and FAQ for CCTV Converter: converting Chinese CCTV files, the built-in editor, multi-camera sync view, motion highlights, watch-folder mode, keyboard shortcuts and troubleshooting." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
-<style>
-        .legal h2 { margin-top: 2.2rem; }
-        .legal h3 { margin-top: 1.4rem; }
-        .toc { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem; }
-        .toc ul { columns: 2; margin: 0.5rem 0 0; padding-left: 1.1rem; }
-        .toc a { color: var(--accent-light); }
-        .kbd-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
-        .kbd-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
-        .kbd-table td:first-child { white-space: nowrap; width: 130px; }
-        kbd { background: var(--bg-card); border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 6px; padding: 2px 8px; font-family: inherit; font-size: 0.85rem; color: var(--text-primary); }
-        @media (max-width: 700px) { .toc ul { columns: 1; } }
-    </style>
+<link href="/cctvconverter/cctv.css?v=1" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/help/">
 <script type="application/ld+json">
 {
@@ -50,9 +39,8 @@
 }
 </script>
 </head>
-<body>
+<body class="cv">
 <a class="skip-link" href="#main-content">Skip to content</a>
-<!-- Navigation -->
 <nav aria-label="Main navigation" class="nav">
 <div class="nav-inner">
 <a class="nav-brand" href="/">
@@ -69,6 +57,7 @@
 </ul>
 </div>
 </nav>
+<div class="c-sub"><div class="c-w"><b><img src="/cctvconverter/img/s-icon.webp" alt="" width="30" height="30">CCTV Converter</b><nav aria-label="CCTV Converter"><a href="/cctvconverter/" data-i18n-html="cctv.r.0efc2e6b">Overview</a><a href="/cctvconverter/convert-cctv-footage-to-mp4/" data-i18n-html="cctv.r.d817326d">CCTV &amp; DVR</a><a href="/cctvconverter/dashcam-viewer/" data-i18n-html="cctv.r.80b99136">Dashcam &amp; GoPro</a><a href="/cctvconverter/360-video-to-normal-video/" data-i18n-html="cctv.r.1aa7da6b">360 video</a><a href="/cctvconverter/features/" data-i18n-html="cctv.home.43">Features</a><a href="/cctvconverter/#pro" data-i18n-html="cctv.r.3f6ef31c">Prices</a><a href="/cctvconverter/help/" aria-current="page" data-i18n-html="cctv.r.c47ae153">Help</a></nav><a class="c-get" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" target="_blank" rel="noopener" data-i18n-html="cctv.r.c0b6597f">Try it free</a></div></div>
 <main class="legal" id="main-content">
 <h1 data-i18n-html="cctv.help.1">CCTV Converter — Help &amp; User Guide</h1>
 <p data-i18n-html="cctv.help.2">Everything you need to get the most out of CCTV Converter. Looking for the app? <a href="/cctvconverter/">Back to the CCTV Converter page →</a></p>
@@ -94,7 +83,7 @@
 </div>
 <span id="video"></span>
 <h2 data-i18n-html="cctv.help.14" id="getting-started">Getting started</h2>
-<div style="margin:0 0 .4rem;"><div class="yt-frame" data-video="nADGWi69oiM" style="width:100%; position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:#000;"><button type="button" class="yt-play" aria-label="Play: CCTV Converter getting started (YouTube)" style="position:absolute; top:0; left:0; width:100%; height:100%; padding:0; border:0; cursor:pointer; background:#000;"><img src="/cctvconverter/video/getting-started.jpg" alt="" width="1920" height="1080" loading="lazy" style="width:100%; height:100%; object-fit:cover; display:block;"/><span aria-hidden="true" style="position:absolute; left:50%; top:50%; width:84px; height:84px; margin:-42px 0 0 -42px; border-radius:50%; background:rgba(0,0,0,.65); box-shadow:inset 0 0 0 3px #fff;"><span style="position:absolute; left:33px; top:25px; border-style:solid; border-width:17px 0 17px 28px; border-color:transparent transparent transparent #fff;"></span></span></button></div><script>document.querySelectorAll(".yt-frame").forEach(function(f){f.querySelector(".yt-play").addEventListener("click",function(){var p=document.createElement("iframe");p.src="https://www.youtube-nocookie.com/embed/"+f.getAttribute("data-video")+"?autoplay=1&rel=0";p.title="CCTV Converter: getting started";p.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";p.allowFullscreen=true;p.style.cssText="position:absolute;top:0;left:0;width:100%;height:100%;border:0;";while(f.firstChild)f.removeChild(f.firstChild);f.appendChild(p);});});</script></div>
+<div style="margin:0 0 .4rem;"><div class="yt-frame" data-video="nADGWi69oiM"><button type="button" class="yt-play" aria-label="Play: CCTV Converter getting started (YouTube)"><img src="/cctvconverter/video/getting-started.jpg" alt="" width="1920" height="1080" loading="lazy" style="width:100%; height:100%; object-fit:cover; display:block;"/><i aria-hidden="true"></i></button></div></div>
 <p data-i18n-html="cctv.help.131" style="font-size:.9em; opacity:.8; margin-top:0;">The whole app in 3&frac12; minutes: opening your recordings, playing them, converting to MP4, fixing the speed and the Pro tools. In English with captions. The presenters and voices are AI-generated; the app is real.</p><p style="font-size:.9em; opacity:.8; margin-top:0;"><span data-i18n="dvx.video.note">Plays from YouTube.</span> <a href="https://youtu.be/nADGWi69oiM" data-i18n="dvx.video.link">Watch on YouTube</a> &middot; <a href="/cctvconverter/video/getting-started.mp4?v=2" download="">MP4 (47 MB)</a></p>
 <p data-i18n-html="cctv.help.15">Install from the <a href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank">Microsoft Store</a> and launch the app. Then:</p>
 <ol>
@@ -229,25 +218,10 @@
 <p data-i18n-html="cctv.help.65">Each time it starts, the app checks whether a newer version is available. You can skip an optional update; a required update installs by itself, and the app closes and reopens when it is done. The Microsoft Store edition also updates through the Store. You can choose <em>About → Check for updates</em> at any time. Apart from this and, for CCTV Converter Pro, purchases you start and licence checks, the app makes no network requests; see the <a href="/cctvconverter/privacy/">Privacy Policy</a> for details.</p>
 <p data-i18n-html="cctv.help.66">Still stuck? Email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a> and we'll help.</p>
 </main>
-<!-- Footer -->
-<footer class="footer">
-<div class="footer-inner">
-<div class="footer-links">
-<a href="/about/" data-i18n="footer.about">About us</a>
-<a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a>
-<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
-<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
-<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
-<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
-<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
-<a data-i18n="footer.press" href="/press/">Press Kit</a>
-<a data-i18n="footer.contact" href="/contact/">Contact</a>
-</div>
-<p class="footer-company">© 2026 David Arthur Software Ltd. All rights reserved.</p>
-</div>
-</footer>
+<footer class="c-foot"><div class="c-w"><div><h2>CCTV Converter</h2><a href="/cctvconverter/features/" data-i18n-html="cctv.home.43">Features</a><a href="/cctvconverter/#pro" data-i18n-html="cctv.r.3f6ef31c">Prices</a><a href="/cctvconverter/help/" data-i18n-html="cctv.r.40ccbfc7">User guide and videos</a><a href="/cctvconverter/faq/" data-i18n-html="cctv.home.128">Questions</a></div><div><h2 data-i18n-html="cctv.r.99f83e74">How to</h2><a href="/cctvconverter/how-to-play-264-files/" data-i18n-html="cctv.help.122">Play .264 files</a><a href="/cctvconverter/how-to-play-dav-files/" data-i18n-html="cctv.help.123">Play Dahua .dav files</a><a href="/cctvconverter/how-to-play-hikvision-files/" data-i18n-html="cctv.help.126">Play Hikvision files</a><a href="/cctvconverter/blur-faces-in-cctv-footage/" data-i18n-html="cctv.r.b0877359">Blur faces and plates</a><a href="/cctvconverter/fix-cctv-footage-playing-too-fast/" data-i18n-html="cctv.r.aeebdb73">Fix the playing speed</a></div><div><h2 data-i18n-html="cctv.r.7a199499">Company</h2><a href="/about/" data-i18n="footer.about">About us</a><a href="/contact/" data-i18n="footer.contact">Contact</a><a href="/press/" data-i18n="footer.press">Press Kit</a><a href="/cctvconverter/privacy/" data-i18n="footer.privacy">Privacy Policy</a><a href="/cctvconverter/terms/" data-i18n="footer.terms">Terms of Service</a><a href="/refunds/" data-i18n="footer.refunds">Refunds</a></div><p>© 2026 David Arthur Software Ltd. All rights reserved.</p></div></footer>
 <script src="/i18n.js"></script>
-<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
+<script src="/cctvconverter/cctv.js?v=1" defer></script>
 <script src="/store-click.js" defer></script>
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

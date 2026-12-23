@@ -8,6 +8,7 @@
 <meta content="Open an .insv or .osv 360 recording on your PC, drag to choose the view, straighten and zoom, then save a normal flat MP4 or a 360 video. For Windows." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
+<link href="/cctvconverter/cctv.css?v=1" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/360-video-to-normal-video/">
 <meta property="og:title" content="Turn a 360 recording into a normal video"/>
 <meta property="og:description" content="Drag to look around, then save a normal video from an .insv or .osv recording."/>
@@ -59,7 +60,7 @@
           "name": "Will I see where the two lenses meet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The joins are softened, but you may still notice them, mostly on things close to the camera."
+            "text": "The app lines up the two lenses and softens the join, but you may still notice it. Things very close to the camera can look doubled or bent."
           }
         },
         {
@@ -83,26 +84,9 @@
   ]
 }
 </script>
-<style>
-        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
-        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
-        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
-        .guide ol, .guide ul { padding-left: 1.4rem; }
-        .guide li { margin-bottom: 0.45rem; }
-        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
-        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
-        .guide pre code { background: none; border: none; padding: 0; }
-        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
-        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
-        .way h3 { margin-top: 0; }
-        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
-        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
-        .guide .faq-q + p { margin-top: 0; }
-    </style>
 </head>
-<body>
+<body class="cv">
 <a class="skip-link" href="#main-content">Skip to content</a>
-<!-- Navigation -->
 <nav aria-label="Main navigation" class="nav">
 <div class="nav-inner">
 <a class="nav-brand" href="/">
@@ -119,89 +103,19 @@
 </ul>
 </div>
 </nav>
-<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
-<h1 class="hero" style="padding:0; margin:0;">Turn a 360 recording into a normal video</h1>
-<p class="subtitle" style="margin-top:0.5rem;">Open .insv and .osv files on Windows, choose the view, save an MP4</p>
-</section>
-<section class="section" style="padding-top: 0.5rem;">
-<div class="guide">
-
-<p class="answer-box"><strong>In short:</strong> 360 cameras save <code>.insv</code> or <code>.osv</code> files that most players show as two round pictures, or not at all. In CCTV Converter, open <strong>360 view</strong>, drag to the view you want and save it as a normal MP4 that plays anywhere. The 360 view needs Pro.</p>
-
-<figure style="margin:1rem 0 1.2rem;"><img src="/cctvconverter/img/v31-360-view.webp" alt="The 360 view in CCTV Converter: a woodland path with buttons for Front, Right, Rear, Left and Reset" width="976" height="518" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">1. Drag the picture to look around.</figcaption></figure>
-<figure style="margin:1rem 0 1.2rem;"><img src="/cctvconverter/img/v31-360-normal-video.webp" alt="The normal flat video saved from the same 360 recording: a woodland path between two trees" width="1920" height="1080" loading="lazy" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">2. The normal video, saved from the same recording.</figcaption></figure>
-<p style="font-size:0.85rem;">360 footage: Phil Wilkes and Cecilia Chavana-Bryant, SCATTER project, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, <a href="https://zenodo.org/records/12543267" rel="noopener" target="_blank">zenodo.org/records/12543267</a> (edited).</p>
-
-<h2>What you can do <span class="way-tag">Pro</span></h2>
-<ul>
-<li><strong>Look anywhere:</strong> drag the picture, or jump to front, right, rear or left.</li>
-<li><strong>Straighten and zoom</strong> until the picture looks right.</li>
-<li><strong>Save a normal video:</strong> a flat 1920 × 1080 MP4 for any phone, PC or video editor.</li>
-<li><strong>Save a 360 video:</strong> players that support 360 let people look around for themselves.</li>
-</ul>
-
-<h2>Line up the two lenses <span class="way-tag">New in 3.2</span></h2>
-<p>A 360 camera films with two lenses, and the app joins the two pictures. Choose how under <strong>Lens join</strong>:</p>
-<ul>
-<li><strong>Automatic:</strong> lines up the two lenses for you. Best for most videos.</li>
-<li><strong>Adjust by hand:</strong> move a slider until the object at the join looks right.</li>
-<li><strong>Bend to match:</strong> bends the pictures so they meet at the join. Saving takes longer, and very close objects can look bent.</li>
-</ul>
-<p>Hold <strong>Hold to compare</strong> to see the picture before the lenses were lined up, or press <strong>Preview 3 seconds</strong> to watch a short moving sample before you save.</p>
-
-<h2>How to use it</h2>
-<ol>
-<li>Install <strong>CCTV Converter</strong> from the Microsoft Store and choose the folder with your 360 recordings.</li>
-<li>Open the recording's menu (the three dots, <strong>⋯</strong>) and choose <strong>360 view</strong>.</li>
-<li>Drag to the view you want. Use <strong>Straighten</strong>, <strong>Zoom</strong> and <strong>Moment</strong> to check it.</li>
-<li>If something looks doubled where the two lenses meet, try another <strong>Lens join</strong>.</li>
-<li>Press <strong>Save normal video</strong> or <strong>Save 360° video</strong>.</li>
-</ol>
-<p>In the free trial you can play your 360 files as filmed. <a href="/cctvconverter/#pro">See the Pro plans</a>.</p>
-
-<h2>See it in action</h2>
-<div class="yt-frame" data-video="Jk90T7mwgDs" style="width:100%; position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:#000;"><button type="button" class="yt-play" aria-label="Play: the 360 view, 37 seconds (YouTube)" style="position:absolute; top:0; left:0; width:100%; height:100%; padding:0; border:0; cursor:pointer; background:#000;"><img src="/cctvconverter/video/cctv-360.jpg" alt="" width="1280" height="720" loading="lazy" style="width:100%; height:100%; object-fit:cover; display:block;"/><span aria-hidden="true" style="position:absolute; left:50%; top:50%; width:84px; height:84px; margin:-42px 0 0 -42px; border-radius:50%; background:rgba(0,0,0,.65); box-shadow:inset 0 0 0 3px #fff;"><span style="position:absolute; left:33px; top:25px; border-style:solid; border-width:17px 0 17px 28px; border-color:transparent transparent transparent #fff;"></span></span></button></div><script>document.querySelectorAll(".yt-frame").forEach(function(f){f.querySelector(".yt-play").addEventListener("click",function(){var p=document.createElement("iframe");p.src="https://www.youtube-nocookie.com/embed/"+f.getAttribute("data-video")+"?autoplay=1&rel=0";p.title="CCTV Converter video";p.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";p.allowFullscreen=true;p.style.cssText="position:absolute;top:0;left:0;width:100%;height:100%;border:0;";while(f.firstChild)f.removeChild(f.firstChild);f.appendChild(p);});});</script>
-<p style="font-size:0.85rem; margin-top:0.5rem;">360 footage: Bertel, Yuan, Lindroos and Richardt, University of Bath, <a href="https://doi.org/10.15125/BATH-00948" rel="noopener" target="_blank">doi.org/10.15125/BATH-00948</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, edited.</p>
-<div style="text-align:center; margin:2rem 0;"><div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div><p style="font-size:0.9rem; margin-top:0.6rem;">Try it free: 30 days or 3 conversions, whichever comes first. No account needed, no ads.</p></div>
-
-<h2>Questions</h2>
-<p class="faq-q">Which 360 files can it convert?</p>
-<p><code>.insv</code> and <code>.osv</code> recordings. Single-file Insta360 ONE X recordings open the right way up and level, with the two lenses lined up. GoPro <code>.360</code> files play as filmed, but cannot be made into a 360 or normal video.</p>
-<p class="faq-q">My camera saved two files for one recording. Which one do I open?</p>
-<p>Either one. Some cameras save one file for each lens. Keep both in the same folder, with the names the camera gave them, and the app puts them together.</p>
-<p class="faq-q">Can the view move during the video?</p>
-<p>No. The direction and zoom you choose are used for the whole normal video. To look around while it plays, save a 360 video instead.</p>
-<p class="faq-q">Will I see where the two lenses meet?</p>
-<p>The app lines up the two lenses and softens the join, but you may still notice it. Things very close to the camera can look doubled or bent.</p>
-<p class="faq-q">How long does saving take?</p>
-<p>It depends on your PC and the length of the recording. Long 360 recordings can take much longer than their playing time.</p>
-<p class="faq-q">Is my video uploaded?</p>
-<p>No. Everything is done on your PC.</p>
-
-<p>Also from this app: <a href="/cctvconverter/dashcam-viewer/">front and rear dashcam video with speed and route</a>.</p>
-
-<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
-<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
-</div>
-</section>
-
-<footer class="footer">
-<div class="footer-inner">
-<div class="footer-links">
-<a href="/about/" data-i18n="footer.about">About us</a>
-<a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a>
-<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
-<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
-<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
-<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
-<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
-<a data-i18n="footer.press" href="/press/">Press Kit</a>
-<a data-i18n="footer.contact" href="/contact/">Contact</a>
-</div>
-<p class="footer-company">© 2026 David Arthur Software Ltd. All rights reserved.</p>
-</div>
-</footer>
+<div class="c-sub"><div class="c-w"><b><img src="/cctvconverter/img/s-icon.webp" alt="" width="30" height="30">CCTV Converter</b><nav aria-label="CCTV Converter"><a href="/cctvconverter/" data-i18n-html="cctv.r.0efc2e6b">Overview</a><a href="/cctvconverter/convert-cctv-footage-to-mp4/" data-i18n-html="cctv.r.d817326d">CCTV &amp; DVR</a><a href="/cctvconverter/dashcam-viewer/" data-i18n-html="cctv.r.80b99136">Dashcam &amp; GoPro</a><a href="/cctvconverter/360-video-to-normal-video/" aria-current="page" data-i18n-html="cctv.r.1aa7da6b">360 video</a><a href="/cctvconverter/features/" data-i18n-html="cctv.home.43">Features</a><a href="/cctvconverter/#pro" data-i18n-html="cctv.r.3f6ef31c">Prices</a><a href="/cctvconverter/help/" data-i18n-html="cctv.r.c47ae153">Help</a></nav><a class="c-get" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" target="_blank" rel="noopener" data-i18n-html="cctv.r.c0b6597f">Try it free</a></div></div>
+<main class="c-page" id="main-content">
+<section class="c-hero"><div class="c-w"><div><h1 data-i18n-html="cctv.r.6d48a7b0">Turn a 360 recording into a normal video</h1><p data-i18n-html="cctv.r.333cfce7">Most players show an .insv or .osv file as two round pictures, or not at all. Open it in CCTV Converter, drag to the view you want and save an MP4 that plays anywhere.</p><div class="c-cta"><a class="c-store store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img alt="Get it from Microsoft Store" height="52" src="/img/badges/microsoft-store-badge.svg" width="190"/></a><a class="c-btn" data-i18n-html="cctv.r.b349c1e7" href="/cctvconverter/#pro">See prices</a></div><small data-i18n-html="cctv.r.d93f75cd">The 360 view needs Pro. In the free trial you can play your 360 files as filmed.</small></div><div><div class="yt-frame" data-video="Jk90T7mwgDs"><button aria-label="Play: the 360 view, 37 seconds (YouTube)" class="yt-play" type="button"><img alt="" height="720" loading="lazy" src="/cctvconverter/img/s-p-360.webp" width="1280"/><i aria-hidden="true"></i></button></div><p class="c-credit">360 footage: Bertel, Yuan, Lindroos and Richardt, University of Bath, <a href="https://doi.org/10.15125/BATH-00948" rel="noopener" target="_blank">doi.org/10.15125/BATH-00948</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, edited.</p></div></div></section>
+<section><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.460125e5">Look around first, then save</h2></div><div class="c-two"><div><img alt="The 360 view in CCTV Converter: a woodland path with buttons for Front, Right, Rear, Left and Reset" height="518" loading="lazy" src="/cctvconverter/img/s-v360.webp" width="976"/><p data-i18n-html="cctv.r.320b1edf">1. Drag the picture to look around.</p></div><div><img alt="The normal flat video saved from the same 360 recording: a woodland path between two trees" height="563" loading="lazy" src="/cctvconverter/img/s-flat.webp" width="1000"/><p data-i18n-html="cctv.r.acb86db9">2. The normal video, saved from the same recording.</p></div></div><p class="c-credit">360 footage: Phil Wilkes and Cecilia Chavana-Bryant, SCATTER project, <a href="https://zenodo.org/records/12543267" rel="noopener" target="_blank">zenodo.org/records/12543267</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a> (edited).</p></div></section>
+<section class="c-alt"><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.fb2dbad1">What you can do</h2></div><div class="c-tiles"><p data-i18n-html="cctv.r.4c8f6901"><b>Look anywhere</b>Drag the picture, or jump to front, right, rear or left.</p><p data-i18n-html="cctv.r.0a25e713"><b>Straighten and zoom</b>Level the picture and move in closer.</p><p data-i18n-html="cctv.r.55d8ee5d"><b>Save a normal video</b>A flat 1920 × 1080 MP4 for any phone, PC or video editor.</p><p data-i18n-html="cctv.r.82930536"><b>Save a 360 video</b>Players that support 360 let people look around for themselves.</p></div></div></section>
+<section><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.3a69e72b">Line up the two lenses</h2><p data-i18n-html="cctv.r.f88c83d9">A 360 camera films with two lenses, and the app joins the two pictures. Choose how under Lens join.</p></div><div class="c-three"><div class="c-card"><div><h3 data-i18n-html="cctv.r.ac9041e7">Automatic</h3><p data-i18n-html="cctv.r.677d8f6f">Lines up the two lenses for you. Best for most videos.</p></div></div><div class="c-card"><div><h3 data-i18n-html="cctv.r.16d8e6d7">Adjust by hand</h3><p data-i18n-html="cctv.r.d5f94650">Move a slider until the object at the join looks right.</p></div></div><div class="c-card"><div><h3 data-i18n-html="cctv.r.b36ff713">Bend to match</h3><p data-i18n-html="cctv.r.826c43a7">Bends the pictures so they meet at the join. Saving takes longer, and very close objects can look bent.</p></div></div></div><p class="c-credit c-c" data-i18n-html="cctv.r.9458bb96">Hold <strong>Hold to compare</strong> to see the picture before the lenses were lined up, or press <strong>Preview 3 seconds</strong> to watch a short moving sample before you save.</p></div></section>
+<section class="c-alt"><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.e13e18f3">How to use it</h2></div><ol class="c-three c-steps"><li><h3 data-i18n-html="cctv.r.6a44755c">Open the 360 view</h3><p data-i18n-html="cctv.r.50741ef7">Choose the folder with your 360 recordings, open the recording’s menu (<strong>⋯</strong>) and choose <strong>360 view</strong>.</p></li><li><h3 data-i18n-html="cctv.r.e08e0fbc">Choose the picture</h3><p data-i18n-html="cctv.r.65cc2203">Drag to the view you want, then use <strong>Straighten</strong>, <strong>Zoom</strong> and <strong>Moment</strong> to check it. If something looks doubled where the lenses meet, try another <strong>Lens join</strong>.</p></li><li><h3 data-i18n-html="cctv.r.01d23661">Save it</h3><p data-i18n-html="cctv.r.ff8a4920">Press <strong>Save normal video</strong> or <strong>Save 360° video</strong>.</p></li></ol></div></section>
+<section><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.home.128">Questions</h2></div><div class="c-qs"><details><summary data-i18n-html="cctv.r.5ec1b1a8">Which 360 files can it convert?</summary><p data-i18n-html="cctv.r.83ff4182"><code>.insv</code> and <code>.osv</code> recordings. Single-file Insta360 ONE X recordings open the right way up and level, with the two lenses lined up. GoPro <code>.360</code> files play as filmed, but cannot be made into a 360 or normal video.</p></details><details><summary data-i18n-html="cctv.r.12dbd1cf">My camera saved two files for one recording. Which one do I open?</summary><p data-i18n-html="cctv.r.6b8ee4ff">Either one. Some cameras save one file for each lens. Keep both in the same folder, with the names the camera gave them, and the app puts them together.</p></details><details><summary data-i18n-html="cctv.r.4b992475">Can the view move during the video?</summary><p data-i18n-html="cctv.r.9e1a7704">No. The direction and zoom you choose are used for the whole normal video. To look around while it plays, save a 360 video instead.</p></details><details><summary data-i18n-html="cctv.r.204333d8">Will I see where the two lenses meet?</summary><p data-i18n-html="cctv.r.b949f89a">The app lines up the two lenses and softens the join, but you may still notice it. Things very close to the camera can look doubled or bent.</p></details><details><summary data-i18n-html="cctv.r.b1a2c588">How long does saving take?</summary><p data-i18n-html="cctv.r.c82fa4f1">It depends on your PC and the length of the recording. Long 360 recordings can take much longer than their playing time.</p></details><details><summary data-i18n-html="cctv.r.aee699f5">Is my video uploaded?</summary><p data-i18n-html="cctv.r.9abcc643">No. Everything is done on your PC.</p></details></div><p class="c-mid"><a class="c-more" data-i18n-html="cctv.r.4b801d4a" href="/cctvconverter/dashcam-viewer/">Front and rear dashcam video with speed and route →</a></p></div></section>
+<section class="c-end" id="download"><div class="c-w"><h2 data-i18n-html="cctv.r.226c724b">Try it on your own footage</h2><p data-i18n-html="cctv.r.1a86dc62">30 days or 3 conversions, whichever comes first. No account needed, no ads.</p><a class="c-store store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img alt="Get it from Microsoft Store" height="52" loading="lazy" src="/img/badges/microsoft-store-badge.svg" width="190"/></a></div></section>
+</main>
+<footer class="c-foot"><div class="c-w"><div><h2>CCTV Converter</h2><a href="/cctvconverter/features/" data-i18n-html="cctv.home.43">Features</a><a href="/cctvconverter/#pro" data-i18n-html="cctv.r.3f6ef31c">Prices</a><a href="/cctvconverter/help/" data-i18n-html="cctv.r.40ccbfc7">User guide and videos</a><a href="/cctvconverter/faq/" data-i18n-html="cctv.home.128">Questions</a></div><div><h2 data-i18n-html="cctv.r.99f83e74">How to</h2><a href="/cctvconverter/how-to-play-264-files/" data-i18n-html="cctv.help.122">Play .264 files</a><a href="/cctvconverter/how-to-play-dav-files/" data-i18n-html="cctv.help.123">Play Dahua .dav files</a><a href="/cctvconverter/how-to-play-hikvision-files/" data-i18n-html="cctv.help.126">Play Hikvision files</a><a href="/cctvconverter/blur-faces-in-cctv-footage/" data-i18n-html="cctv.r.b0877359">Blur faces and plates</a><a href="/cctvconverter/fix-cctv-footage-playing-too-fast/" data-i18n-html="cctv.r.aeebdb73">Fix the playing speed</a></div><div><h2 data-i18n-html="cctv.r.7a199499">Company</h2><a href="/about/" data-i18n="footer.about">About us</a><a href="/contact/" data-i18n="footer.contact">Contact</a><a href="/press/" data-i18n="footer.press">Press Kit</a><a href="/cctvconverter/privacy/" data-i18n="footer.privacy">Privacy Policy</a><a href="/cctvconverter/terms/" data-i18n="footer.terms">Terms of Service</a><a href="/refunds/" data-i18n="footer.refunds">Refunds</a></div><p>© 2026 David Arthur Software Ltd. All rights reserved.</p></div></footer>
 <script src="/i18n.js"></script>
+<script src="/cctvconverter/cctv.js?v=1" defer></script>
 <script src="/store-click.js" defer></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
 </body>

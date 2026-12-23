@@ -8,6 +8,7 @@
 <meta content="Step by step: get footage off your DVR or NVR, convert it to MP4 without losing quality, and share it with the police, your insurer or a neighbour." name="description"/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
+<link href="/cctvconverter/cctv.css?v=1" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/convert-cctv-footage-to-mp4/">
 <meta property="og:title" content="How to convert CCTV footage to MP4"/>
 <meta property="og:description" content="From your DVR to a video you can share, without losing quality."/>
@@ -51,7 +52,7 @@
           "name": "Is it safe to use an online video converter for CCTV footage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It means uploading your footage to someone else's server. CCTV footage usually shows people, homes and cars, so check what the site does with your files, or convert on your own PC instead."
+            "text": "It means uploading your footage to someone else’s server. CCTV footage usually shows people, homes and cars, so check what the site does with your files, or convert on your own PC instead."
           }
         },
         {
@@ -59,7 +60,31 @@
           "name": "Why does my converted MP4 show a black picture?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The footage is probably H.265 (HEVC). Windows needs Microsoft's HEVC Video Extensions to show it, or use a player with its own decoder such as VLC."
+            "text": "The footage is probably H.265 (HEVC). Windows needs Microsoft’s HEVC Video Extensions to show it, or use a player with its own decoder such as VLC. See how to play H.265 files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the MP4 play too fast or too slow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some CCTV files don’t store their recording speed. Open the file’s ⋯ menu in CCTV Converter and set Recorded at to the camera’s real frame rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the file is too big to email?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trim it to just the seconds that matter, or lower the output size and quality before you export."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My Hikvision backup ends in .crypt. Can I open it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is an encrypted backup. Only Hikvision’s own player can open it; no third-party tool, ours included, can decrypt it."
           }
         }
       ]
@@ -67,26 +92,9 @@
   ]
 }
 </script>
-<style>
-        .guide { max-width: 760px; margin: 0 auto; color: var(--text-secondary); line-height: 1.7; }
-        .guide h2 { color: var(--text-primary); font-size: 1.35rem; margin: 2.5rem 0 0.75rem; }
-        .guide h3 { color: var(--text-primary); font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
-        .guide ol, .guide ul { padding-left: 1.4rem; }
-        .guide li { margin-bottom: 0.45rem; }
-        .guide code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 0 0.3rem; font-size: 0.92em; }
-        .guide pre { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; color: var(--text-primary); }
-        .guide pre code { background: none; border: none; padding: 0; }
-        .answer-box { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-light); border-radius: 10px; padding: 1rem 1.25rem; color: var(--text-primary); }
-        .way { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
-        .way h3 { margin-top: 0; }
-        .way-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 10px; border-radius: 20px; margin-left: 0.5rem; vertical-align: middle; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; }
-        .guide .faq-q { color: var(--text-primary); font-weight: 600; margin: 1.25rem 0 0.25rem; }
-        .guide .faq-q + p { margin-top: 0; }
-    </style>
 </head>
-<body>
+<body class="cv">
 <a class="skip-link" href="#main-content">Skip to content</a>
-<!-- Navigation -->
 <nav aria-label="Main navigation" class="nav">
 <div class="nav-inner">
 <a class="nav-brand" href="/">
@@ -103,77 +111,20 @@
 </ul>
 </div>
 </nav>
-<section class="product-hero" id="main-content" style="padding-bottom: 1rem;">
-<h1 class="hero" style="padding:0; margin:0;">How to convert CCTV footage to MP4</h1>
-<p class="subtitle" style="margin-top:0.5rem;">From your DVR to a video you can send to the police, your insurer or a neighbour</p>
-</section>
-<section class="section" style="padding-top: 0.5rem;">
-<div class="guide">
-
-<p class="answer-box"><strong>Short answer:</strong> copy the recordings from your DVR or NVR to a USB stick, open them on a Windows PC with a tool that understands CCTV formats, pick the part you need, and save it as MP4. Most CCTV video can be <em>re-wrapped</em> as MP4 rather than re-encoded, so the picture stays exactly as recorded and it only takes seconds.</p>
-
-<h2>Step 1: get the footage off the recorder</h2>
-<ol>
-<li>Plug a USB stick into the DVR or NVR (one formatted as FAT32 or exFAT usually works best).</li>
-<li>In the recorder's menu, find <strong>Backup</strong>, <strong>Export</strong> or <strong>Playback → Clip</strong>, choose the camera and the time range, and export to the USB stick.</li>
-<li>If the menu offers a choice of format, pick <strong>MP4</strong> or <strong>AVI</strong>: then you may not need to convert at all. Most recorders only offer their own format, such as <a href="/cctvconverter/how-to-play-dav-files/"><code>.dav</code></a>, <a href="/cctvconverter/how-to-play-ps-files/"><code>.ps</code></a>, <a href="/cctvconverter/how-to-play-264-files/"><code>.264</code></a> or <a href="/cctvconverter/how-to-play-h265-files/"><code>.265</code></a>.</li>
-</ol>
-<p>Keep the original files as they came off the recorder. If the footage might be used as evidence, hand over the originals as well as the MP4.</p>
-
-<h2>Step 2: convert to MP4</h2>
-
-<div class="way">
-<h3>With CCTV Converter</h3>
-<p>Our Windows app reads 20+ video file types by looking inside each file, so it doesn't matter what the recorder called them.</p>
-<ol>
-<li>Install <strong>CCTV Converter</strong> from the Microsoft Store (button below).</li>
-<li>Open the USB stick or folder. Narrow down the files by date, time of day or name; a motion scan can show where something happens.
-<figure class="shot" style="margin:0.8rem 0 1rem;"><img src="/cctvconverter/img/guide/motion-scan.jpg" alt="CCTV Converter after a motion scan, with buttons to jump between motion events" width="1366" height="728" loading="lazy" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">After <strong>Detect motion</strong>, jump straight to each moment something moves.</figcaption></figure></li>
-<li>Play a file to check it's the right moment, then convert it to MP4. You can trim to the exact seconds, and <a href="/cctvconverter/blur-faces-in-cctv-footage/">blur faces or number plates</a> before you export.
-<figure class="shot" style="margin:0.8rem 0 1rem;"><img src="/cctvconverter/img/guide/trim.jpg" alt="The CCTV Converter editor with a range from 2 seconds to 8.5 seconds selected" width="1366" height="728" loading="lazy" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">In the editor, set the start and end to keep just the seconds you need.</figcaption></figure>
-<figure class="shot" style="margin:0.8rem 0 1rem;"><img src="/cctvconverter/img/guide/convert.jpg" alt="CCTV Converter with two raw CCTV files ticked, the output folder box and the Convert ticked button" width="1366" height="728" loading="lazy" style="width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--border);"/><figcaption style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.35rem;">Tick the files you need and click <strong>Convert ticked</strong>. The MP4s go to the output folder.</figcaption></figure></li>
-</ol>
-<div style="margin:1rem 0 0.4rem;"><video controls preload="none" playsinline poster="/cctvconverter/video/convert-cctv-to-mp4.jpg" width="1920" height="1080" style="width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); background:#000;"><source src="/cctvconverter/video/convert-cctv-to-mp4.mp4?v=1" type="video/mp4"/><track kind="captions" src="/cctvconverter/video/convert-cctv-to-mp4.en.vtt" srclang="en" label="English" default=""/></video></div>
-<p style="font-size:.9em; opacity:.8; margin-top:0;">Under a minute, in English with captions. The voice and the camera scenes are AI-generated; the app is real.</p>
-<p>The MP4 goes to the output folder you choose; the originals are never changed. Free to download, with a free trial (30 days or 3 conversions, whichever comes first). See <a href="/cctvconverter/faq/">the FAQ</a> for what the trial includes and what needs Pro.</p>
-<div class="store-badges"><a class="store-badge store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img src="/img/badges/microsoft-store-badge.svg" alt="Get it from Microsoft Store" width="190" height="52"/></a></div>
-</div>
-
-<h2>A word about online converters</h2>
-<p>Websites that convert video for you mean uploading your footage to someone else's server. CCTV footage usually shows people, their faces, homes and cars, so think carefully before you upload it, and check what the site does with your files. Converting on your own PC keeps the footage with you.</p>
-
-<h2>Common problems</h2>
-<p class="faq-q">The MP4 plays too fast or too slow</p>
-<p>Some CCTV files don't store their recording speed. Set the camera's real frame rate when you convert. In CCTV Converter, open the file's <strong>⋯</strong> menu and set <strong>Recorded at</strong>.</p>
-<p class="faq-q">The MP4 has sound but a black picture</p>
-<p>The footage is probably H.265. See <a href="/cctvconverter/how-to-play-h265-files/">how to play H.265 files</a>.</p>
-<p class="faq-q">The file is too big to email</p>
-<p>Trim it to just the seconds that matter, or lower the output size and quality before you export.</p>
-<p class="faq-q">My Hikvision backup ends in <code>.crypt</code></p>
-<p>That is an encrypted backup. Only Hikvision's own player can open it; no third-party tool, ours included, can decrypt it. For Hikvision files that aren’t encrypted, see <a href="/cctvconverter/how-to-play-hikvision-files/">how to play Hikvision files</a>.</p>
-
-<p style="margin-top:2.5rem;">More help: the <a href="/cctvconverter/help/">full CCTV Converter guide</a>, or email <a href="mailto:info@davidarthur.app?subject=CCTV%20Converter%20support">info@davidarthur.app</a>.</p>
-<p><a href="/cctvconverter/">← Back to CCTV Converter</a></p>
-</div>
-</section>
-<!-- Footer -->
-<footer class="footer">
-<div class="footer-inner">
-<div class="footer-links">
-<a href="/about/" data-i18n="footer.about">About us</a>
-<a data-i18n="nav.duovox" href="https://duovox.net/">DuoVox</a>
-<a data-i18n="nav.quiettime" href="/quiettime/">QuietTime</a>
-<a data-i18n="nav.cctvconverter" href="/cctvconverter/">CCTV Converter</a>
-<a data-i18n="footer.privacy" href="/cctvconverter/privacy/">Privacy Policy</a>
-<a data-i18n="footer.terms" href="/cctvconverter/terms/">Terms of Service</a>
-<a data-i18n="footer.refunds" href="/refunds/">Refunds</a>
-<a data-i18n="footer.press" href="/press/">Press Kit</a>
-<a data-i18n="footer.contact" href="/contact/">Contact</a>
-</div>
-<p class="footer-company">© 2026 David Arthur Software Ltd. All rights reserved.</p>
-</div>
-</footer>
+<div class="c-sub"><div class="c-w"><b><img src="/cctvconverter/img/s-icon.webp" alt="" width="30" height="30">CCTV Converter</b><nav aria-label="CCTV Converter"><a href="/cctvconverter/" data-i18n-html="cctv.r.0efc2e6b">Overview</a><a href="/cctvconverter/convert-cctv-footage-to-mp4/" aria-current="page" data-i18n-html="cctv.r.d817326d">CCTV &amp; DVR</a><a href="/cctvconverter/dashcam-viewer/" data-i18n-html="cctv.r.80b99136">Dashcam &amp; GoPro</a><a href="/cctvconverter/360-video-to-normal-video/" data-i18n-html="cctv.r.1aa7da6b">360 video</a><a href="/cctvconverter/features/" data-i18n-html="cctv.home.43">Features</a><a href="/cctvconverter/#pro" data-i18n-html="cctv.r.3f6ef31c">Prices</a><a href="/cctvconverter/help/" data-i18n-html="cctv.r.c47ae153">Help</a></nav><a class="c-get" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" target="_blank" rel="noopener" data-i18n-html="cctv.r.c0b6597f">Try it free</a></div></div>
+<main class="c-page" id="main-content">
+<section class="c-hero"><div class="c-w"><div><h1 data-i18n-html="cctv.r.0f39b285">How to convert CCTV footage to MP4</h1><p data-i18n-html="cctv.r.b05dd5d0">Security recorders save files that most players refuse. CCTV Converter recognises them, plays them and turns them into MP4.</p><div class="c-cta"><a class="c-store store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img alt="Get it from Microsoft Store" height="52" src="/img/badges/microsoft-store-badge.svg" width="190"/></a></div><small data-i18n-html="cctv.r.692a18fe">Try it free: 30 days or 3 conversions, whichever comes first.</small></div><div><video controls="" height="1080" playsinline="" poster="/cctvconverter/video/convert-cctv-to-mp4.jpg" preload="none" width="1920"><source src="/cctvconverter/video/convert-cctv-to-mp4.mp4?v=1" type="video/mp4"/><track default="" kind="captions" label="English" src="/cctvconverter/video/convert-cctv-to-mp4.en.vtt" srclang="en"/></video><p class="c-credit" data-i18n-html="cctv.r.02f76c14">The video is in English. Its camera scenes are AI-generated; the app is real.</p></div></div></section>
+<section class="c-alt"><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.87f5ac56">Get the footage off the recorder</h2><p data-i18n-html="cctv.r.e4457f58">Copy the recordings to a USB stick, then open them on your PC.</p></div><ol class="c-three c-steps"><li><h3 data-i18n-html="cctv.r.ffd45c52">Plug in a USB stick</h3><p data-i18n-html="cctv.r.3e80a89d">Use the DVR or NVR’s own USB socket. A stick formatted as FAT32 or exFAT usually works best.</p></li><li><h3 data-i18n-html="cctv.r.f0817780">Find Backup or Export</h3><p data-i18n-html="cctv.r.937eca5d">It is in the recorder’s menu, sometimes under Playback. Choose the camera and the time range.</p></li><li><h3 data-i18n-html="cctv.r.96132087">Pick MP4 if it is offered</h3><p data-i18n-html="cctv.r.d68e9e61">Then you may not need to convert at all. Most recorders only offer their own format, such as <a href="/cctvconverter/how-to-play-dav-files/">.dav</a>, <a href="/cctvconverter/how-to-play-ps-files/">.ps</a>, <a href="/cctvconverter/how-to-play-264-files/">.264</a> or <a href="/cctvconverter/how-to-play-h265-files/">.265</a>.</p></li></ol><p class="c-credit c-c" data-i18n-html="cctv.r.b12e4ff2">Keep the original files as they came off the recorder. If the footage might be used as evidence, hand over the originals as well as the MP4.</p></div></section>
+<section><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.a95592d0">Turn it into an MP4</h2></div><ol class="c-three c-steps"><li><h3 data-i18n-html="cctv.r.3c308e73">Choose the card or folder</h3><p data-i18n-html="cctv.r.874615a5">Drop it on the window. The app looks through the date folders and lists every recording.</p></li><li><h3 data-i18n-html="cctv.r.d6366b5e">Tick what you need</h3><p data-i18n-html="cctv.r.1818477b">Narrow the list by date, time of day, length or name, and watch before you convert.</p></li><li><h3 data-i18n-html="cctv.r.e5a00ccc">Press Convert</h3><p data-i18n-html="cctv.r.0f353d8a">Where the video can be copied as it is, there is no quality loss and it takes seconds.</p></li></ol></div></section>
+<section class="c-tight"><div class="c-w"><div class="c-row"><div class="c-shot"><img alt="Recordings listed by day, with filters and a live preview" height="630" loading="lazy" src="/cctvconverter/img/s-browse.webp" width="1366"/></div><div><span class="c-tag" data-i18n-html="cctv.home.101">Free trial</span><h3 data-i18n-html="cctv.r.104865ee">Your originals are never changed</h3><p data-i18n-html="cctv.r.4fa22848">The MP4s go to the folder you choose. The trial includes 3 conversions; Pro converts whole folders.</p></div></div><div class="c-row c-flip"><div class="c-shot"><img alt="CCTV Converter after a motion scan, with buttons to jump between motion events" height="728" loading="lazy" src="/cctvconverter/img/guide/motion-scan.jpg" width="1366"/></div><div><span class="c-tag c-pro" data-i18n-html="cctv.home.103">Pro</span><h3 data-i18n-html="cctv.r.327f0bfb">Go straight to the moment</h3><p data-i18n-html="cctv.r.223a1f02">Detect motion, then jump from one movement to the next instead of watching the whole recording.</p></div></div><div class="c-row"><div class="c-shot"><img alt="The CCTV Converter editor with a range from 2 seconds to 8.5 seconds selected" height="728" loading="lazy" src="/cctvconverter/img/guide/trim.jpg" width="1366"/></div><div><span class="c-tag c-pro" data-i18n-html="cctv.home.103">Pro</span><h3 data-i18n-html="cctv.r.95a74a0c">Keep only the seconds you need</h3><p data-i18n-html="cctv.r.0d047237">Set the start and the end, hide any faces or number plates, and save a short clip that is easy to send.</p><a class="c-more" data-i18n-html="cctv.r.34a45963" href="/cctvconverter/blur-faces-in-cctv-footage/">How to blur faces and plates →</a></div></div></div></section>
+<section class="c-alt"><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.42cde5cc">Files it opens</h2><p data-i18n-html="cctv.r.a58ec0da">The app recognises a recording by looking inside the file, not by its name.</p></div><dl class="c-formats"><div><dt data-i18n-html="cctv.r.37a85e1c">Dahua</dt><dd data-i18n-html="cctv.r.36c0157f">.dav</dd></div><div><dt data-i18n-html="cctv.r.ed8c22ea">Xiongmai and HiSilicon</dt><dd data-i18n-html="cctv.r.9c629a57">.ps</dd></div><div><dt data-i18n-html="cctv.r.3001904e">Hikvision</dt><dd data-i18n-html="cctv.r.705ff5e5">standard recordings</dd></div><div><dt data-i18n-html="cctv.r.e82c68e7">Raw H.264 and H.265</dt><dd data-i18n-html="cctv.r.f31de8e6">.264, .265, .hevc</dd></div><div><dt data-i18n-html="cctv.r.f6ee0f5e">Vehicle and DVR files</dt><dd data-i18n-html="cctv.r.5a884cea">.rec, .ifv</dd></div><div><dt data-i18n-html="cctv.r.be6deacb">Camcorders</dt><dd data-i18n-html="cctv.r.b17ad941">.mod, .tod, .mxf, .vro, .dv</dd></div><div><dt data-i18n-html="cctv.r.c396886a">Other video</dt><dd data-i18n-html="cctv.r.03d31588">.ts, .mpg, .avi, .mkv, .wmv</dd></div><div><dt data-i18n-html="cctv.r.d36cab77">Dashcam and 360</dt><dd data-i18n-html="cctv.r.a8794e90">.264, .mp4, .insv, .osv</dd></div></dl><p class="c-credit c-c" data-i18n-html="cctv.r.b02069e7">Encrypted Hikvision backups (.crypt) need Hikvision’s own player.</p></div></section>
+<section><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.r.d06963b8">Help with your file</h2></div><div class="c-links"><a data-i18n-html="cctv.r.4ab3aeb5" href="/cctvconverter/how-to-play-264-files/"><b>.264 files</b><span>Raw recordings with no player</span></a><a data-i18n-html="cctv.r.2ba67733" href="/cctvconverter/how-to-play-dav-files/"><b>.dav files</b><span>From Dahua recorders</span></a><a data-i18n-html="cctv.r.1e098ef6" href="/cctvconverter/how-to-play-ps-files/"><b>.ps files</b><span>Xiongmai and HiSilicon recorders</span></a><a data-i18n-html="cctv.r.6d84f13f" href="/cctvconverter/how-to-play-h265-files/"><b>.265 and H.265 files</b><span>When Windows asks for a codec</span></a><a data-i18n-html="cctv.r.da65295e" href="/cctvconverter/how-to-play-hikvision-files/"><b>Hikvision files</b><span>What opens and what does not</span></a><a data-i18n-html="cctv.r.5a539ff8" href="/cctvconverter/fix-cctv-footage-playing-too-fast/"><b>Playing too fast or slow</b><span>Set the right speed</span></a></div></div></section>
+<section class="c-alt"><div class="c-w"><div class="c-hd"><h2 data-i18n-html="cctv.home.128">Questions</h2></div><div class="c-qs"><details><summary data-i18n-html="cctv.r.7b714158">Does converting CCTV footage to MP4 lose quality?</summary><p data-i18n-html="cctv.r.0b23521d">Not if it is re-wrapped (stream copied) rather than re-encoded. The pictures are moved into the MP4 container unchanged.</p></details><details><summary data-i18n-html="cctv.r.eaeb963e">Is it safe to use an online video converter for CCTV footage?</summary><p data-i18n-html="cctv.r.dafd96c8">It means uploading your footage to someone else’s server. CCTV footage usually shows people, homes and cars, so check what the site does with your files, or convert on your own PC instead.</p></details><details><summary data-i18n-html="cctv.r.dc0f983e">Why does my converted MP4 show a black picture?</summary><p data-i18n-html="cctv.r.a014b931">The footage is probably H.265 (HEVC). Windows needs Microsoft’s HEVC Video Extensions to show it, or use a player with its own decoder such as VLC. See <a href="/cctvconverter/how-to-play-h265-files/">how to play H.265 files</a>.</p></details><details><summary data-i18n-html="cctv.r.a7e758cd">Why does the MP4 play too fast or too slow?</summary><p data-i18n-html="cctv.r.d1f266d7">Some CCTV files don’t store their recording speed. Open the file’s <strong>⋯</strong> menu in CCTV Converter and set <strong>Recorded at</strong> to the camera’s real frame rate.</p></details><details><summary data-i18n-html="cctv.r.a734dc87">What if the file is too big to email?</summary><p data-i18n-html="cctv.r.3a2d5706">Trim it to just the seconds that matter, or lower the output size and quality before you export.</p></details><details><summary data-i18n-html="cctv.r.0cdda26d">My Hikvision backup ends in .crypt. Can I open it?</summary><p data-i18n-html="cctv.r.674c838d">That is an encrypted backup. Only Hikvision’s own player can open it; no third-party tool, ours included, can decrypt it.</p></details></div></div></section>
+<section class="c-end" id="download"><div class="c-w"><h2 data-i18n-html="cctv.r.226c724b">Try it on your own footage</h2><p data-i18n-html="cctv.r.1a86dc62">30 days or 3 conversions, whichever comes first. No account needed, no ads.</p><a class="c-store store-badge--ms" href="https://apps.microsoft.com/detail/9P247CN4QC7L?cid=davidarthurcctv" rel="noopener" target="_blank"><img alt="Get it from Microsoft Store" height="52" loading="lazy" src="/img/badges/microsoft-store-badge.svg" width="190"/></a></div></section>
+</main>
+<footer class="c-foot"><div class="c-w"><div><h2>CCTV Converter</h2><a href="/cctvconverter/features/" data-i18n-html="cctv.home.43">Features</a><a href="/cctvconverter/#pro" data-i18n-html="cctv.r.3f6ef31c">Prices</a><a href="/cctvconverter/help/" data-i18n-html="cctv.r.40ccbfc7">User guide and videos</a><a href="/cctvconverter/faq/" data-i18n-html="cctv.home.128">Questions</a></div><div><h2 data-i18n-html="cctv.r.99f83e74">How to</h2><a href="/cctvconverter/how-to-play-264-files/" data-i18n-html="cctv.help.122">Play .264 files</a><a href="/cctvconverter/how-to-play-dav-files/" data-i18n-html="cctv.help.123">Play Dahua .dav files</a><a href="/cctvconverter/how-to-play-hikvision-files/" data-i18n-html="cctv.help.126">Play Hikvision files</a><a href="/cctvconverter/blur-faces-in-cctv-footage/" data-i18n-html="cctv.r.b0877359">Blur faces and plates</a><a href="/cctvconverter/fix-cctv-footage-playing-too-fast/" data-i18n-html="cctv.r.aeebdb73">Fix the playing speed</a></div><div><h2 data-i18n-html="cctv.r.7a199499">Company</h2><a href="/about/" data-i18n="footer.about">About us</a><a href="/contact/" data-i18n="footer.contact">Contact</a><a href="/press/" data-i18n="footer.press">Press Kit</a><a href="/cctvconverter/privacy/" data-i18n="footer.privacy">Privacy Policy</a><a href="/cctvconverter/terms/" data-i18n="footer.terms">Terms of Service</a><a href="/refunds/" data-i18n="footer.refunds">Refunds</a></div><p>© 2026 David Arthur Software Ltd. All rights reserved.</p></div></footer>
 <script src="/i18n.js"></script>
+<script src="/cctvconverter/cctv.js?v=1" defer></script>
 <script src="/store-click.js" defer></script>
 <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "631d459d6ef1465193aa1acf32e089aa"}' defer="" src="https://static.cloudflareinsights.com/beacon.min.js"></script><!-- End Cloudflare Web Analytics -->
 </body>
