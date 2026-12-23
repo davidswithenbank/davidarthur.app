@@ -54,7 +54,7 @@ body.cv{background:var(--bg);overflow-x:clip}
 @media(min-width:901px){.cv .c-sub .c-w{gap:16px}.cv .c-sub nav{gap:2px}.cv .c-sub nav a{padding:9px clamp(6px,.8vw,11px)}.cv .c-sub .c-btn{padding-left:14px;padding-right:14px}}
 @media(min-width:901px) and (max-width:1100px){.cv .c-sub nav{flex-wrap:wrap}}
 @media(min-width:901px) and (max-width:1240px){.cv .c-sub{font-size:14px}.cv .c-sub b{font-size:16px}}
-@media(max-width:600px){.cv .c-page th,.cv .c-page td{overflow-wrap:anywhere;hyphens:auto}.cv .c-page thead th{font-size:15px}.cv .c-page table{table-layout:fixed}.cv .c-page tr>:first-child{width:44%}}
+@media(max-width:600px){.cv .c-page th,.cv .c-page td{overflow-wrap:anywhere;hyphens:auto}.cv .c-page thead th{font-size:15px}.cv .c-page table{table-layout:fixed}.cv .c-page tr>:first-child{width:39%}.cv .c-page td,.cv .c-page th{font-size:14px;padding-left:4px;padding-right:4px}}
 .toc{background:#1a1433;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:24px 0 32px}.toc ul{columns:2;margin:8px 0 0;padding-inline-start:20px}.kbd-table{width:100%;border-collapse:collapse;margin-top:12px}.kbd-table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--mut)}.kbd-table td:first-child{white-space:nowrap;width:130px}kbd{background:#2b2049;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:2px 8px;font-family:inherit;font-size:14px;color:var(--ink)}
 .c-faq{max-width:848px;margin:0 auto;padding:40px 24px 72px}.faq-intro{color:var(--mut);margin:0 0 8px}.faq-cat{color:var(--ink);font-size:24px;font-weight:700;margin:40px 0 8px}
 .cv .faq-list{max-width:none;margin:0}.cv .faq-item{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0}
