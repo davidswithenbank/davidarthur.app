@@ -8,7 +8,7 @@
 <meta name="description" content="How to use CCTV Converter: open and convert recordings, edit clips, watch several cameras together, find motion and fix problems."/>
 <link href="/cctvconverter-icon.png" rel="icon" type="image/png"/>
 <link href="/style.css?v=2" rel="stylesheet"/>
-<link href="/cctvconverter/cctv.css?v=2" rel="stylesheet"/>
+<link href="/cctvconverter/cctv.css?v=3" rel="stylesheet"/>
 <link rel="canonical" href="https://davidarthur.app/cctvconverter/help/">
 <script type="application/ld+json">
 {
@@ -113,7 +113,8 @@
 <li data-i18n-html="cctv.help.24"><strong>Date/time burn-in</strong> — tick "Add timestamp overlay" to burn a per-frame clock into the bottom-left of the output, so the date and time are visible in the video itself.</li>
 <li data-i18n-html="cctv.help.25"><strong>Merge</strong> — from the <strong>Tools</strong> menu, combine any ticked clips into one continuous MP4 in time order, or right-click a day to merge the whole day.</li>
 <li data-i18n-html="cctv.help.26"><strong>CSV export</strong> — from the <strong>Tools</strong> menu, export the file list (name, size, duration, resolution, format, timestamps) for cataloguing.</li>
-<li data-i18n-html="cctv.help.27"><strong>Optional cleanup</strong> — "Delete source files after successful conversion" reclaims space as you go (with confirmation).</li>
+<li data-i18n-html="cctv.r.e7e48579"><strong>Optional clean-up</strong> — turn on <strong>Move source files to the Recycle Bin after conversion</strong> in the <strong>Convert options</strong> menu. The app asks you first, and checks each MP4 before its original goes. Where there is no Recycle Bin (network drives, most memory cards, very large files), the originals are deleted for good. The space is free again once you empty the bin.</li>
+<li data-i18n-html="cctv.r.a73ff1de"><strong>When it’s done</strong> — click <strong>Show the file</strong> to open the folder, or <strong>Try again</strong> to convert only the files that failed.</li>
 <li data-i18n-html="cctv.help.86"><strong>Unconverted tab</strong> — above the file list, switch from <em>All</em> to <em>Unconverted</em> to hide the files that are already converted, so you only see what is left to do.</li>
 <li data-i18n-html="cctv.help.87"><strong>Raw .264 / .265 files</strong> — these don't always store their playback speed. Where it can, the app works it out from the recording times in the file names; if a file still plays too fast or too slow, set the camera's frame rate under <em>⋯ › Recorded at</em>.</li>
 <li data-i18n-html="cctv.help.88"><strong>Join and split</strong> — when recordings carry straight on from each other, a banner offers to join them into one video (the original files are unchanged). A file that holds several cameras shows a <em>Split into …</em> button on its row (also in its <em>⋯</em> menu) that makes one video per camera.</li>
@@ -139,8 +140,10 @@
 <li data-i18n-html="cctv.help.70"><strong>Choose which faces to hide</strong> — click a box to leave that face visible or to hide it; only the faces you pick are hidden.</li>
 <li data-i18n-html="cctv.help.71"><strong>Blackout, pixelate or blur</strong> — choose how hidden areas look, and use <strong>Box size</strong> to grow the face boxes so they cover the whole head.</li>
 <li data-i18n-html="cctv.help.72"><strong>Draw your own &amp; keep it covered</strong> — turn on <strong>Hide areas manually</strong>, drag a box over anything — a number plate, a screen, a sign — and click <strong>Track this area</strong> to make the box follow that area automatically. Drag a box to move it, or its corner to resize it. If the same thing appears at other times too, draw another box there.</li>
+<li data-i18n-html="cctv.r.7a86409a"><strong>If tracking loses the subject</strong> — press <strong>Undo</strong>, turn on <strong>Follow by hand</strong> and move the box at a few moments: it glides between them.</li>
+<li data-i18n-html="cctv.r.7fc1616e"><strong>Undo or remove</strong> — <kbd>Ctrl</kbd>+<kbd>Z</kbd> takes back the last change. Click a box you drew and press <kbd>Delete</kbd> to remove just that one.</li>
 </ul>
-<p data-i18n-html="cctv.help.73">Automatic detection is a helpful first pass, not a guarantee — always play the clip back and cover anything left exposed before sharing.</p>
+<p data-i18n-html="cctv.r.f08f5aec">Automatic detection is a helpful first pass, not a guarantee. Press <strong>Check hidden areas</strong> to see the first, middle and last picture, then play the clip and cover anything left exposed before sharing.</p>
 <h2 data-i18n-html="cctv.help.74" id="exporting">More ways to export</h2>
 <p data-i18n-html="cctv.help.75">The editor's <strong>Export ▾</strong> menu offers more than a plain MP4:</p>
 <li data-i18n-html="cctv.help.89"><strong>For phone / WhatsApp</strong> — a small copy (16 MB or less) that plays on phones and can be sent in a chat.</li>
@@ -177,6 +180,7 @@
 <p data-i18n-html="cctv.help.100"><strong>Snapshot</strong> saves the current frame as a JPG (Ctrl+click copies it to the clipboard instead), and <strong>Fullscreen</strong> (or <kbd>F</kbd>) fills the screen.</p>
 <h2 data-i18n-html="cctv.help.52" id="watch">Watch-folder mode</h2>
 <p data-i18n-html="cctv.help.53">In the <strong>Convert options</strong> menu, turn on <strong>Watch source folder</strong> and the app rescans that folder whenever new recordings appear; turn on <strong>Auto-convert new files</strong> as well and it converts them too — a hands-off workflow for an always-on DVR. It waits until each file has finished being written before converting, and can pop a notification when a batch completes.</p>
+<p data-i18n-html="cctv.r.54ac69cf">While a folder is watched, the line at the bottom shows when it was last checked, and the PC does not go to sleep.</p>
 <h2 data-i18n-html="cctv.help.54" id="shortcuts">Keyboard shortcuts</h2>
 <table class="kbd-table">
 <tr><td><kbd>Space</kbd></td><td>Play / pause the preview</td></tr>
