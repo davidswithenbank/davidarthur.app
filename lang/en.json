@@ -447,7 +447,7 @@
   "home.facts.lang": "Languages",
   "home.facts.lang.v": "67 in total: 31 on Free (26 with translation), 64 on Standard and Professional. <a href=\"https://duovox.net/languages.html\">See the list",
   "home.facts.offline": "Internet",
-  "home.facts.offline.v": "Free offline mode works without a connection once the language packs are downloaded. On a new computer, the first sessions run online, for up to 30 minutes in total, while the language packs download. Standard and Professional need one.",
+  "home.facts.offline.v": "Free offline mode works without a connection once the language packs are downloaded. On a new computer, the first sessions run online for a limited time. After that, Free works offline once its language packs are downloaded. Standard and Professional need one.",
   "home.facts.payg": "Pay-As-You-Go, for one Standard hour:",
   "home.facts.pc": "What it runs on",
   "home.facts.pc.v": "Windows 10 and Windows 11, from the Microsoft Store.",
