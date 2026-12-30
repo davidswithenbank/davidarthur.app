@@ -1,7 +1,14 @@
 /* CCTV Converter pages: YouTube videos load only when Play is pressed; the menu shows the current page on a phone. */
 (function () {
     document.querySelectorAll('.yt-frame').forEach(function (f) {
-        var b = f.querySelector('.yt-play'); if (!b) return;
+        var b = f.querySelector('.yt-play'), v = f.querySelector('video');
+        if (v) {   /* our own copy: a play button on the cover picture; the player's bar comes when it plays, so it never covers the words */
+            b = document.createElement('button'); b.type = 'button'; b.className = 'yt-play'; b.setAttribute('aria-label', 'Play: ' + v.getAttribute('aria-label')); b.appendChild(document.createElement('i'));
+            v.controls = false; f.appendChild(b);
+            b.addEventListener('click', function () { v.controls = true; b.remove(); v.focus(); v.play(); });
+            return;
+        }
+        if (!b) return;
         b.addEventListener('click', function () {
             var p = document.createElement('iframe');
             p.src = 'https://www.youtube-nocookie.com/embed/' + f.getAttribute('data-video') + '?autoplay=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
